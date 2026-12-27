@@ -22,26 +22,40 @@ Józef Lisowski Sr. (d. before 1826) + Krystyna "Gład…" [?] (b. ~1786, d. 25 
         ├─ Jan  b. 8 Aug 1857, d. 23 Mar 1858
         └─ Jerzy [?]  b. 26th of a month, 1859
 
-Adam Lisowski (b. ~1806) + Katarzyna Grabowska (b. ~1806, d. 1849-56)   ← relation to the family above: unknown
-  ├─ Jan Lisowski (b. ~1830)  m. 18 Nov 1856 Katarzyna Kamińska (b. ~1830),
+Adam Lisowski (b. ~1806-08, widower in May 1855) + Katarzyna Grabowska (b. ~1805-08, d. 28 May 1855)
+   ← relation to the family above: unknown
+  ├─ Teresa  b. 3 Feb 1828, d. 2 Apr 1833 (death act gives no age; match probable)
+  ├─ Augustyn  b. 15 Dec 1829, d. 31 Oct 1848
+  ├─ Marcela  b. ~1832, d. 22 Aug 1833
+  ├─ Jan  b. 15 Jul 1834 (probably the Jan below; the 1856 act says age 26)
+  │     m. 18 Nov 1856 Katarzyna Kamińska (b. ~1830),
   │     daughter of Kazimierz and Roza Kamiński, gardeners of Pokirsniany
   │     └─ Michał  b. 22 Oct 1861
-  ├─ Teresa  d. 2 Apr 1833 (birth unknown)
   ├─ Maryanna  b. 1836
-  └─ Franciszek [?]  b. 2 Feb 1849
+  ├─ Ewa  b. Jan 1841, d. Jan 1845
+  └─ Franciszek [?]  b. 2 Feb 1849, d. 28 Nov 1849
 ```
 
 ## Acts used
 
-All ten are photocopies from the Lithuanian State Historical Archives (LVIA), fond 1627, inventory 1, Urdomin parish, in Polish handwriting. Dates are given in two calendars in the 1850s acts (Julian/Gregorian).
+All nineteen are photocopies from the Lithuanian State Historical Archives (LVIA), fond 1627, inventory 1, Urdomin parish, in Polish handwriting. Dates are given in two calendars in the 1850s acts (Julian/Gregorian).
 
 | Year | Act | Event | Archive reference (as read from the stamp) |
 |---|---|---|---|
 | 1826 | No. 73 | Death of Krystyna Lisowska, widow, aged about 40 | b. 2, l. 14 |
+| 1828 | No. 35 | Baptism of Teresa, daughter of Adam Lisowski and Katarzyna Grabowska | b. 1, l. 151 |
+| 1829 | No. 216 | Baptism of Augustyn, son of Adam and Katarzyna | b. 1, l. 268 |
 | 1833 | No. 44 | Death of Teresa Lisowska, daughter of Adam and Katarzyna | b. 2, l. 266 |
+| 1833 | No. 110 | Death of Marcela Lisowska, daughter of Adam and Katarzyna | b. 2, l. 279 |
+| 1834 | No. 125 | Baptism of Jan, son of Adam and Katarzyna | b. 1, l. 583 |
 | 1836 | No. 92 | Baptism of Maryanna, daughter of Adam Lisowski and Katarzyna Grabowska | b. 3, l. 31 |
+| 1841 | No. 9 | Baptism of Ewa, daughter of Adam and Katarzyna | b. 3 [?], l. 423 |
+| 1845 | No. 10 | Death of Ewa Lisowska, daughter of Adam and Katarzyna | b. 6, l. 75 |
+| 1848 | No. 110 | Death of Augustyn Lisowski, son of Adam and Katarzyna | b. 6, l. 262 |
 | 1849 | No. 24 [?] | Baptism of Franciszek [?], son of Adam Lisowski and Katarzyna Grabowska | b. 7 [?], l. 7 [?] |
+| 1849 | No. 131 | Death of the infant Franciszek, son of Adam and Katarzyna | b. 6, l. 305 |
 | 1853 | No. 29 | Marriage of Józef Lisowski and Marcella Wadzit | stamp not seen |
+| 1855 | No. 62 | Death of Katarzyna Lisowska née Grabowska, wife of Adam | b. 6, l. 628 |
 | 1856 | No. 27 | Marriage of Jan Lisowski and Katarzyna Kamińska | b. 5, l. 414 [?] |
 | 1857 | No. 132 | Baptism of Jan, son of Józef and Marcella | b. 8, l. 191 |
 | 1858 | No. 35 | Death of Jan, infant, son of Józef and Marcella | b. 6, l. 720 |
@@ -62,6 +76,15 @@ Lithuanian-language table-form act. Archive reference from the stamp: LVIA f. 16
 - **Guessed:** that Adam Lisowski is a brother of Józef Jr. Jan (married 1856) was godfather to Józef Jr.'s son in 1857, and the boy was named Jan, which suggests the two families were close.
 - **Ages** in these registers are rounded. Birth years are given as "about".
 
+## Third batch (1828 to 1855): what it shows
+
+- **Seven children** of Adam and Katarzyna are now on record: Teresa (1828), Augustyn (1829), Marcela (about 1832), Jan (1834), Maryanna (1836), Ewa (1841) and Franciszek [?] (1849). None is a Tomasz.
+- **Deaths.** Teresa (1833), Marcela (1833), Ewa (1845) and Franciszek (1849) died as children or infants. Augustyn died on 31 October 1848, probably at about 18 (the age reads as 12 to me, which does not fit his 1829 baptism). Katarzyna died on 28 May 1855; Adam was alive then.
+- **Jan was born in July 1834, not about 1830.** The 1861 act gives Jan's age as 28 [?], which agrees with 1834. The 1856 marriage act gives 26, which does not. Jan is kept as two records (IL11 and IL21) until the 1856 age is re-checked.
+- **Ewa's 1845 death act** reads "eight" for her age. Her 1841 baptism implies about four, so that reading is probably wrong.
+- **Ages of Adam and Katarzyna** (21 and 22 in 1829, 21 and 20 in 1828, 30 and 30 in 1836) fit births about 1806 to 1808, and Katarzyna's age of about 50 in 1855 fits about 1805.
+- **Recurring neighbours** in the acts, who may be relatives or only the people who lived next door: Marcin Michałowski, Szymon and Tomasz Boksza, Adam Gliński, Mateusz K[?]. The Boksza and Michałowski ages in different acts do not agree, so some may be different men.
+
 ## Corrections made while reading
 
 The mother of Jan and Jerzy was first read as "Maryanna z Andrzej-". The acts say **Marcella/Marcela Wadzit**; "Andrzej" is her father's first name. The tree file uses Marcela Wadzit.
@@ -77,4 +100,4 @@ Village names Połuńce and Suminiszki; the groom's age in 1853 (about 38); Jerz
 3. Births of Józef Sr.'s other children, about 1805 to 1825, to see whether Adam belongs in the family.
 4. Vincentas's own birth about 1872 (likely in Russian).
 5. Adam Lisowski's own baptism (about 1806) and his marriage to Katarzyna Grabowska (before 1833). Either would name his parents and settle whether he is the son of Józef Sr. or of an older Adam.
-6. Baptisms in Chorążyce, 1831 to 1848, of other children of Adam Lisowski and Katarzyna Grabowska. Their known children are born about 1830 and in 1849, so a Tomasz born in between would fit and could father Vincentas about 1872. Michał (born 1861) is too young to be Vincentas's father.
+6. Baptisms in Chorążyce in 1837 to 1840 and 1842 to 1848 (gaps in Adam's family). Seven of their children are known, 1828 to 1849, and none is a Tomasz, so this is now less likely; other Lisowski households in Chorążyce should be checked as well. Michał (born 1861) is too young to be Vincentas's father.

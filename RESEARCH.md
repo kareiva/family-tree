@@ -66,15 +66,24 @@ Last updated: 2026-12-27.
 - Lisauskas is the usual Lithuanian form of Lisowski. Horonžicai sounds like a Lithuanian spelling of Chorążyce.
 - Urdomin is the Polish name of Rudamina. Vincentas's son Antanas married in Rudamina church on 26 November 1930, and his parents lived in Pakirsniai, Rudamina parish. That is the Pokirsniany of the 1856 act below.
 
-**What has been found.** Twelve LVIA photocopies, all from fond 1627, inventory 1. The people and their relations are in `research/lisowski-chorazyce-urdomin.ged` and `research/lisowski-chorazyce-urdomin.md` (added in PR #2).
+**What has been found.** Twenty-one LVIA photocopies, all from fond 1627, inventory 1. The people and their relations are in `research/lisowski-chorazyce-urdomin.ged` and `research/lisowski-chorazyce-urdomin.md` (added in PR #2).
 
 | Year | Act | Event |
 |---|---|---|
 | 1826 | No. 73 | Death of Krystyna Lisowska, widow, about 40 |
+| 1828 | No. 35 | Baptism of Teresa, daughter of Adam Lisowski and Katarzyna Grabowska |
+| 1829 | No. 216 | Baptism of Augustyn, son of Adam and Katarzyna |
 | 1833 | No. 44 | Death of Teresa Lisowska, daughter of Adam and Katarzyna |
+| 1833 | No. 110 | Death of Marcela Lisowska, daughter of Adam and Katarzyna |
+| 1834 | No. 125 | Baptism of Jan, son of Adam and Katarzyna |
 | 1836 | No. 92 | Baptism of Maryanna, daughter of Adam Lisowski and Katarzyna Grabowska |
+| 1841 | No. 9 | Baptism of Ewa, daughter of Adam and Katarzyna |
+| 1845 | No. 10 | Death of Ewa Lisowska, daughter of Adam and Katarzyna |
+| 1848 | No. 110 | Death of Augustyn Lisowski, son of Adam and Katarzyna |
 | 1849 | No. 24 [?] | Baptism of Franciszek [?], son of Adam Lisowski and Katarzyna Grabowska |
+| 1849 | No. 131 | Death of the infant Franciszek, son of Adam and Katarzyna |
 | 1853 | No. 29 | Marriage of Józef Lisowski and Marcela Wadzit |
+| 1855 | No. 62 | Death of Katarzyna Lisowska née Grabowska, wife of Adam |
 | 1856 | No. 27 | Marriage of Jan Lisowski and Katarzyna Kamińska |
 | 1857 | No. 132 | Baptism of Jan, son of Józef and Marcela |
 | 1858 | No. 35 | Death of the infant Jan |
@@ -85,11 +94,13 @@ Last updated: 2026-12-27.
 
 **Inferred, not stated.** The widow Krystyna of 1826 is probably the mother of Józef Lisowski (married 1853). Adam Lisowski, father of the Jan who married in 1856, may be Józef's brother. No act says either.
 
-**What is missing.** No act names Tomas or Tomasz. Adam Lisowski's known children were born about 1830 (Jan) and in 1849 (Franciszek [?]), which leaves room for a Tomasz in between. Jan's son Michał (1861) is too young to be Vincentas's father. The 1849 age that seemed to conflict with Jan's birth year was a misreading (the 1836 act fixes Adam and Katarzyna Grabowska at about 30, born about 1806). A new open point: the 1833 death act names an Adam Lisowski who reads as about 60 [?], so there may be an older Adam (born about 1773), possibly Adam's father or uncle. Adam's parents are still unknown.
+**What is missing.** No act names Tomas or Tomasz. Adam Lisowski and Katarzyna Grabowska now have seven children on record, 1828 to 1849: Teresa, Augustyn, Marcela, Jan, Maryanna, Ewa and Franciszek [?]. None is a Tomasz. Four died as children or infants, and Augustyn died at about 18, so Jan is the only son known to have married. A Tomasz born 1837 to 1840 or 1842 to 1848 is still possible, but it gets less likely with each act read. Jan's son Michał (1861) is too young to be Vincentas's father.
+
+**What the third batch settled and left open.** Katarzyna died on 28 May 1855 and Adam was alive then. Jan was born on 15 July 1834, not about 1830; the 1856 marriage act gives his age as 26, which does not fit and needs re-checking. The 1833 death act still names an Adam Lisowski who reads as about 60 [?], so there may be an older Adam (born about 1773). Adam's parents are still unknown.
 
 **Next steps (ask LVIA for fond 1627, ap. 1).**
-- **Adam's own baptism (about 1806) and his marriage to Katarzyna Grabowska (before 1833).** They would name his parents.
-- **Best candidate:** baptisms in Chorążyce, 1831 to 1848, of other children of Adam Lisowski and Katarzyna Grabowska.
+- **Adam's own baptism (about 1806 to 1808) and his marriage to Katarzyna Grabowska (before 1828).** They would name his parents.
+- Baptisms in Chorążyce in 1837 to 1840 and 1842 to 1848, which are the gaps in Adam's family, and the other Lisowski households in Chorążyce.
 - Baptisms and marriages in Chorążyce in the 1860s and 1870s, to find Tomasz Lisowski and his marriage to Ewa/Ieva Mikalauska.
 - Vincentas's own birth about 1872, probably in Russian.
 - Vincentas Lisauskas and Marcelė Launikonytė, married 1897 (the tree says Lazdijai).
@@ -119,7 +130,7 @@ The tree has 506 people and 174 families (after PR #1). 121 people have no paren
 ## Sources used so far
 
 - Geni GEDCOM export `export-BloodTree.ged` (6 December 2026).
-- LVIA genealogical table (2010) and twelve LVIA parish act copies, fond 1627.
+- LVIA genealogical table (2010) and twenty-one LVIA parish act copies, fond 1627.
 - Geneteka (Polish Genealogical Society index), szukajwarchiwach.gov.pl, epaveldas.lt, FamilySearch, JewishGen (for the Rudamina and Urdomin names).
 
 ## How changes are made
