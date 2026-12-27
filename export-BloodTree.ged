@@ -204,9 +204,24 @@
 2 GIVN Algirdas-Vladislovas
 2 SURN Kareiva
 2 TYPE aka
+1 NAME Algirdas-Ladislovas /Kareiva/
+2 GIVN Algirdas-Ladislovas
+2 SURN Kareiva
+2 TYPE aka
+2 SOUR @S9000000007@
+3 PAGE act No. 73
 1 SEX M
 1 BIRT
 2 DATE 14 AUG 1938
+2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
+2 SOUR @S9000000007@
+3 PAGE act No. 73
+1 CHR
+2 DATE 15 AUG 1938
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000007@
+3 PAGE act No. 73
+2 NOTE Baptised by the pastor, Fr. Vaitkevičius. Godparents: Pranciškus Bačiūnas and Valentina Milčienė [?].
 1 DEAT
 2 DATE 10 FEB 2011
 2 ADDR
@@ -217,6 +232,7 @@
 1 FAMS @F6000000014526546813@
 1 RFN geni:6000000014526139104
 1 NOTE Full name "Algirdas-Vladislovas" per Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
+1 NOTE The 1938 baptism act writes the second name as "Ladislovas" [?], not "Vladislovas". Both are kept as names; the act is the primary record.
 1 CHAN
 2 DATE 28 NOV 2016
 3 TIME 12:06:43
@@ -424,6 +440,15 @@
 3 CITY Houston
 3 STAE TX
 3 CTRY United States
+1 RESI
+2 DATE 1938
+2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
+2 SOUR @S9000000007@
+3 PAGE act No. 73
+1 SOUR @S9000000006@
+2 PAGE act No. 57 (child, aged 25)
+1 SOUR @S9000000007@
+2 PAGE act No. 73 (father; "Vincentas, Adomo sūnus, Kareiva")
 1 FAMC @F6000000014526327266@
 1 FAMS @F6000000014526166038@
 1 RFN geni:6000000014526157188
@@ -445,6 +470,13 @@
 1 SEX F
 1 BIRT
 2 DATE 25 AUG 1909
+1 RESI
+2 DATE 1938
+2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
+2 SOUR @S9000000007@
+3 PAGE act No. 73
+1 SOUR @S9000000007@
+2 PAGE act No. 73 (mother; "Mikalina Bačiūnaitė")
 1 FAMC @F6000000014526140240@
 1 FAMS @F6000000014526166038@
 1 RFN geni:6000000014526255053
@@ -1192,6 +1224,16 @@
 2 DATE 14 OCT 1885
 1 DEAT
 2 DATE 29 SEP 1937
+2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
+2 SOUR @S9000000006@
+3 PAGE act No. 57
+2 NOTE The act gives her age as 52 (the tree's birth date makes her 51) and calls her the daughter of Povilas Staškauskas. The illness is not read.
+1 BURI
+2 DATE 1 OCT 1937
+2 PLAC Čekiškės kapinės
+2 SOUR @S9000000006@
+3 PAGE act No. 57
+2 NOTE Burial date read as 1 October [?]; buried by Fr. Karvelis.
 1 FAMC @F6000000014526201242@
 1 FAMS @F6000000014526327266@
 1 RFN geni:6000000014526139435
@@ -1211,6 +1253,13 @@
 1 BIRT
 2 DATE 21 NOV 1888
 2 SOUR @S9000000001@
+1 RESI
+2 DATE 1937
+2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
+2 SOUR @S9000000006@
+3 PAGE act No. 57
+1 SOUR @S9000000006@
+2 PAGE act No. 57 (widower, aged 49)
 1 FAMC @F6000000014526358260@
 1 FAMS @F6000000014526327266@
 1 RFN geni:6000000014526161198
@@ -1955,6 +2004,8 @@
 1 FAMC @F9000000001@
 1 FAMS @F6000000014526358260@
 1 RFN geni:6000000014526347149
+1 SOUR @S9000000005@
+2 PAGE act No. 6 (bride, maiden, aged 18)
 1 NOTE Parents Pranciškus Vaičiūnas and Marijona Balčiūtė added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09; their dates are unknown.
 1 CHAN
 2 DATE 16 JUL 2025
@@ -1973,6 +2024,9 @@
 2 DATE 29 DEC 1838
 1 DEAT
 2 DATE 13 MAR 1892
+1 SOUR @S9000000005@
+2 PAGE act No. 6 (groom, peasant, bachelor, aged 35)
+1 NOTE In the 1874 Russian act his surname is written Корейва (Koreiva).
 1 FAMC @F6000000014526205499@
 1 FAMS @F6000000014526358260@
 1 RFN geni:6000000014526358256
@@ -3002,6 +3056,8 @@
 2 DATE 20 DEC 1876
 1 SOUR @S9000000004@
 2 PAGE act No. 104 (mother, "z Kaluszków")
+1 SOUR @S9000000005@
+2 PAGE act No. 6 (mother of the groom, Petronela, from the Kaluškas)
 1 FAMC @F6000000014526273180@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526205495
@@ -3024,6 +3080,8 @@
 2 DATE 28 SEP 1894
 1 SOUR @S9000000004@
 2 PAGE act No. 104 (father, Marcin)
+1 SOUR @S9000000005@
+2 PAGE act No. 6 (father of the groom, Martynas)
 1 FAMC @F6000000014526163347@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526175430
@@ -13086,6 +13144,9 @@
 0 @F6000000014526358260@ FAM
 1 MARR
 2 DATE 3 FEB 1874
+2 SOUR @S9000000005@
+3 PAGE act No. 6
+2 NOTE The act is in Russian and gives one date, 3 February, with banns on 20 and 27 January and 2 February. Those days are Sundays only if the dates are Old Style, which would make the marriage 15 Feb 1874 Gregorian. Not settled; date left unchanged.
 1 WIFE @I6000000014526347149@
 1 HUSB @I6000000014526358256@
 1 CHIL @I6000000132433278073@
@@ -14427,6 +14488,8 @@
 2 SURN Vaičiūnas
 1 SEX M
 1 FAMS @F9000000001@
+1 SOUR @S9000000005@
+2 PAGE act No. 6 (father of the bride, Pranciškus)
 1 NOTE Added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
 0 @I9000000002@ INDI
 1 NAME Marijona /Balčiūtė/
@@ -14434,6 +14497,8 @@
 2 SURN Balčiūtė
 1 SEX F
 1 FAMS @F9000000001@
+1 SOUR @S9000000005@
+2 PAGE act No. 6 (mother of the bride, Marijona née Balčiūtė [?])
 1 NOTE Added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
 0 @F9000000001@ FAM
 1 HUSB @I9000000001@
@@ -14461,4 +14526,26 @@
 1 NOTE Entry in a printed Polish parish register form (columns), not a narrative act like fond 1627. Born 22 Sep, baptised 23 Sep 1834 by a vicar whose surname was not read.
 1 NOTE Parents: Marcin and Petronela [?] née Kaluszka, married. The father's surname is written like Kareiw- but is hard to read. Godparents: Tadeusz Wajciunas [?] and Helena, wife of Bartłomiej Rozynkiewicz [?].
 1 NOTE The village (reads like Dahiąg [?]) and the parish church (reads like Cz[?]kiej [?]) were not read. They would show where Martynas Mykolas Kareiva lived in 1834.
+0 @S9000000005@ SOUR
+1 TITL Marriage entry No. 6, 3 February 1874 (Jonas Koreiva and Rozalija Vaičiūnaitė)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy of a register entry
+1 REFN LVIA f. 669, ap. 9, 1874, b. 28, l. 109v and No. 6
+1 NOTE Russian-language parish register form. Groom: peasant Jonas Koreiva (Корейва), bachelor, 35. Bride: Rozalija Vaičiūnaitė, maiden, 18. Both of the Roman Catholic faith.
+1 NOTE Parents: Martynas and Petronela née Kaluška (groom); Pranciškus and Marijona Vaičiūnas née Balčiūtė [?] (bride). One witness reads Antanas Kareiva [?].
+1 NOTE Banns on 20 and 27 January and 2 February. Read from a photograph; not checked against the paper copy.
+0 @S9000000006@ SOUR
+1 TITL Čekiškė parish, death entry No. 57, 29 September 1937 (Eleonora Kareivienė née Staškauskaitė)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy of a register entry
+1 REFN LVIA f. 1671, ap. 18, 1937, b. 42, l. 81 and No. 57
+1 NOTE Lithuanian-language register form. Died in Dokių kaimas, Čekiškės valsčius, Kaunas apskritis; married, 52, a farmer; daughter of Povilas Staškauskas.
+1 NOTE Survivors: husband Adomas Kareiva (49) and children Vincentas (25), Kazimieras [?] (23), Vytautas-Mikalojus (8), Jadvyga (15) and Genovaitė (14). Buried in Čekiškė cemetery (1 October [?]) by Fr. Karvelis.
+0 @S9000000007@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 73, 15 August 1938 (Algirdas-Ladislovas Kareiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy of a register entry
+1 REFN LVIA f. 1671, ap. 18, 1938, b. 43, l. 134 and No. 73
+1 NOTE Born 14 August 1938 in Dokių kaimas, Čekiškė parish; baptised 15 August in Čekiškė church by the pastor, Fr. Vaitkevičius.
+1 NOTE Parents: Vincentas, Adomo sūnus, Kareiva and Mikalina Bačiūnaitė, legally married, farmers registered at Čekiškės valsčius, Kaunas apskritis. Godparents: Pranciškus Bačiūnas and Valentina Milčienė [?]. The second name reads Ladislovas [?].
 0 TRLR
