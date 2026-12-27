@@ -482,6 +482,16 @@
 1 SEX F
 1 BIRT
 2 DATE 25 AUG 1909
+2 PLAC Dokiai, Čekiškės parapija
+2 SOUR @S9000000018@
+3 PAGE act No. 129
+2 NOTE The date is most likely Old Style (7 September in the Gregorian calendar). Left as written.
+1 CHR
+2 DATE 25 AUG 1909
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000018@
+3 PAGE act No. 129
+2 NOTE Baptised Michalina by the vicar, Fr. K. Marma. Godparents: Kazimieras Cinkus and Anelė Bačiūnaitė, unmarried.
 1 RESI
 2 DATE 1938
 2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
@@ -1487,6 +1497,9 @@
 1 SEX M
 1 SOUR @S9000000010@
 2 PAGE act No. 30 (father of the bride, "Juozapas Bačiūnas")
+1 SOUR @S9000000018@
+2 PAGE act No. 129 (father, "Іосифъ Станиславовъ", peasant of Vilkija volost)
+1 FAMC @F9000000003@
 1 FAMS @F6000000014526140240@
 1 RFN geni:6000000014526140236
 1 CHAN
@@ -1504,6 +1517,8 @@
 1 SEX F
 1 SOUR @S9000000010@
 2 PAGE act No. 30 (mother of the bride, "Antanina Radzevičiūtė")
+1 SOUR @S9000000018@
+2 PAGE act No. 129 (mother, "изъ Радзевичей")
 1 FAMS @F6000000014526140240@
 1 RFN geni:6000000014526156129
 1 CHAN
@@ -2134,11 +2149,18 @@
 1 SEX M
 1 BIRT
 2 DATE 29 DEC 1838
+2 SOUR @S9000000017@
+3 PAGE act No. 157
+2 NOTE Conflict: the baptism act with this date (Jan Koreywa, born in Dokiai) names the parents as Maciej and Petronela "z Łosiów", not Martynas and Petronėlė Kaluškaitė. It may be a clerk's error or a different Jan. Not settled; see RESEAR
+3 CONC CH.md, section 7.
 1 DEAT
 2 DATE 13 MAR 1892
 1 SOUR @S9000000005@
 2 PAGE act No. 6 (groom, peasant, bachelor, aged 35)
 1 NOTE In the 1874 Russian act his surname is written Корейва (Koreiva) and he is said to be from "Дакъ", probably Dokiai [?].
+1 NOTE His parents Martynas and Petronėlė Kaluškaitė rest on the 1874 marriage act (S9000000005), which names them, and not on the 1838 baptism act.
+1 SOUR @S9000000019@
+2 PAGE act No. 72 (father of the deceased, by patronymic "Ивановъ")
 1 FAMC @F6000000014526205499@
 1 FAMS @F6000000014526358260@
 1 RFN geni:6000000014526358256
@@ -2159,8 +2181,21 @@
 2 DATE 1 FEB 1875
 1 DEAT
 2 DATE 24 OCT 1913
+2 PLAC Dokiai, Čekiškės parapija
+2 CAUS paralysis (отъ паралича)
+2 SOUR @S9000000019@
+3 PAGE act No. 72
+2 NOTE The act gives his age as 39; the tree's birth date makes him 38. The date is most likely Old Style (6 November in the Gregorian calendar).
+1 BURI
+2 DATE OCT 1913
+2 PLAC Čekiškės kapinės
+2 SOUR @S9000000019@
+3 PAGE act No. 72
+2 NOTE Buried by Fr. Lukšas. The day is not read; see TYPOGRAPHY.md.
 1 OCCU
+1 NOTE In the 1913 act he is "Казимиръ Ивановъ Корейво" (Kazimieras, son of Jonas, Koreiva).
 1 FAMC @F6000000014526358260@
+1 FAMS @F9000000002@
 1 RFN geni:6000000132433278073
 1 CHAN
 2 DATE 16 JUL 2025
@@ -14649,10 +14684,35 @@
 1 SOUR @S9000000005@
 2 PAGE act No. 6 (mother of the bride, Marijona née Balčiūtė [?])
 1 NOTE Added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
+0 @I9000000003@ INDI
+1 NAME Marcijona /Paskalskaitė/
+2 GIVN Marcijona
+2 SURN Paskalskaitė
+2 _MARNM Kareivienė
+1 SEX F
+1 FAMS @F9000000002@
+1 SOUR @S9000000019@
+2 PAGE act No. 72 (surviving wife, "Марціанну изъ Паскальскихъ")
+1 NOTE Added from the 1913 death act of her husband Kazimieras. The Lithuanian form of her name is my rendering of the Russian.
+0 @I9000000004@ INDI
+1 NAME Stanislovas /Bačiūnas/
+2 GIVN Stanislovas
+2 SURN Bačiūnas
+1 SEX M
+1 FAMS @F9000000003@
+1 SOUR @S9000000018@
+2 PAGE act No. 129 (known only from his son's patronymic, "Станиславовъ")
+1 NOTE Added from the patronymic of Juozas Bačiūnas in the 1909 baptism act. The act does not name him directly; dates and wife are unknown.
 0 @F9000000001@ FAM
 1 HUSB @I9000000001@
 1 WIFE @I9000000002@
 1 CHIL @I6000000014526347149@
+0 @F9000000002@ FAM
+1 HUSB @I6000000132433278073@
+1 WIFE @I9000000003@
+0 @F9000000003@ FAM
+1 HUSB @I9000000004@
+1 CHIL @I6000000014526140236@
 0 @S9000000001@ SOUR
 1 TITL Kareivų šeimos genealoginė lentelė (Kareiva family genealogical table)
 1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
@@ -14763,4 +14823,25 @@
 1 PUBL Photocopy certified 2010-12-07
 1 REFN LVIA f. 1671, ap. 18, 1933, b. 28, l. 179 and No. 77
 1 NOTE Born 5 June 1933 in Dokių kaimas. Parents: Vincentas, son of Adomas, Kareiva and Mikalina Bačiūnaitė, farmers.
+0 @S9000000017@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 157, 29 December 1838 (Jan Koreywa)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 669, ap. 1, 1838, b. 878, l. 146v and No. 157
+1 NOTE In Polish. Jan, born and baptised 29 December 1838, village "we wsi Dakiach" (Dokiai). Baptised by the vicar, Fr. Józef Męstowicz [?].
+1 NOTE Parents: "Macieja y Petroneli z Łosiów Koreywów". Godparents: Mateusz Laudański [?] and Wiktoria, wife of Jerzy Bachanowicz [?].
+0 @S9000000018@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 129, 25 August 1909 (Michalina Bačiūnaitė)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1909, b. 11, l. 171 and No. 129
+1 NOTE In Russian. Born and baptised 25 August 1909 in Dokiai ("Дакяхъ"). Parents: Іосифъ Станиславовъ and Антонина изъ Радзевичей, Бачунасъ.
+1 NOTE A later note is written across the number columns; see TYPOGRAPHY.md.
+0 @S9000000019@ SOUR
+1 TITL Čekiškė parish, death entry No. 72, 24 October 1913 (Kazimieras Koreiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1913, b. 14, l. 37v and No. 72
+1 NOTE In Russian. Died in Dokiai ("Дакияхъ") of paralysis, aged 39, peasant of Vilkija volost. Left a wife, Марціанна изъ Паскальскихъ; no children are mentioned.
+1 NOTE The surname is written Корейво in the text and the margin.
 0 TRLR

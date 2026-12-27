@@ -95,6 +95,83 @@ Zoomed crops of handwritten words that were hard to read, with the reading used 
 - **Status:** open
 - **Used in:** Eleonora Staškauskaitė, baptism note
 
+### 1838, father of Jan Koreywa
+
+![1838, father of Jan Koreywa](assets/typography/1838-no157-father.png)
+
+- **Source:** LVIA f. 669, ap. 1, 1838, b. 878, l. 146v, No. 157
+- **Letters as written:** Macieja y
+- **Reading:** Maciej (genitive Macieja).
+- **Why:** The word is clear. It is listed because the tree expects Marcin.
+- **Status:** open: the word is read, but which family it means is not settled
+- **Used in:** Jonas Kareiva, birth note; RESEARCH.md, lead 7
+
+### 1838, maiden name of Jan's mother
+
+![1838, maiden name of Jan's mother](assets/typography/1838-no157-maiden-name.png)
+
+- **Source:** LVIA f. 669, ap. 1, 1838, b. 878, l. 146v, No. 157
+- **Letters as written:** z Łosiów Ko.
+- **Reading:** Łoś (or Łosis). Also possible: Łasiów.
+- **Why:** The other acts have Kaluszka or Kałyszko, which does not fit these letters.
+- **Status:** open
+- **Used in:** Jonas Kareiva, birth note; RESEARCH.md, lead 7
+
+### 1838, surname of the godfather
+
+![1838, surname of the godfather](assets/typography/1838-no157-godfather.png)
+
+- **Source:** LVIA f. 669, ap. 1, 1838, b. 878, l. 146v, No. 157
+- **Letters as written:** Lau[?]anski
+- **Reading:** Laudański. Also possible: Lauxański.
+- **Why:** A fold line crosses the doubtful letter.
+- **Status:** open
+- **Used in:** note on the 1838 source
+
+### 1838, surname of the godmother's husband
+
+![1838, surname of the godmother's husband](assets/typography/1838-no157-godmother-husband.png)
+
+- **Source:** LVIA f. 669, ap. 1, 1838, b. 878, l. 146v, No. 157
+- **Letters as written:** Bachano / wicza
+- **Reading:** Bachanowicz.
+- **Why:** The word is split over two lines.
+- **Status:** open
+- **Used in:** note on the 1838 source
+
+### 1913, wife of Kazimieras Koreiva
+
+![1913, wife of Kazimieras Koreiva](assets/typography/1913-no72-wife.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1913, b. 14, l. 37v, No. 72
+- **Letters as written:** Марціа / нну изъ Паскаль / скихъ
+- **Reading:** Marcijona, née Paskalska.
+- **Why:** The letters are fairly clear. The Lithuanian surname form (Paskalskaitė or another) is a guess.
+- **Status:** open
+- **Used in:** Marcijona Paskalskaitė, new person
+
+### 1913, burial day of Kazimieras Koreiva
+
+![1913, burial day of Kazimieras Koreiva](assets/typography/1913-no72-burial-day.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1913, b. 14, l. 37v, No. 72
+- **Letters as written:** Лукшасъ [blot] [?] сего октября
+- **Reading:** Not read. The day is between 24 and 31 October.
+- **Why:** Ink covers the end of the line, and the first sign on the next line could be a number.
+- **Status:** open
+- **Used in:** Kazimieras Kareiva, burial
+
+### 1909, later note beside Michalina's baptism
+
+![1909, later note beside Michalina's baptism](assets/typography/1909-no129-margin.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1909, b. 11, l. 171, No. 129
+- **Letters as written:** 24/IV-[?]3, N 250, and a signature
+- **Reading:** Probably a date and a document number.
+- **Why:** The year could be 53 or 63. It may record a certificate issued later.
+- **Status:** open
+- **Used in:** note on the 1909 source
+
 ## Settled
 
 ### Village of the Kareiva family, 1834 to 1874: Dokiai
