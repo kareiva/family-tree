@@ -238,7 +238,72 @@ Zoomed crops of handwritten words that were hard to read, with the reading used 
 - **Status:** open
 - **Used in:** Adomas Koreiva, baptism note
 
+### 1876, Petronėlė's maiden name
+
+![1876, Petronėlė's maiden name](assets/typography/1876-no106-maiden-name.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1876, b. 4, l. 139v, No. 106
+- **Letters as written:** изъ Калу[?]евичей
+- **Reading:** Калуневичъ or Калукевичъ. Compare Kałyszkiewicz [?] in 1841.
+- **Why:** One letter after у is unclear. Both this act and the one of 1841 have an ending in -евичъ or -kiewicz, unlike Kaluszka in 1834.
+- **Status:** open
+- **Used in:** Petronėlė Kaluškaitė, name note
+
+### 1875, name of the priest
+
+![1875, name of the priest](assets/typography/1875-no17-priest.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1875, b. 3, l. 191, No. 17
+- **Letters as written:** Кс. З. Лемонтомъ
+- **Reading:** З. Лемонтъ.
+- **Why:** The middle letters are blotted.
+- **Status:** open
+- **Used in:** Kazimieras Kareiva (1875), baptism note
+
+### 1875, surname of the godmother's husband
+
+![1875, surname of the godmother's husband](assets/typography/1875-no17-godmother-husband.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1875, b. 3, l. 191, No. 17
+- **Letters as written:** Адама Ш[?]мкай / та
+- **Reading:** Šimkaitis.
+- **Why:** The second letter is run together with the first.
+- **Status:** open
+- **Used in:** Kazimieras Kareiva (1875), baptism note
+
+### 1879, cemetery where Michalina was buried
+
+![1879, cemetery where Michalina was buried](assets/typography/1879-no128-cemetery.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1879, b. 4, l. 181v, No. 128
+- **Letters as written:** Дакевскомъ клад / бищѣ
+- **Reading:** Dokiai village cemetery.
+- **Why:** The adjective fits Даки (Dokiai).
+- **Status:** open
+- **Used in:** Michalina Kareivaitė, burial
+
+### 1887, cemetery where the infant Rozalija was buried
+
+![1887, cemetery where the infant Rozalija was buried](assets/typography/1887-no110-cemetery.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1887, b. 7, l. 92v, No. 110
+- **Letters as written:** Кру / во[?]дскомъ
+- **Reading:** Крувондскомъ, probably Krūvandai, a village in Kaunas district.
+- **Why:** The letter before д looks like й or н.
+- **Status:** open
+- **Used in:** Rozalija Kareivaitė, burial
+
 ## Settled
+
+### 1892, Jonas's father: Martynas
+
+![1892, Янъ Мартиновъ Корейво](assets/typography/1892-no55-patronymic.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1892, b. 7, l. 156v, No. 55
+- **Letters as written:** (скон)чался Янъ Марти / новъ Корейво отъ
+- **Reading:** "Jonas, son of Martynas, Koreiva died of".
+- **Settled by:** the letters are clear, and the 1874 and 1876 acts name the same father.
+- **Used in:** Jonas Kareiva; RESEARCH.md, lead 7.
 
 ### The surname of one couple, 1877 and 1879: Kareiva and Koreiva
 

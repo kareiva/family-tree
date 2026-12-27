@@ -1353,6 +1353,10 @@
 1 SOUR @S9000000014@
 2 PAGE act No. 18 (father of the child)
 1 NOTE A later note beside his baptism, in Lithuanian, reads "1951-I-16 gauta" (received), so someone used or requested the entry in January 1951.
+1 SOUR @S9000000030@
+2 PAGE act No. 29 (child, alive at the mother's death)
+1 SOUR @S9000000031@
+2 PAGE act No. 55 (child, alive at the father's death)
 1 FAMC @F6000000014526358260@
 1 FAMS @F6000000014526327266@
 1 RFN geni:6000000014526161198
@@ -2138,6 +2142,17 @@
 2 DATE ABT 1856
 1 DEAT
 2 DATE 18 FEB 1892
+2 PLAC Dokiai, Čekiškės parapija
+2 CAUS typhus or typhoid (отъ тифа)
+2 SOUR @S9000000030@
+3 PAGE act No. 29
+2 NOTE The act gives her age as 40; the tree's estimate makes her about 36, from her age of 18 in 1874. It calls her Францевна (daughter of Pranciškus), née Vaičiūnaitė.
+1 BURI
+2 DATE 20 FEB 1892
+2 PLAC Čekiškės kapinės
+2 SOUR @S9000000030@
+3 PAGE act No. 29
+2 NOTE Buried by Fr. Далецкій.
 1 FAMC @F9000000001@
 1 FAMS @F6000000014526358260@
 1 RFN geni:6000000014526347149
@@ -2165,12 +2180,26 @@
 3 CONC CH.md, section 7.
 1 DEAT
 2 DATE 13 MAR 1892
+2 PLAC Dokiai, Čekiškės parapija
+2 CAUS typhus or typhoid (отъ тифа)
+2 SOUR @S9000000031@
+3 PAGE act No. 55
+2 NOTE The act calls him "Янъ Мартиновъ Корейво" (Jonas, son of Martynas) and gives his age as 48. The tree's birth date makes him 53, and his age of 35 in 1874 also points to about 1838. Widower of Rozalija, who died 24 days before him.
+1 BURI
+2 DATE 15 MAR 1892
+2 PLAC Čekiškės kapinės
+2 SOUR @S9000000031@
+3 PAGE act No. 55
+2 NOTE Buried by Fr. Далецкій.
 1 SOUR @S9000000005@
 2 PAGE act No. 6 (groom, peasant, bachelor, aged 35)
 1 NOTE In the 1874 Russian act his surname is written Корейва (Koreiva) and he is said to be from "Дакъ", probably Dokiai [?].
 1 NOTE His parents Martynas and Petronėlė Kaluškaitė rest on the 1874 marriage act (S9000000005), which names them, and not on the 1838 baptism act.
 1 SOUR @S9000000019@
 2 PAGE act No. 72 (father of the deceased, by patronymic "Ивановъ")
+1 SOUR @S9000000027@
+2 PAGE act No. 106 (son, named among the surviving children of Petronėlė and Martynas)
+1 NOTE That he was the son of Martynas and Petronėlė is confirmed by three acts: his marriage (1874), his mother's death (1876) and his own death (1892).
 1 FAMC @F6000000014526205499@
 1 FAMS @F6000000014526358260@
 1 RFN geni:6000000014526358256
@@ -2189,6 +2218,15 @@
 1 SEX M
 1 BIRT
 2 DATE 1 FEB 1875
+2 PLAC Dokiai, Čekiškės parapija
+2 SOUR @S9000000026@
+3 PAGE act No. 17
+1 CHR
+2 DATE 2 FEB 1875
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000026@
+3 PAGE act No. 17
+2 NOTE Baptised by Fr. З. Лемонтъ [?]. Godparents: Onufras Stankevičius and Petronėlė, wife of Adomas Шимкайтъ [?].
 1 DEAT
 2 DATE 24 OCT 1913
 2 PLAC Dokiai, Čekiškės parapija
@@ -2204,6 +2242,10 @@
 2 NOTE Buried by Fr. Lukšas. The day is not read; see TYPOGRAPHY.md.
 1 OCCU
 1 NOTE In the 1913 act he is "Казимиръ Ивановъ Корейво" (Kazimieras, son of Jonas, Koreiva).
+1 SOUR @S9000000030@
+2 PAGE act No. 29 (child, alive at the mother's death)
+1 SOUR @S9000000031@
+2 PAGE act No. 55 (child, alive at the father's death)
 1 FAMC @F6000000014526358260@
 1 FAMS @F9000000002@
 1 RFN geni:6000000132433278073
@@ -2233,6 +2275,10 @@
 2 NOTE Baptised Иванъ by the vicar, Fr. Pawłowski. Godparents, of the gentry: Leonard [?] and Marcjanna [?], unmarried; surnames not read, see TYPOGRAPHY.md.
 1 DEAT
 2 DATE 24 JAN 1902
+1 SOUR @S9000000030@
+2 PAGE act No. 29 (child, alive at the mother's death)
+1 SOUR @S9000000031@
+2 PAGE act No. 55 (child, alive at the father's death)
 1 FAMC @F6000000014526358260@
 1 RFN geni:6000000014526322281
 1 CHAN
@@ -2259,6 +2305,10 @@
 2 SOUR @S9000000023@
 3 PAGE act No. 83
 2 NOTE Baptised by Fr. Dobkevičius. Godparents: Jurgis Пацевичъ [?] and Marijona Stankevičiūtė, unmarried.
+1 SOUR @S9000000030@
+2 PAGE act No. 29 (child, alive at the mother's death)
+1 SOUR @S9000000031@
+2 PAGE act No. 55 (child, alive at the father's death)
 1 FAMC @F6000000014526358260@
 1 FAMS @F6000000020573772919@
 1 RFN geni:6000000014526148897
@@ -2277,6 +2327,17 @@
 2 DATE 1 NOV 1887
 1 DEAT
 2 DATE 8 DEC 1887
+2 PLAC Dokiai, Čekiškės parapija
+2 CAUS consumption (отъ чахотки)
+2 SOUR @S9000000029@
+3 PAGE act No. 110
+2 NOTE The act gives her age as 1 month, which fits the birth date.
+1 BURI
+2 DATE 11 DEC 1887
+2 PLAC Krūvandų kapinės [?]
+2 SOUR @S9000000029@
+3 PAGE act No. 110
+2 NOTE Buried by the parishioners themselves. The cemetery reads "Крувондскомъ" [?], probably Krūvandai; see TYPOGRAPHY.md.
 1 FAMC @F6000000014526358260@
 1 RFN geni:6000000014526287252
 1 CHAN
@@ -2303,6 +2364,8 @@
 2 SOUR @S9000000021@
 3 PAGE act No. 169
 2 NOTE Baptised by Fr. Józef Кравчетон [?]. Godparents: Kazimieras Vaičiūnas and Aleksandra, wife of a man whose name is not read; see TYPOGRAPHY.md.
+1 SOUR @S9000000031@
+2 PAGE act No. 55 (not named among the surviving children; may have died before 13 Mar 1892)
 1 FAMC @F6000000014526358260@
 1 RFN geni:6000000014526252441
 1 CHAN
@@ -2327,6 +2390,8 @@
 2 SOUR @S9000000024@
 3 PAGE act No. 164
 2 NOTE Baptised Anna by the parish priest, Fr. Vaitkevičius. Godparents: Antanas Stankevičius and Petronėlė, wife of Kazimieras Vaičiūnas.
+1 SOUR @S9000000031@
+2 PAGE act No. 55 (not named among the surviving children; may have died before 13 Mar 1892)
 1 FAMC @F6000000014526358260@
 1 RFN geni:6000000014526165966
 1 CHAN
@@ -2353,6 +2418,17 @@
 2 NOTE Baptised Michalina by the vicar, Fr. Kukevičius [?]. Godparents: Jan Balsys and Józefa Vaičiūnaitė, unmarried.
 1 DEAT
 2 DATE 19 NOV 1879
+2 PLAC Dokiai, Čekiškės parapija
+2 CAUS croup (отъ крупа)
+2 SOUR @S9000000028@
+3 PAGE act No. 128
+2 NOTE The act gives her age as 3; by her baptism she was 2 and a half.
+1 BURI
+2 DATE 21 NOV 1879
+2 PLAC Dokių kapinės
+2 SOUR @S9000000028@
+3 PAGE act No. 128
+2 NOTE Buried by the parishioners themselves. The cemetery reads "Дакевскомъ"; see TYPOGRAPHY.md.
 1 FAMC @F6000000014526358260@
 1 RFN geni:6000000014526153901
 1 CHAN
@@ -2366,6 +2442,10 @@
 2 GIVN Ieva
 2 SURN Kareivaitė
 1 SEX F
+1 SOUR @S9000000030@
+2 PAGE act No. 29 (child, alive at the mother's death)
+1 SOUR @S9000000031@
+2 PAGE act No. 55 (child, alive at the father's death)
 1 FAMC @F6000000014526358260@
 1 RFN geni:6000000014526155361
 1 CHAN
@@ -3256,6 +3336,17 @@
 2 DATE ABT 1814
 1 DEAT
 2 DATE 20 DEC 1876
+2 PLAC Dokiai, Čekiškės parapija
+2 CAUS old age (отъ старости)
+2 SOUR @S9000000027@
+3 PAGE act No. 106
+2 NOTE The act gives her age as about 60; the tree's birth estimate makes her about 62. She left a widower, Martynas, two sons, Jonas and Vincentas, and a daughter, Jozefata.
+1 BURI
+2 DATE 22 DEC 1876
+2 PLAC Čekiškės kapinės
+2 SOUR @S9000000027@
+3 PAGE act No. 106
+2 NOTE Buried by the vicar, Fr. J. Kukevičius.
 1 SOUR @S9000000004@
 2 PAGE act No. 104 (mother, "z Kaluszków")
 1 SOUR @S9000000005@
@@ -3265,6 +3356,7 @@
 1 SOUR @S9000000012@
 2 PAGE act No. 12 (mother, maiden name written like "Kałyszkiewicz" [?])
 1 NOTE Maiden name in the acts: Kaluszka (1834), Kałyszko (1836), Kałyszkiewicz [?] (1841) and Кал?шко (1874). All are treated as forms of Kaluškaitė; see TYPOGRAPHY.md.
+1 NOTE The 1876 death act writes her maiden name like Калу[?]евичей; see TYPOGRAPHY.md.
 1 FAMC @F6000000014526273180@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526205495
@@ -3293,6 +3385,10 @@
 2 PAGE act No. 99 (father, Marcin)
 1 SOUR @S9000000012@
 2 PAGE act No. 12 (father, Marcin)
+1 SOUR @S9000000027@
+2 PAGE act No. 106 (widower of Petronėlė)
+1 SOUR @S9000000031@
+2 PAGE act No. 55 (father of the deceased, by patronymic "Мартиновъ")
 1 FAMC @F6000000014526163347@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526175430
@@ -3321,6 +3417,8 @@
 3 PAGE act No. 104
 1 NOTE Baptism act (Polish, LVIA f. 669) gives her name as Jozefata, born 22 Sep and baptised 23 Sep 1834. Village and parish are named in the act but were not read; see RESEARCH.md, section 2.
 1 NOTE On a second reading the parish is Čekiškė and the village is probably Dokiai [?].
+1 SOUR @S9000000027@
+2 PAGE act No. 106 (daughter, alive at her mother's death)
 1 FAMC @F6000000014526205499@
 1 RFN geni:6000000014526227628
 1 CHAN
@@ -3347,6 +3445,8 @@
 2 SOUR @S9000000011@
 3 PAGE act No. 99
 2 NOTE Baptised by the vicar, Fr. Mateusz [?]; surname unclear, see TYPOGRAPHY.md. Godparents: Jan Marcynkiewicz and Maryanna, wife of Paweł Woytkiewicz.
+1 SOUR @S9000000027@
+2 PAGE act No. 106 (not named among the surviving children; may have died before 20 Dec 1876)
 1 FAMC @F6000000014526205499@
 1 RFN geni:6000000014526139705
 1 CHAN
@@ -3373,6 +3473,8 @@
 2 SOUR @S9000000012@
 3 PAGE act No. 12
 2 NOTE Baptised by the vicar, Fr. Jędrzej Szwoykun [?], see TYPOGRAPHY.md. Godparents: Paweł Woytkiewicz and Rozalia, wife of Antoni Budrewicz.
+1 SOUR @S9000000027@
+2 PAGE act No. 106 (not named among the surviving children; may have died before 20 Dec 1876)
 1 FAMC @F6000000014526205499@
 1 RFN geni:6000000014526157593
 1 CHAN
@@ -3399,6 +3501,8 @@
 2 DATE 9 DEC 1842
 1 DEAT
 2 DATE 14 FEB 1922
+1 SOUR @S9000000027@
+2 PAGE act No. 106 (son, alive at his mother's death)
 1 FAMC @F6000000014526205499@
 1 RFN geni:6000000014526227683
 1 OBJE
@@ -13399,6 +13503,12 @@
 1 SOUR @S9000000025@
 2 PAGE act No. 164 (parents of Adomas)
 1 NOTE The surname of this couple is written Карейвовъ in the 1877 baptism and Корейвовъ in the five baptisms from 1879 to 1888. Same parents, village and parish, so Koreiva and Kareiva are one surname.
+1 SOUR @S9000000026@
+2 PAGE act No. 17 (parents of Kazimieras)
+1 SOUR @S9000000028@
+2 PAGE act No. 128 (parents of Michalina)
+1 SOUR @S9000000029@
+2 PAGE act No. 110 (parents of Rozalija)
 1 WIFE @I6000000014526347149@
 1 HUSB @I6000000014526358256@
 1 CHIL @I6000000132433278073@
@@ -14742,6 +14852,8 @@
 1 FAMS @F9000000001@
 1 SOUR @S9000000005@
 2 PAGE act No. 6 (father of the bride, Pranciškus)
+1 SOUR @S9000000030@
+2 PAGE act No. 29 (father of the deceased, by patronymic "Францевна")
 1 NOTE Added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
 0 @I9000000002@ INDI
 1 NAME Marijona /Balčiūtė/
@@ -14954,4 +15066,46 @@
 1 REFN LVIA f. 1354, ap. 1, 1888, b. 8, l. 62v and No. 164
 1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar).
 1 NOTE Parents: Янъ and Розалія изъ Вайчюнасовъ Корейвовъ, peasants of Vilkija volost. Village "Дакяхъ". Later note in the margin: "1951-I-16 gauta".
+0 @S9000000026@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 17, 2 February 1875 (Kazimieras Koreiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1875, b. 3, l. 191 and No. 17
+1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar). Village "Дакяхъ", Dokiai.
+1 NOTE Parents: Иванъ and Розалія изъ Вайчюновъ Корейвовъ.
+0 @S9000000027@ SOUR
+1 TITL Čekiškė parish, death entry No. 106, 20 December 1876 (Petronėlė Koreivienė)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1876, b. 4, l. 139v and No. 106
+1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar). Village "Дакяхъ", Dokiai.
+1 NOTE Survivors: widower Мартинъ Корейва, sons Янъ and Викентій, daughter Іозефата.
+0 @S9000000028@ SOUR
+1 TITL Čekiškė parish, death entry No. 128, 19 November 1879 (Michalina Koreiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1879, b. 4, l. 181v and No. 128
+1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar). Village "Дакяхъ", Dokiai.
+1 NOTE Parents: Янъ and Розалія, née Vaičiūnaitė, Корейвовъ, of Vilkija volost, Čekiškė community.
+0 @S9000000029@ SOUR
+1 TITL Čekiškė parish, death entry No. 110, 8 December 1887 (Rozalija Koreiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1887, b. 7, l. 92v and No. 110
+1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar). Village "Дакяхъ", Dokiai.
+1 NOTE Parents: Янъ and Розалія изъ Войчуновъ Корейвовъ.
+0 @S9000000030@ SOUR
+1 TITL Čekiškė parish, death entry No. 29, 18 February 1892 (Rozalija Koreivienė née Vaičiūnaitė)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1892, b. 7, l. 154 and No. 29
+1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar). Village "Дакяхъ", Dokiai.
+1 NOTE Survivors: widower Янъ Корейва and children Казиміръ, Янъ, Адамъ, Антонина and Ева.
+0 @S9000000031@ SOUR
+1 TITL Čekiškė parish, death entry No. 55, 13 March 1892 (Jonas Koreiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1892, b. 7, l. 156v and No. 55
+1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar). Village "Дакяхъ", Dokiai.
+1 NOTE Surviving children: Казиміръ, Янъ, Адамъ, Антонина and Ева.
 0 TRLR
