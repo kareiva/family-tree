@@ -8,13 +8,48 @@ Last updated: 2026-12-27.
 
 | # | Lead | Status | Best next step |
 |---|---|---|---|
-| 1 | Is "Koreiva" the same name as modern "Kareiva"? | Well supported: one brother is Корейво in 1913 and the other Kareiva from 1922, both sons of Jonas | Find one act that gives both forms for one family |
-| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | Stops at parents Jurgis Kareiva and Magdalena Ivaškevičiūtė | Search the Čekiškė parish registers from before 1834 at LVIA |
+| 1 | Is "Koreiva" the same name as modern "Kareiva"? | Well supported: one brother is Корейво in 1913 and the other Kareiva from 1922, both sons of Jonas | See request C6 |
+| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | Stops at parents Jurgis Kareiva and Magdalena Ivaškevičiūtė | See requests C1 to C3 |
 | 3 | Parish and village for Trumpaliai/Trompole (Aivaras Kareiva, born 1960) | Parish unconfirmed, Puńsk likeliest | Check a gazetteer and the Puńsk registers |
-| 4 | Is Vincentas Lisauskas (born about 1872) from the Lisowski family of Chorążyce? | Plausible, not proven | Find a record naming Tomasz Lisowski |
+| 4 | Is Vincentas Lisauskas (born about 1872) from the Lisowski family of Chorążyce? | Plausible, not proven | Find a record naming Tomasz Lisowski; see requests U1 to U7 |
 | 5 | Tree data problems (merged generations, one conflicting birth, duplicates) | Listed, not fixed | Review one by one with sources |
-| 6 | Where was the Staškauskas family of Eleonora (born 1885) from? | One act, probably Tryškiai parish; village not identified | Confirm the village and look for her parents' marriage in the Tryškiai registers |
-| 7 | Is the Jan baptised on 29 December 1838 really Jonas, son of Martynas? | Conflict: the act names other parents | Search Čekiškė baptisms 1837 to 1840 for a Jan, son of Marcin |
+| 6 | Where was the Staškauskas family of Eleonora (born 1885) from? | One act, probably Tryškiai parish; village not identified | See requests T1 to T3 |
+| 7 | Is the Jan baptised on 29 December 1838 really Jonas, son of Martynas? | Conflict: the act names other parents | See requests C4 and C5 |
+
+## To do: archive requests
+
+Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one place. Tick an item when the record arrives and note the pull request that used it. Add new requests here, not in the sections below.
+
+**Čekiškė parish** (fonds 669, 1354 and 1671; family in Dokiai village)
+
+- [ ] **C1.** Marriage of Martynas Koreiva and Petronėlė Kaluškaitė, 24 October 1833. Should name their parents and villages. (Lead 2)
+- [ ] **C2.** Baptism of Martynas Koreiva, about 1809. Should name his parents, Jurgis and Magdalena in the tree. (Lead 2)
+- [ ] **C3.** Baptism of Vincentas, son of Martynas, 1842. (Lead 2)
+- [ ] **C4.** Baptisms from 1837 to 1840: a Jan, son of **Marcin** Koreywa. (Lead 7)
+- [ ] **C5.** Other children, or the marriage, of **Maciej** and Petronela Koreywa. If they exist, there were two families. (Lead 7)
+- [ ] **C6.** Baptism of Adomas, 21 November 1888. Should name his father Jonas and show the spelling of the surname. (Lead 1)
+- [ ] **C7.** Any act naming Ieva Kareivienė, godmother in Dokiai in 1932. (Lead 2)
+- [ ] **C8.** Marriage of Adomas Kareiva and Eleonora Staškauskaitė, about 1910; the parish is not known. (Lead 6)
+
+**Eleonora's parish, probably Tryškiai** (fond 669, ap. 8)
+
+- [ ] **T1.** Which parish does file 62 of 1885 cover? (Lead 6)
+- [ ] **T2.** The name of the village in act No. 155, l. 224v, of that file. (Lead 6)
+- [ ] **T3.** Marriage of Povilas Staškauskas and Ieva Smilgytė, before 1885. Should name their parents. (Lead 6)
+
+**Urdomin (Rudamina) parish** (fond 1627, ap. 1)
+
+- [ ] **U1.** Baptism of Adam Lisowski, about 1806 to 1808. Should name his parents. (Lead 4)
+- [ ] **U2.** Marriage of Adam Lisowski and Katarzyna Grabowska, before 1828. (Lead 4)
+- [ ] **U3.** Lisowski baptisms in Chorążyce, 1837 to 1840 and 1842 to 1848, all households. (Lead 4)
+- [ ] **U4.** Lisowski baptisms and marriages in Chorążyce, 1860s and 1870s, to find Tomasz and his marriage to Ewa/Ieva Mikalauska. (Lead 4)
+- [ ] **U5.** Birth of Vincentas Lisauskas, about 1872, probably in Russian. (Lead 4)
+- [ ] **U6.** Marriage of Vincentas Lisauskas and Marcelė Launikonytė, 1897; the tree says Lazdijai. (Lead 4)
+- [ ] **U7.** Other children of Józef Lisowski senior, about 1805 to 1825. (Lead 4)
+
+**General**
+
+- [ ] **G1.** Which records was the 2010 Kareiva genealogical table built from? (Lead 2)
 
 ## 1. Koreiva and Kareiva
 
@@ -36,7 +71,7 @@ Last updated: 2026-12-27.
 **Next steps.**
 - The Čekiškė acts place this line near Kaunas, not in Podlaskie, so the Geneteka hits above are probably other families. Search the Čekiškė registers first.
 - Search Geneteka marriages and deaths for the same spellings in Puńsk, Sejny and Smolniki.
-- Ask LVIA for the Čekiškė baptism of Adomas (21 November 1888). It should name his father Jonas and show the spelling used.
+- Archive request C6 in [To do: archive requests](#to-do-archive-requests).
 - Look for acts that name a father as Kareiwa/Korejwo and a child as Kareiva in the same village.
 
 ## 2. The end of the Kareiva line
@@ -58,9 +93,7 @@ Last updated: 2026-12-27.
 **Old Style dates.** The 1834 and 1874 acts come from the Russian Empire, so their dates are most likely Julian. The marriage of 3 February 1874 would be 15 February in the Gregorian calendar. The tree keeps the dates as written.
 
 **Next steps.**
-- Ask LVIA for the Čekiškė parish registers before 1834. The two records to look for are the marriage of Martynas and Petronėlė (24 October 1833) and Martynas's baptism (about 1809); either should name his parents and village.
-- Look in the same registers for Martynas's other children: Vincentas (1842), and Jonas, whose 1838 act is in doubt (section 7). The acts for Jozefata, Marijona and Juozas are found.
-- Ask LVIA which records the 2010 chart was built from.
+- Archive requests C1 to C3, C7 and G1 in [To do: archive requests](#to-do-archive-requests).
 - Find out who Ieva Kareivienė was, godmother in Dokiai in 1932. No one in the tree has that married name with that first name; she may belong to another branch in the village.
 
 ## 3. Trumpaliai/Trompole and the parish
@@ -119,13 +152,7 @@ Last updated: 2026-12-27.
 
 **What the third batch settled and left open.** Katarzyna died on 28 May 1855 and Adam was alive then. Jan was born on 15 July 1834, not about 1830; the 1856 marriage act gives his age as 26, which does not fit and needs re-checking. The 1833 death act still names an Adam Lisowski who reads as about 60 [?], so there may be an older Adam (born about 1773). Adam's parents are still unknown.
 
-**Next steps (ask LVIA for fond 1627, ap. 1).**
-- **Adam's own baptism (about 1806 to 1808) and his marriage to Katarzyna Grabowska (before 1828).** They would name his parents.
-- Baptisms in Chorążyce in 1837 to 1840 and 1842 to 1848, which are the gaps in Adam's family, and the other Lisowski households in Chorążyce.
-- Baptisms and marriages in Chorążyce in the 1860s and 1870s, to find Tomasz Lisowski and his marriage to Ewa/Ieva Mikalauska.
-- Vincentas's own birth about 1872, probably in Russian.
-- Vincentas Lisauskas and Marcelė Launikonytė, married 1897 (the tree says Lazdijai).
-- Births of Józef Sr.'s other children, about 1805 to 1825.
+**Next steps.** Archive requests U1 to U7 in [To do: archive requests](#to-do-archive-requests).
 
 **Main tree updated from the 1926 and 1930 acts** (no conflicts found, additions only): Antanas's birthplace (Margų palivarkas), residence in Pakirsniai and occupation; Magdalena's birthplace (Maišymai [?]); the marriage place and act details; Mykolas Juknelis's death place, burial and occupation; Ona Busilaitė's birth year (about 1885); and the two acts as sources `@S9000000002@` and `@S9000000003@`. The seven Juknelis children in the 1926 act match the seven in the tree by age.
 
@@ -165,9 +192,7 @@ Every change to the tree goes in as a pull request. The description of each pull
 **What is uncertain.** The parish is a reading of ornate handwriting. The village reads "Думблавкахъ" and has not been matched to a known place. Both words are in [TYPOGRAPHY.md](TYPOGRAPHY.md).
 
 **Next steps.**
-- Ask LVIA which parish file 62 of f. 669, ap. 8 covers. That settles the parish.
-- Look for the marriage of Povilas Staškauskas and Ieva Smilgytė, before 1885, in that parish. It should name their parents, who are missing from the tree.
-- Look for the marriage of Adomas and Eleonora (about 1910).
+- Archive requests T1 to T3 and C8 in [To do: archive requests](#to-do-archive-requests).
 
 ## 7. The 1838 baptism of Jonas
 
@@ -186,5 +211,4 @@ Every change to the tree goes in as a pull request. The description of each pull
 **What is not in doubt.** The 1874 marriage act names Jonas's parents as Marcin and Petronela, so the line through Martynas stands. Only the birth date is open. Nothing is changed in the tree.
 
 **Next steps.**
-- Ask LVIA to search Čekiškė baptisms from 1837 to 1840 for a Jan, son of Marcin Koreywa.
-- Ask whether other children of Maciej and Petronela Koreywa, or their marriage, appear in the parish. If they do, there were two families.
+- Archive requests C4 and C5 in [To do: archive requests](#to-do-archive-requests).
