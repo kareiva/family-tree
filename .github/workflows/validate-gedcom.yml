@@ -1,0 +1,40 @@
+name: Validate GEDCOM
+
+on:
+  pull_request:
+    paths:
+      - "**/*.ged"
+      - "scripts/**"
+      - ".github/workflows/validate-gedcom.yml"
+  push:
+    branches: [main]
+    paths:
+      - "**/*.ged"
+      - "scripts/**"
+      - ".github/workflows/validate-gedcom.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check every .ged file is well formed
+        run: python scripts/validate_gedcom.py $(git ls-files '*.ged')
+
+      - name: Check removed lines are declared in the description
+        if: github.event_name == 'pull_request'
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: python scripts/check_deletions.py "$BASE_SHA" "$HEAD_SHA"
