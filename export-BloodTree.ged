@@ -1302,6 +1302,8 @@
 2 PAGE act No. 32 (mother, "Eleonora Staškauskaitė")
 1 SOUR @S9000000010@
 2 PAGE act No. 30 (mother of the groom)
+1 SOUR @S9000000034@
+2 PAGE act No. 73 (mother, "Eleonora Staškauskaitė")
 1 FAMC @F6000000014526201242@
 1 FAMS @F6000000014526327266@
 1 RFN geni:6000000014526139435
@@ -1357,6 +1359,8 @@
 2 PAGE act No. 29 (child, alive at the mother's death)
 1 SOUR @S9000000031@
 2 PAGE act No. 55 (child, alive at the father's death)
+1 SOUR @S9000000034@
+2 PAGE act No. 73 (father, "Adomas Kareiva")
 1 FAMC @F6000000014526358260@
 1 FAMS @F6000000014526327266@
 1 RFN geni:6000000014526161198
@@ -1436,7 +1440,16 @@
 1 SEX F
 1 BIRT
 2 DATE 21 APR 1923
+2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
 2 SOUR @S9000000001@
+2 SOUR @S9000000034@
+3 PAGE act No. 73
+1 CHR
+2 DATE 13 MAY 1923
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000034@
+3 PAGE act No. 73
+2 NOTE Baptised Jadviga by the parish priest, Fr. Strelčiūnas. Godparents: Stasys Stankus and Aleksandra Pocytė.
 1 FAMC @F6000000014526327266@
 1 RFN geni:6000000014526358219
 1 NOTE Birth date added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
@@ -2275,6 +2288,17 @@
 2 NOTE Baptised Иванъ by the vicar, Fr. Pawłowski. Godparents, of the gentry: Leonard [?] and Marcjanna [?], unmarried; surnames not read, see TYPOGRAPHY.md.
 1 DEAT
 2 DATE 24 JAN 1902
+2 PLAC Dokiai, Čekiškės parapija
+2 CAUS consumption (отъ чахотки)
+2 SOUR @S9000000033@
+3 PAGE act No. 3
+2 NOTE The act calls him "Иванъ Ивановъ Корейво" (Jonas, son of Jonas), unmarried, aged 21; by his baptism he was 20.
+1 BURI
+2 DATE 27 JAN 1902
+2 PLAC Čekiškės kapinės
+2 SOUR @S9000000033@
+3 PAGE act No. 3
+2 NOTE Buried by Fr. Konstantinas Steikūnas.
 1 SOUR @S9000000030@
 2 PAGE act No. 29 (child, alive at the mother's death)
 1 SOUR @S9000000031@
@@ -3377,6 +3401,16 @@
 2 DATE ABT 1809
 1 DEAT
 2 DATE 28 SEP 1894
+2 PLAC Dokiai, Čekiškės parapija
+2 CAUS old age (отъ старости)
+2 SOUR @S9000000032@
+3 PAGE act No. 92
+2 NOTE The act gives his age as 90; the tree's birth estimate makes him about 85. A widower; he left two children, Vincentas and Jozefata (written Іозефу).
+1 BURI
+2 PLAC Čekiškės kapinės
+2 SOUR @S9000000032@
+3 PAGE act No. 92
+2 NOTE Buried by the parishioners themselves; the act gives no date.
 1 SOUR @S9000000004@
 2 PAGE act No. 104 (father, Marcin)
 1 SOUR @S9000000005@
@@ -3389,6 +3423,8 @@
 2 PAGE act No. 106 (widower of Petronėlė)
 1 SOUR @S9000000031@
 2 PAGE act No. 55 (father of the deceased, by patronymic "Мартиновъ")
+1 NOTE Conflict over his father. The 1894 death act calls him "Марцинъ Матеушевъ [?] Корейво", son of Mateusz (Motiejus), but the tree has Jurgis, with no source. The patronymic starts clearly with "Мате" and cannot be read as Jurgis. Nothi
+2 CONC ng is changed; see RESEARCH.md, section 2.
 1 FAMC @F6000000014526163347@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526175430
@@ -3419,6 +3455,8 @@
 1 NOTE On a second reading the parish is Čekiškė and the village is probably Dokiai [?].
 1 SOUR @S9000000027@
 2 PAGE act No. 106 (daughter, alive at her mother's death)
+1 SOUR @S9000000032@
+2 PAGE act No. 92 (daughter, alive at the father's death)
 1 FAMC @F6000000014526205499@
 1 RFN geni:6000000014526227628
 1 CHAN
@@ -3503,6 +3541,8 @@
 2 DATE 14 FEB 1922
 1 SOUR @S9000000027@
 2 PAGE act No. 106 (son, alive at his mother's death)
+1 SOUR @S9000000032@
+2 PAGE act No. 92 (son, alive at the father's death)
 1 FAMC @F6000000014526205499@
 1 RFN geni:6000000014526227683
 1 OBJE
@@ -3577,6 +3617,8 @@
 2 SURN Pociūtė
 2 _MARNM Pociūtė
 1 SEX F
+1 SOUR @S9000000034@
+2 PAGE act No. 73 (godmother "Aleksandra Pocytė", possibly this person, a cousin of the child; the act does not state the relationship)
 1 FAMC @F6000000020573772919@
 1 RFN geni:6000000020573793019
 1 CHAN
@@ -5721,6 +5763,7 @@
 2 SURN Kareiva
 2 _MARNM Kareiva
 1 SEX M
+1 NOTE Unconfirmed as the father of Martynas: the 1894 death act of Martynas gives the patronymic "Матеушевъ" [?], son of Mateusz. See RESEARCH.md, section 2.
 1 FAMS @F6000000014526163347@
 1 RFN geni:6000000014526163343
 1 CHAN
@@ -15108,4 +15151,25 @@
 1 REFN LVIA f. 1354, ap. 1, 1892, b. 7, l. 156v and No. 55
 1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar). Village "Дакяхъ", Dokiai.
 1 NOTE Surviving children: Казиміръ, Янъ, Адамъ, Антонина and Ева.
+0 @S9000000032@ SOUR
+1 TITL Čekiškė parish, death entry No. 92, 28 September 1894 (Martynas Koreiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1894, b. 9, l. 4 and No. 92
+1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar in the 1800s, 13 in the 1900s). Village "Дакяхъ", Dokiai.
+1 NOTE Text: "Марцинъ Матеушевъ [?] Корейво", peasant of Vilkija volost, widower, 90. Children: Винцентъ and Іозефа.
+0 @S9000000033@ SOUR
+1 TITL Čekiškė parish, death entry No. 3, 24 January 1902 (Jonas Koreiva, son of Jonas)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1902, b. 9, l. 87 and No. 3
+1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar in the 1800s, 13 in the 1900s). Village "Дакяхъ", Dokiai.
+1 NOTE Peasant of Vilkija volost, unmarried, 21.
+0 @S9000000034@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 73, 13 May 1923 (Jadvyga Kareivaitė)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 669, ap. 9, 1923, b. 181, l. 78 and No. 73
+1 NOTE In Lithuanian. Born 21 April 1923 in Dokių sodžius, Čekiškė parish. Parents: Adomas Kareiva and Eleonora Staškauskaitė, farmers registered at Čekiškės valsčius, Kauno apskritis.
+1 NOTE The day column has 21, the birth date; the text gives 13 May for the baptism.
 0 TRLR

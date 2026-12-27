@@ -9,7 +9,7 @@ Last updated: 2026-12-27.
 | # | Lead | Status | Best next step |
 |---|---|---|---|
 | 1 | Is "Koreiva" the same name as modern "Kareiva"? | **Settled: yes.** The same parents are Карейва in 1877 and Корейва in 1879 to 1888 | None needed |
-| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | Stops at parents Jurgis Kareiva and Magdalena Ivaškevičiūtė | See requests C1 to C3 |
+| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | **Conflict over his father:** the tree says Jurgis (no source), his 1894 death act says son of Mateusz [?] | Requests C1 and C2 decide it |
 | 3 | Parish and village for Trumpaliai/Trompole (Aivaras Kareiva, born 1960) | Parish unconfirmed, Puńsk likeliest | Check a gazetteer and the Puńsk registers |
 | 4 | Is Vincentas Lisauskas (born about 1872) from the Lisowski family of Chorążyce? | Plausible, not proven | Find a record naming Tomasz Lisowski; see requests U1 to U7 |
 | 5 | Tree data problems (merged generations, one conflicting birth, duplicates) | Listed, not fixed | Review one by one with sources |
@@ -22,8 +22,8 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 
 **Čekiškė parish** (fonds 669, 1354 and 1671; family in Dokiai village)
 
-- [ ] **C1.** Marriage of Martynas Koreiva and Petronėlė Kaluškaitė, 24 October 1833. Should name their parents and villages. (Lead 2)
-- [ ] **C2.** Baptism of Martynas Koreiva, about 1809. Should name his parents, Jurgis and Magdalena in the tree. (Lead 2)
+- [ ] **C1.** Marriage of Martynas Koreiva and Petronėlė Kaluškaitė, 24 October 1833. **Most important request:** it should name his father, Jurgis or Mateusz. (Lead 2)
+- [ ] **C2.** Baptism of Martynas Koreiva, about 1809. His age at death, 90, points to about 1804, so search 1803 to 1811. The father may be Jurgis or Mateusz/Maciej. (Lead 2)
 - [ ] **C3.** Baptism of Vincentas, son of Martynas, 1842. (Lead 2)
 - [ ] **C4.** Baptisms from 1837 to 1840: a Jan, son of **Marcin** Koreywa. (Lead 7)
 - [ ] **C5.** Other children, or the marriage, of **Maciej** and Petronela Koreywa. If they exist, there were two families. (Lead 7)
@@ -32,7 +32,8 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 - [ ] **C8.** Marriage of Adomas Kareiva and Eleonora Staškauskaitė, about 1910; the parish is not known. (Lead 6)
 - [ ] **C9.** Baptisms of the other children of Jonas and Rozalija: Rozalija (1 November 1887) and Ieva (no date in the tree). Kazimieras (1875) is found: LVIA f. 1354, ap. 1, 1875, b. 3, l. 191, No. 17. (Lead 2)
 - [ ] **C10.** Deaths of Marijona (born 1836) and Juozas (born 1841) before December 1876, and of Vincentas (born 1879) and Ona (born 1885) before March 1892. They are not named among their parents' surviving children. (Lead 2)
-- [ ] **C11.** Death of Martynas Koreiva, 28 September 1894. Might name his parents. (Lead 2)
+- [x] **C11.** Death of Martynas Koreiva, 28 September 1894. Found: LVIA f. 1354, ap. 1, 1894, b. 9, l. 4, No. 92. Gives a patronymic, not both parents. (Lead 2)
+- [ ] **C12.** The source for Jurgis Kareiva and Magdalena Ivaškevičiūtė as parents of Martynas. (Lead 2)
 
 **Eleonora's parish, probably Tryškiai** (fond 669, ap. 8)
 
@@ -86,7 +87,15 @@ Adomas, baptised as Корейва in 1888, is Kareiva in every Lithuanian act f
 
 ## 2. The end of the Kareiva line
 
-**What the tree has.** The line stops at Martynas Mykolas Kareiva (about 1809 to 1894), whose parents are Jurgis Kareiva and Magdalena Ivaškevičiūtė. No dates or places are known for them.
+**What the tree has.** The line stops at Martynas Mykolas Kareiva (about 1809 to 1894), whose parents are Jurgis Kareiva and Magdalena Ivaškevičiūtė. No dates or places are known for them, and the tree cites no source for them.
+
+**Conflict: who was Martynas's father?** His death act (LVIA f. 1354, ap. 1, 1894, b. 9, l. 4, No. 92) calls him "Марцинъ Матеушевъ [?] Корейво". The patronymic starts clearly with "Мате", which means son of Mateusz (Motiejus) and cannot be Jurgis. The word is in [TYPOGRAPHY.md](TYPOGRAPHY.md).
+- **For Mateusz:** it is a church record, and the only one found so far that says anything about his father.
+- **For Jurgis:** he and Magdalena Ivaškevičiūtė are named as a couple with her maiden name, which suggests someone took them from a record, perhaps the 1833 marriage. That record has not been seen.
+- **Weight:** a patronymic given by neighbours for a man of 90 can be wrong. A marriage or baptism act would outweigh it.
+- **A possible link to section 7 (a guess):** the odd 1838 baptism names the father of Jan as Maciej. Maciej and Mateusz are often mixed up, and both can be Motiejus in Lithuanian. The clerk may have written the grandfather's name, or Jan may be a son of that older Maciej.
+
+Nothing is changed in the tree. Notes are added to Martynas and Jurgis.
 
 **New source.** A photographed Lithuanian State Historical Archives (LVIA) "Kareivių šeimos genealoginė lentelė", stamped 2010-12-09, was checked against the tree and merged in PR #1. It confirms the marriage of Martynas and Petronėlė (24 October 1833) and their children, the marriage of Jonas and Rozalija (3 February 1874), Adomas and Eleonora Staškauskaitė (about 1910), Vincentas and Mikalina (7 November 1931) and the birth of Algirdas (14 August 1938). The chart gives no villages, parishes or sources.
 
@@ -97,7 +106,8 @@ Adomas, baptised as Корейва in 1888, is Kareiva in every Lithuanian act f
 - 1874: Jonas and Rozalija married in Čekiškė church, both from "Дакъ".
 - 1875 to 1892 (twelve acts): seven children of Jonas and Rozalija born in "Дакяхъ"; Petronėlė (1876), Jonas and Rozalija (1892) and two small daughters died there.
 - 1909 and 1913: Mikalina Bačiūnaitė was born, and Kazimieras Koreiva died, in the same village ("Дакяхъ", "Дакияхъ").
-- 1922 to 1938 (eight acts): Adomas's family in Dokių kaimas, Čekiškės valsčius, Kaunas county (clearly written).
+- 1894 and 1902: Martynas and his grandson Jonas died in "Дакяхъ".
+- 1922 to 1938 (nine acts): Adomas's family in Dokių kaimas, Čekiškės valsčius, Kaunas county (clearly written).
 
 "Dakie" and "Dokiai" are taken to be the same village: same family, same parish, and the older forms are the Polish and Russian spellings. So the line lived in Dokiai from at least 1834 to 1938. The words are shown in [TYPOGRAPHY.md](TYPOGRAPHY.md).
 

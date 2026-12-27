@@ -7,6 +7,17 @@ Zoomed crops of handwritten words that were hard to read, with the reading used 
 
 ## Open
 
+### 1894, patronymic of Martynas Koreiva
+
+![1894, patronymic of Martynas Koreiva](assets/typography/1894-no92-patronymic.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1894, b. 9, l. 4, No. 92
+- **Letters as written:** Мате[у?][ш?]евъ
+- **Reading:** Матеушевъ, son of Mateusz (Motiejus). Also possible: a form of Матвѣй, which is the same or a close name.
+- **Why:** "Мате" and "евъ" are clear; the two letters between them are not. No reading fits Jurgis (Юрьевъ, Георгіевъ).
+- **Status:** open
+- **Used in:** Martynas Mykolas Kareiva and Jurgis Kareiva, notes; RESEARCH.md, lead 2
+
 ### 1885, parish of Eleonora's baptism
 
 ![1885, parish of Eleonora's baptism](assets/typography/1885-no155-parish.png)
