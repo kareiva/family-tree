@@ -3000,6 +3000,8 @@
 2 DATE ABT 1814
 1 DEAT
 2 DATE 20 DEC 1876
+1 SOUR @S9000000004@
+2 PAGE act No. 104 (mother, "z Kaluszków")
 1 FAMC @F6000000014526273180@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526205495
@@ -3020,6 +3022,8 @@
 2 DATE ABT 1809
 1 DEAT
 2 DATE 28 SEP 1894
+1 SOUR @S9000000004@
+2 PAGE act No. 104 (father, Marcin)
 1 FAMC @F6000000014526163347@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526175430
@@ -3038,6 +3042,13 @@
 1 SEX F
 1 BIRT
 2 DATE 22 SEP 1834
+2 SOUR @S9000000004@
+3 PAGE act No. 104
+1 CHR
+2 DATE 23 SEP 1834
+2 SOUR @S9000000004@
+3 PAGE act No. 104
+1 NOTE Baptism act (Polish, LVIA f. 669) gives her name as Jozefata, born 22 Sep and baptised 23 Sep 1834. Village and parish are named in the act but were not read; see RESEARCH.md, section 2.
 1 FAMC @F6000000014526205499@
 1 RFN geni:6000000014526227628
 1 CHAN
@@ -14442,4 +14453,12 @@
 1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
 1 PUBL Photocopy certified 2010-12-04
 1 REFN LVIA f. 1627, ap. 1, 1926, b. 11, ll. 79v-80 [?] and No. 11
+0 @S9000000004@ SOUR
+1 TITL Baptism act No. 104, 23 September 1834 (Jozefata, daughter of Marcin and Petronela Kaluszka [?])
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 669, ap. 1, 1834, b. 741, l. 138 and No. 104
+1 NOTE Entry in a printed Polish parish register form (columns), not a narrative act like fond 1627. Born 22 Sep, baptised 23 Sep 1834 by a vicar whose surname was not read.
+1 NOTE Parents: Marcin and Petronela [?] née Kaluszka, married. The father's surname is written like Kareiw- but is hard to read. Godparents: Tadeusz Wajciunas [?] and Helena, wife of Bartłomiej Rozynkiewicz [?].
+1 NOTE The village (reads like Dahiąg [?]) and the parish church (reads like Cz[?]kiej [?]) were not read. They would show where Martynas Mykolas Kareiva lived in 1834.
 0 TRLR
