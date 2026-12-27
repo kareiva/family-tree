@@ -1,0 +1,118 @@
+# Research leads
+
+Open questions about the Kareiva bloodline tree (`export-BloodTree.ged`), what has been checked, and what to do next. Nothing here is proven unless it says so. Update this file when a lead is settled or a new one appears.
+
+Last updated: 2026-12-27.
+
+## At a glance
+
+| # | Lead | Status | Best next step |
+|---|---|---|---|
+| 1 | Is "Koreiva" the same name as modern "Kareiva"? | No primary-record proof | Find a Polish-language act that gives both forms for one family |
+| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | Stops at parents Jurgis Kareiva and Magdalena Ivaškevičiūtė | Ask LVIA for the records behind the 2010 genealogical table |
+| 3 | Parish and village for Trumpaliai/Trompole (Aivaras Kareiva, born 1960) | Parish unconfirmed, Puńsk likeliest | Check a gazetteer and the Puńsk registers |
+| 4 | Is Vincentas Lisauskas (born about 1872) from the Lisowski family of Chorążyce? | Plausible, not proven | Find a record naming Tomasz Lisowski |
+| 5 | Tree data problems (merged generations, one conflicting birth, duplicates) | Listed, not fixed | Review one by one with sources |
+
+## 1. Koreiva and Kareiva
+
+**Question.** Is "Koreiva" a spelling variant of "Kareiva" on the paternal line?
+
+**What supports it.**
+- In the tree, the children of Jonas Kareiva and Rozalija Vaičiūnaitė are recorded under both spellings.
+- Polish clerks wrote the name in many ways: Kareiwa, Karejwo, Karejwa, Kareywa, Korejwo, Korejwa, Kurejwa, Kurejwo, Korewo.
+- Priests often rendered Lithuanian surnames in Polish or Latin forms.
+- An iGenea page is the only outside source found. It contradicts itself, so it is weak.
+
+**What is missing.** No primary record has been found that shows one family under both spellings.
+
+**Geneteka searches.** Births in the Podlaskie province for "Kareiwa" and "Koreiwa" gave 88 and 104 hits, mostly in Kalinówka Kościelna, Korycin, Knyszyn, Suwałki, Jeleniewo, Wiżajny, Wąsosz and Białystok. Two pages of results were compared with the tree's Kareiva births (1834 to 1842 and 1875 to 1887). None matched.
+
+**Next steps.**
+- Search Geneteka marriages and deaths for the same spellings in Puńsk, Sejny and Smolniki.
+- Look for acts that name a father as Kareiwa/Korejwo and a child as Kareiva in the same village.
+
+## 2. The end of the Kareiva line
+
+**What the tree has.** The line stops at Martynas Mykolas Kareiva (about 1809 to 1894), whose parents are Jurgis Kareiva and Magdalena Ivaškevičiūtė. No dates or places are known for them.
+
+**New source.** A photographed Lithuanian State Historical Archives (LVIA) "Kareivių šeimos genealoginė lentelė", stamped 2010-12-09, was checked against the tree and merged in PR #1. It confirms the marriage of Martynas and Petronėlė (24 October 1833) and their children, the marriage of Jonas and Rozalija (3 February 1874), Adomas and Eleonora Staškauskaitė (about 1910), Vincentas and Mikalina (7 November 1931) and the birth of Algirdas (14 August 1938). The chart gives no villages, parishes or sources.
+
+**Next steps.**
+- Ask LVIA which records the chart was built from. Those references would give villages and parishes.
+- Search for Martynas's baptism and marriage, about 1809 and 1833, in the parish he lived in.
+
+## 3. Trumpaliai/Trompole and the parish
+
+**Context.** Aivaras Kareiva was born in 1960 in Trumpaliai (Trumpoly), postal code 69270, Kalvarija Municipality.
+
+**Findings.**
+- Trumpaliai (Lithuanian) and Trompole (Polish) were once a single village. The border split it. Trumpaliai is in Sangrūda eldership, Kalvarija municipality. Trompole is in Puńsk gmina, Poland.
+- In the 19th century the area was in the Suwałki province, with registers in Polish.
+- Sangrūda parish exists only after the 1920s border. The older parish was probably Puńsk (founded 1597). Smolany and Becejły parishes split off in 1881. **This is unconfirmed.**
+- The only Puńsk hit in Geneteka is Klemens Alfons Korejwo (1832, entry 443; parents Maciej and Anna Kiersnowska; Suwałki archive unit 63/162/0/1/48). No relationship to the tree has been shown.
+
+**The Puńsk 1832 duplicate register.** There are 169 scans of the "Duplikat urodzonych, zaślubionych i umarłych w roku 1832 w parafii Puńsk" in the Polish state archives (szukajwarchiwach.gov.pl, unit 14207945). A sample OCR of entry 4 was tried and is tentative. Handwriting of this kind needs a person to read it.
+
+**Next steps.**
+- Check the 1892 *Słownik Geograficzny* entry for Trompole (vol. XII, p. 494) and the 1901 Wolter list of Suwałki settlements to confirm the parish.
+- Read entry 443 in the 1832 scans.
+
+## 4. Vincentas Lisauskas and the Lisowski family of Chorążyce
+
+**The question.** Vincentas Lisauskas (born about 1872 in "Horonžicai", parents Tomas Lisauskas and Ieva Mikalauskaitė, no dates) may belong to the Lisowski family of Chorążyce in Urdomin parish.
+
+**Why it is plausible.**
+- Lisauskas is the usual Lithuanian form of Lisowski. Horonžicai sounds like a Lithuanian spelling of Chorążyce.
+- Urdomin is the Polish name of Rudamina. Vincentas's son Antanas married in Rudamina church on 26 November 1930, and his parents lived in Pakirsniai, Rudamina parish. That is the Pokirsniany of the 1856 act below.
+
+**What has been found.** Seven LVIA photocopies, all from fond 1627, inventory 1. The people and their relations are in `research/lisowski-chorazyce-urdomin.ged` and `research/lisowski-chorazyce-urdomin.md` (added in PR #2).
+
+| Year | Act | Event |
+|---|---|---|
+| 1826 | No. 73 | Death of Krystyna Lisowska, widow, about 40 |
+| 1853 | No. 29 | Marriage of Józef Lisowski and Marcela Wadzit |
+| 1856 | No. 27 | Marriage of Jan Lisowski and Katarzyna Kamińska |
+| 1857 | No. 132 | Baptism of Jan, son of Józef and Marcela |
+| 1858 | No. 35 | Death of the infant Jan |
+| 1859 | No. 116 | Baptism of Jerzy [?], son of Józef and Marcela |
+| 1930 | No. 36 | Marriage of Antanas Lisauskas and Magdalena Juknelytė (Rudamina) |
+
+**Inferred, not stated.** The widow Krystyna of 1826 is probably the mother of Józef Lisowski (married 1853). Adam Lisowski, father of the Jan who married in 1856, may be Józef's brother. No act says either.
+
+**What is missing.** No act names Tomas or Tomasz.
+
+**Next steps (ask LVIA for fond 1627, ap. 1).**
+- Baptisms and marriages in Chorążyce in the 1860s and 1870s, to find Tomasz Lisowski and his marriage to Ewa/Ieva Mikalauska.
+- Vincentas's own birth about 1872, probably in Russian.
+- Vincentas Lisauskas and Marcelė Launikonytė, married 1897 (the tree says Lazdijai).
+- Births of Józef Sr.'s other children, about 1805 to 1825.
+
+**Possible updates to the main tree from the 1930 act** (no conflicts found, not yet applied): Antanas's birthplace Margų palivarkas, residence Pakirsniai, occupation farmer; Magdalena's birthplace Maišiai; the marriage place (Rudamina church) and act details.
+
+## 5. Data problems in the tree
+
+The tree has 506 people and 174 families (after PR #1). 121 people have no parents and 102 have no birth date. Most surnames come from the Alytus and Lazdijai area (Kirvelevičius, Launikonis, Apanavičius, Lajukas, Lynikas and others).
+
+- **Merged generations.** Mykolas Apanavičius (born about 1743) has children to 1812. Simonas Lajukas (born about 1741) has children to 1807. Jurgis Apanavičius (born 1764) has a son born in 1821. Each probably combines two men of the same name.
+- **Vincentas Kareiva.** His birth is "between 1909 and 1912, Houston, TX", but his siblings were born in Lithuania, one in 1921 in Kauno rajonas. The Houston place is unconfirmed and a note records this.
+- **Mikalina Kareiva.** The LVIA chart spells her "Michalina". A note records this.
+- **Algirdas Kareiva.** The chart gives the name "Algirdas-Vladislovas"; this was added as an alternate name.
+- **Possible duplicates** with different spellings of the same name have not been reviewed.
+
+## Reading these records
+
+- **Calendars.** The 1850s Urdomin acts give a Julian and a Gregorian date, twelve days apart. The tree should use the Gregorian date.
+- **Ages** in the acts are rounded. Birth years from them should be "about".
+- **Names** appear in Polish forms. Check variants of first names too (Marcela/Marcella, Jan/Jonas).
+- **Uncertain readings** are marked `[?]`. Transcriptions from handwriting are unverified until someone confirms them against the original.
+
+## Sources used so far
+
+- Geni GEDCOM export `export-BloodTree.ged` (6 December 2026).
+- LVIA genealogical table (2010) and seven LVIA parish act copies, fond 1627.
+- Geneteka (Polish Genealogical Society index), szukajwarchiwach.gov.pl, epaveldas.lt, FamilySearch, JewishGen (for the Rudamina and Urdomin names).
+
+## How changes are made
+
+Every change to the tree goes in as a pull request. A change that deletes data must list what is deleted and which sources invalidated it. Research that is not yet linked to the main tree lives under `research/`.
