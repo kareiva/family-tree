@@ -8,11 +8,12 @@ Last updated: 2026-12-27.
 
 | # | Lead | Status | Best next step |
 |---|---|---|---|
-| 1 | Is "Koreiva" the same name as modern "Kareiva"? | Well supported: the same family is Koreyw-/Корейва in 1834 and 1874 and Kareiva in the 1930s | Find one act that gives both forms for one family |
-| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | Stops at parents Jurgis Kareiva and Magdalena Ivaškevičiūtė | Search the Čekiškė parish registers from before 1834 at LVIA; confirm the village is Dokiai |
+| 1 | Is "Koreiva" the same name as modern "Kareiva"? | Well supported: the same family is Koreywa/Корейва from 1834 to 1874 and Kareiva in the 1930s | Find one act that gives both forms for one family |
+| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | Stops at parents Jurgis Kareiva and Magdalena Ivaškevičiūtė | Search the Čekiškė parish registers from before 1834 at LVIA |
 | 3 | Parish and village for Trumpaliai/Trompole (Aivaras Kareiva, born 1960) | Parish unconfirmed, Puńsk likeliest | Check a gazetteer and the Puńsk registers |
 | 4 | Is Vincentas Lisauskas (born about 1872) from the Lisowski family of Chorążyce? | Plausible, not proven | Find a record naming Tomasz Lisowski |
 | 5 | Tree data problems (merged generations, one conflicting birth, duplicates) | Listed, not fixed | Review one by one with sources |
+| 6 | Where was the Staškauskas family of Eleonora (born 1885) from? | One act, probably Tryškiai parish; village not identified | Confirm the village and look for her parents' marriage in the Tryškiai registers |
 
 ## 1. Koreiva and Kareiva
 
@@ -23,7 +24,7 @@ Last updated: 2026-12-27.
 - Polish clerks wrote the name in many ways: Kareiwa, Karejwo, Karejwa, Kareywa, Korejwo, Korejwa, Kurejwa, Kurejwo, Korewo.
 - Priests often rendered Lithuanian surnames in Polish or Latin forms.
 - An iGenea page is the only outside source found. It contradicts itself, so it is weak.
-- Church acts from one parish, Čekiškė, show the spelling change within the family. The 1834 baptism of Jozefata (in Polish) has Koreyw-. The 1874 marriage of Jonas (in Russian) has Корейва, with his parents as Корейвовъ. The 1937 and 1938 acts (in Lithuanian) call Jonas's son Adomas and his family Kareiva. The step from Jonas to Adomas comes from the tree and the 2010 table.
+- Church acts from one parish, Čekiškė, show the spelling change within the family. The baptisms of Jozefata (1834), Marijona (1836) and Juozas (1841), in Polish, have Koreyw-, and the margin in 1836 has "Koreywów". The 1874 marriage of Jonas (in Russian) has Корейва, with his parents as Корейвовъ. The 1937 and 1938 acts (in Lithuanian) call Jonas's son Adomas and his family Kareiva. The step from Jonas to Adomas comes from the tree and the 2010 table.
 - The 1924 and 1929 baptism acts of Adomas's children, also from Čekiškė, call him "Adomas Jono sūnus Kareiva" (Adomas, son of Jonas). That is church evidence for the father's first name. The surname of Jonas is not written there, so Adomas's own baptism (21 November 1888) would be the direct proof.
 
 **What is missing.** No single act has been found that shows one family under both spellings.
@@ -45,19 +46,19 @@ Last updated: 2026-12-27.
 **1834 baptism act.** A photocopy from LVIA fond 669 (not 1627) is the baptism entry of Jozefata, born 22 September 1834, daughter of Marcin (Martynas) and Petronela née Kaluszka. The birth date and the mother's maiden name match the tree (Jozefata Koreivaitė, daughter of Martynas Mykolas Kareiva and Petronėlė Kaluškaitė), and the act is cited on those three people. Reference: f. 669, ap. 1, 1834, b. 741, l. 138, No. 104. It is a printed Polish register form, a different kind of record from the Urdomin acts.
 
 **Where the line lived: Čekiškė parish.** On the first reading the places in the 1834 act could not be read. Enlarged, and compared with the later acts, the church is "Czekiskim" and the parish "Czekiskiej", which is Čekiškė.
-- 1834: Čekiškė parish, village written like "Dakiach" or "Dahiąg", probably Dokiai [?].
-- 1874: Jonas and Rozalija married in Čekiškė church, both from "Дакъ", probably Dokiai [?].
-- 1924 to 1938 (five acts): Adomas's family in Dokių kaimas, Čekiškės valsčius, Kaunas county (clearly written).
+- 1834, 1836 and 1841: three children of Martynas and Petronėlė born in "Dakiach", Čekiškė parish. The 1836 spelling is clear.
+- 1874: Jonas and Rozalija married in Čekiškė church, both from "Дакъ".
+- 1922 to 1938 (eight acts): Adomas's family in Dokių kaimas, Čekiškės valsčius, Kaunas county (clearly written).
 
-The parish is clear in all seven acts. The village is certain only for 1924 to 1938, but the two older spellings fit it.
+"Dakie" and "Dokiai" are taken to be the same village: same family, same parish, and the older forms are the Polish and Russian spellings. So the line lived in Dokiai from at least 1834 to 1938. The words are shown in [TYPOGRAPHY.md](TYPOGRAPHY.md).
 
 **Old Style dates.** The 1834 and 1874 acts come from the Russian Empire, so their dates are most likely Julian. The marriage of 3 February 1874 would be 15 February in the Gregorian calendar. The tree keeps the dates as written.
 
 **Next steps.**
 - Ask LVIA for the Čekiškė parish registers before 1834. The two records to look for are the marriage of Martynas and Petronėlė (24 October 1833) and Martynas's baptism (about 1809); either should name his parents and village.
-- Look in the same registers for Martynas's other children: Marijona (1836), Jonas (1838), Juozas (1841) and Vincentas (1842).
+- Look in the same registers for Martynas's other children: Jonas (1838) and Vincentas (1842). The acts for Jozefata, Marijona and Juozas are found.
 - Ask LVIA which records the 2010 chart was built from.
-- Ask LVIA to confirm the village name in act No. 104 of 1834 and act No. 6 of 1874.
+- Find out who Ieva Kareivienė was, godmother in Dokiai in 1932. No one in the tree has that married name with that first name; she may belong to another branch in the village.
 
 ## 3. Trumpaliai/Trompole and the parish
 
@@ -153,3 +154,14 @@ The tree has 506 people and 174 families (after PR #1). 121 people have no paren
 ## How changes are made
 
 Every change to the tree goes in as a pull request. The description of each pull request starts with a **Status** line: "Facts found" (the records state it) or "Research in progress" (leads, inferences or uncertain readings). A change that deletes data must list what is deleted and which sources invalidated it. Research that is not yet linked to the main tree lives under `research/`.
+
+## 6. Eleonora Staškauskaitė and Tryškiai
+
+**What the act says.** Eleonora's baptism (LVIA f. 669, ap. 8, 1885, b. 62, l. 224v, No. 155, in Russian) confirms her birth on 14 October 1885 and her parents, Povilas Staškauskas and Ieva Smilgytė (Смильгисовна). The parish and volost read "Тришской", probably Tryškiai, whose Russian name was Тришки. That is in Samogitia, far from Čekiškė, so she would have moved before marrying Adomas about 1910.
+
+**What is uncertain.** The parish is a reading of ornate handwriting. The village reads "Думблавкахъ" and has not been matched to a known place. Both words are in [TYPOGRAPHY.md](TYPOGRAPHY.md).
+
+**Next steps.**
+- Ask LVIA which parish file 62 of f. 669, ap. 8 covers. That settles the parish.
+- Look for the marriage of Povilas Staškauskas and Ieva Smilgytė, before 1885, in that parish. It should name their parents, who are missing from the tree.
+- Look for the marriage of Adomas and Eleonora (about 1910).
