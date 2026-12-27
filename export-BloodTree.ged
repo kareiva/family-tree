@@ -445,8 +445,16 @@
 2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
 2 SOUR @S9000000007@
 3 PAGE act No. 73
+1 RESI
+2 DATE 1931
+2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
+2 SOUR @S9000000010@
+3 PAGE act No. 30
+1 SOUR @S9000000010@
+2 PAGE act No. 30 (groom, farmer's son, aged 20)
 1 SOUR @S9000000006@
 2 PAGE act No. 57 (child, aged 25)
+1 NOTE Aged 20 on 7 Nov 1931 and 25 on 29 Sep 1937. If both ages are exact he was born in autumn 1911, which fits "about 1911" in the genealogical table. No act names a birthplace.
 1 SOUR @S9000000007@
 2 PAGE act No. 73 (father; "Vincentas, Adomo sūnus, Kareiva")
 1 FAMC @F6000000014526327266@
@@ -475,6 +483,13 @@
 2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
 2 SOUR @S9000000007@
 3 PAGE act No. 73
+1 RESI
+2 DATE 1931
+2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
+2 SOUR @S9000000010@
+3 PAGE act No. 30
+1 SOUR @S9000000010@
+2 PAGE act No. 30 (bride, farmer's daughter, aged 22)
 1 SOUR @S9000000007@
 2 PAGE act No. 73 (mother; "Mikalina Bačiūnaitė")
 1 FAMC @F6000000014526140240@
@@ -1235,6 +1250,12 @@
 2 SOUR @S9000000006@
 3 PAGE act No. 57
 2 NOTE Buried by Fr. Karvelis.
+1 SOUR @S9000000008@
+2 PAGE act No. 97 (mother, "Eleonora Staškauskaitė")
+1 SOUR @S9000000009@
+2 PAGE act No. 32 (mother, "Eleonora Staškauskaitė")
+1 SOUR @S9000000010@
+2 PAGE act No. 30 (mother of the groom)
 1 FAMC @F6000000014526201242@
 1 FAMS @F6000000014526327266@
 1 RFN geni:6000000014526139435
@@ -1259,6 +1280,19 @@
 2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
 2 SOUR @S9000000006@
 3 PAGE act No. 57
+1 RESI
+2 DATE BET 1924 AND 1929
+2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
+2 SOUR @S9000000008@
+3 PAGE act No. 97
+2 SOUR @S9000000009@
+3 PAGE act No. 32
+1 SOUR @S9000000008@
+2 PAGE act No. 97 (father, "Adomas Jono sūnus Kareiva")
+1 SOUR @S9000000009@
+2 PAGE act No. 32 (father, "Adomas Jono sūnus Kareiva")
+1 SOUR @S9000000010@
+2 PAGE act No. 30 (father of the groom)
 1 SOUR @S9000000006@
 2 PAGE act No. 57 (surviving husband, aged 49)
 1 FAMC @F6000000014526358260@
@@ -1308,6 +1342,8 @@
 1 BIRT
 2 DATE 28 JUL 1912
 2 SOUR @S9000000001@
+1 SOUR @S9000000010@
+2 PAGE act No. 30 (witness "Kazimieras Kareiva", probably this person; the act does not state the relationship)
 1 FAMC @F6000000014526327266@
 1 FAMS @F6000000180830080855@
 1 RFN geni:6000000014526327262
@@ -1346,7 +1382,16 @@
 1 SEX F
 1 BIRT
 2 DATE 6 JUL 1924
+2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
 2 SOUR @S9000000001@
+2 SOUR @S9000000008@
+3 PAGE act No. 97
+1 CHR
+2 DATE 19 JUL 1924
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000008@
+3 PAGE act No. 97
+2 NOTE Baptised by the parish priest, Fr. Vaitkevičius. Godparents: Mikolas Balsys and Rozalija Balsienė.
 1 FAMC @F6000000014526327266@
 1 RFN geni:6000000014526153364
 1 NOTE Birth date added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
@@ -1365,7 +1410,16 @@
 1 SEX M
 1 BIRT
 2 DATE 12 FEB 1929
+2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
 2 SOUR @S9000000001@
+2 SOUR @S9000000009@
+3 PAGE act No. 32
+1 CHR
+2 DATE 31 MAR 1929
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000009@
+3 PAGE act No. 32
+2 NOTE Baptised by the curate, Fr. Šimaška [?]. Godparents: Stanislovas Sudžius and Antanina Staukytė [?]. The act writes the name Vytautas-Mikolas.
 1 FAMC @F6000000014526327266@
 1 RFN geni:6000000014526141301
 1 NOTE Birth date added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
@@ -1382,6 +1436,8 @@
 2 SURN Bačiūnas
 2 _MARNM Bačiūnas
 1 SEX M
+1 SOUR @S9000000010@
+2 PAGE act No. 30 (father of the bride, "Juozapas Bačiūnas")
 1 FAMS @F6000000014526140240@
 1 RFN geni:6000000014526140236
 1 CHAN
@@ -1397,6 +1453,8 @@
 2 SURN Radzevičiūtė
 2 _MARNM Bačiūnienė
 1 SEX F
+1 SOUR @S9000000010@
+2 PAGE act No. 30 (mother of the bride, "Antanina Radzevičiūtė")
 1 FAMS @F6000000014526140240@
 1 RFN geni:6000000014526156129
 1 CHAN
@@ -12994,6 +13052,11 @@
 0 @F6000000014526166038@ FAM
 1 MARR
 2 DATE 7 NOV 1931
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000010@
+3 PAGE act No. 30
+2 NOTE Married by the parish priest, Fr. Vaitkevičius, without banns, by dispensation of the Archbishop of Kaunas of 24 Oct 1931, No. 2898.
+2 NOTE Witnesses: Kazimieras Meiliūnas [?], Kazimieras Kareiva and Mečislovas Kocys [?].
 1 HUSB @I6000000014526157188@
 1 WIFE @I6000000014526255053@
 1 CHIL @I6000000014526139104@
@@ -14558,4 +14621,24 @@
 1 NOTE Born 14 August 1938 in Dokių kaimas, Čekiškė parish; baptised 15 August in Čekiškė church by the pastor, Fr. Vaitkevičius.
 1 NOTE Parents: Vincentas, Adomo sūnus, Kareiva and Mikalina Bačiūnaitė, legally married, farmers registered at Čekiškės valsčius, Kaunas apskritis. Godparents: Pranciškus Bačiūnas and Valentina Milčienė. The second name reads Ladislovas i
 2 CONC n the text and in the margin.
+0 @S9000000008@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 97, 19 July 1924 (Genovaitė Kareivaitė)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1671, ap. 18, 1924, b. 1, l. 77v and No. 97
+1 NOTE Born 6 July 1924 in Dokiai village, Čekiškė parish. Parents: "Adomas Jono sūnus Kareiva" and Eleonora Staškauskaitė, farmers.
+1 NOTE The margin gives her surname as "Kareivytė" [?]. The remarks column has a note, "053532 / 2 VII 25" [?], whose meaning is not known.
+0 @S9000000009@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 32, 31 March 1929 (Vytautas-Mikolas Kareiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1671, ap. 18, 1929, b. 16, l. 154v and No. 32
+1 NOTE Born 12 February 1929 in Dokiai village, Čekiškė parish. Parents: "Adomas Jono sūnus Kareiva" and Eleonora Staškauskaitė, farmers.
+0 @S9000000010@ SOUR
+1 TITL Čekiškė parish, marriage entry No. 30, 7 November 1931 (Vincentas Kareiva and Mikalina Bačiūnaitė)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1671, ap. 18, 1931, b. 23, l. 53v and No. 30
+1 NOTE Both lived in Dokių kaimas, Čekiškė parish. Groom 20, a farmer's son; bride 22, a farmer's daughter; neither married before.
+1 NOTE Groom's parents: Adomas Kareiva and Eleonora Staškauskaitė (written "Stakauskaitė"). Bride's parents: Juozapas Bačiūnas and Antanina Radzevičiūtė. Ink covers part of two lines in the parents and witnesses column.
 0 TRLR

@@ -23,7 +23,8 @@ Last updated: 2026-12-27.
 - Polish clerks wrote the name in many ways: Kareiwa, Karejwo, Karejwa, Kareywa, Korejwo, Korejwa, Kurejwa, Kurejwo, Korewo.
 - Priests often rendered Lithuanian surnames in Polish or Latin forms.
 - An iGenea page is the only outside source found. It contradicts itself, so it is weak.
-- Church acts from one parish, Čekiškė, show the spelling change within the family. The 1834 baptism of Jozefata (in Polish) has Koreyw-. The 1874 marriage of Jonas (in Russian) has Корейва, with his parents as Корейвовъ. The 1937 and 1938 acts (in Lithuanian) call Jonas's son Adomas and his family Kareiva. The step from Jonas to Adomas comes from the tree and the 2010 table, not from these acts.
+- Church acts from one parish, Čekiškė, show the spelling change within the family. The 1834 baptism of Jozefata (in Polish) has Koreyw-. The 1874 marriage of Jonas (in Russian) has Корейва, with his parents as Корейвовъ. The 1937 and 1938 acts (in Lithuanian) call Jonas's son Adomas and his family Kareiva. The step from Jonas to Adomas comes from the tree and the 2010 table.
+- The 1924 and 1929 baptism acts of Adomas's children, also from Čekiškė, call him "Adomas Jono sūnus Kareiva" (Adomas, son of Jonas). That is church evidence for the father's first name. The surname of Jonas is not written there, so Adomas's own baptism (21 November 1888) would be the direct proof.
 
 **What is missing.** No single act has been found that shows one family under both spellings.
 
@@ -32,6 +33,7 @@ Last updated: 2026-12-27.
 **Next steps.**
 - The Čekiškė acts place this line near Kaunas, not in Podlaskie, so the Geneteka hits above are probably other families. Search the Čekiškė registers first.
 - Search Geneteka marriages and deaths for the same spellings in Puńsk, Sejny and Smolniki.
+- Ask LVIA for the Čekiškė baptism of Adomas (21 November 1888). It should name his father Jonas and show the spelling used.
 - Look for acts that name a father as Kareiwa/Korejwo and a child as Kareiva in the same village.
 
 ## 2. The end of the Kareiva line
@@ -45,9 +47,9 @@ Last updated: 2026-12-27.
 **Where the line lived: Čekiškė parish.** On the first reading the places in the 1834 act could not be read. Enlarged, and compared with the later acts, the church is "Czekiskim" and the parish "Czekiskiej", which is Čekiškė.
 - 1834: Čekiškė parish, village written like "Dakiach" or "Dahiąg", probably Dokiai [?].
 - 1874: Jonas and Rozalija married in Čekiškė church, both from "Дакъ", probably Dokiai [?].
-- 1937 and 1938: Adomas's family in Dokių kaimas, Čekiškės valsčius, Kaunas county (clearly written).
+- 1924 to 1938 (five acts): Adomas's family in Dokių kaimas, Čekiškės valsčius, Kaunas county (clearly written).
 
-The parish is clear in all four acts. The village is certain only for the 1930s, but the two older spellings fit it.
+The parish is clear in all seven acts. The village is certain only for 1924 to 1938, but the two older spellings fit it.
 
 **Old Style dates.** The 1834 and 1874 acts come from the Russian Empire, so their dates are most likely Julian. The marriage of 3 February 1874 would be 15 February in the Gregorian calendar. The tree keeps the dates as written.
 
