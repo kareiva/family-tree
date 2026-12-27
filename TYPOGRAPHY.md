@@ -172,7 +172,100 @@ Zoomed crops of handwritten words that were hard to read, with the reading used 
 - **Status:** open
 - **Used in:** note on the 1909 source
 
+### 1879, name of the priest
+
+![1879, name of the priest](assets/typography/1879-no169-priest.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1879, b. 6, l. 98, No. 169
+- **Letters as written:** Кс. Іосифомъ Кравчетономъ
+- **Reading:** Józef Кравчетон [?].
+- **Why:** The middle of the surname is unclear.
+- **Status:** open
+- **Used in:** Vincentas Kareiva (1879), baptism note
+
+### 1879, rural community of the family
+
+![1879, rural community of the family](assets/typography/1879-no169-community.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1879, b. 6, l. 98, No. 169
+- **Letters as written:** Лебедз[?]к. общ.
+- **Reading:** Not identified. In 1881 the community is Čekiškė.
+- **Why:** The word is shortened.
+- **Status:** open
+- **Used in:** note on the 1879 source
+
+### 1879, husband of the godmother Aleksandra
+
+![1879, husband of the godmother Aleksandra](assets/typography/1879-no169-godmother.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1879, b. 6, l. 98, No. 169
+- **Letters as written:** Кар[?] / ро [?]ыр[?]
+- **Reading:** Not read.
+- **Why:** Letters are run together and the edge of the copy is dark.
+- **Status:** open
+- **Used in:** Vincentas Kareiva (1879), baptism note
+
+### 1881, surnames of the godparents
+
+![1881, surnames of the godparents](assets/typography/1881-no26-godparents.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1881, b. 6, l. 127v, No. 26
+- **Letters as written:** Леонард [?]вичъ и Мар-ціанна [?]вичъ
+- **Reading:** First names probably Leonard and Marcjanna; surnames not read.
+- **Why:** Unusual handwriting on a dark copy. The act calls them gentry (дворяне).
+- **Status:** open
+- **Used in:** Jonas Kareiva (1881), baptism note
+
+### 1883, surname of the godfather
+
+![1883, surname of the godfather](assets/typography/1883-no83-godfather.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1883, b. 6, l. 177, No. 83
+- **Letters as written:** Ге-оргій Пацевич
+- **Reading:** Пацевичъ. Also possible: Пяцевичъ.
+- **Why:** The second letter is unclear.
+- **Status:** open
+- **Used in:** Antanina Koreivaitė, baptism note
+
+### 1888, surname of the godfather
+
+![1888, surname of the godfather](assets/typography/1888-no164-godfather.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1888, b. 8, l. 62v, No. 164
+- **Letters as written:** Доняучисъ
+- **Reading:** Доняучисъ; the modern form is not known.
+- **Why:** The letters after Дон are ambiguous.
+- **Status:** open
+- **Used in:** Adomas Koreiva, baptism note
+
 ## Settled
+
+### The surname of one couple, 1877 and 1879: Kareiva and Koreiva
+
+**1877, margin:** Карейвовъ, with а. LVIA f. 1354, ap. 1, 1877, b. 6, l. 47v, No. 54
+
+![1877, surname in the margin](assets/typography/1877-no54-surname-margin.png)
+
+**1877, text:** Ка / рейвовъ; the а is written over another letter.
+
+![1877, surname in the text](assets/typography/1877-no54-surname-text.png)
+
+**1879, margin:** Корейвов[ъ], with о. LVIA f. 1354, ap. 1, 1879, b. 6, l. 98, No. 169
+
+![1879, surname in the margin](assets/typography/1879-no169-surname-margin.png)
+
+- **Reading:** Kareiva in 1877, Koreiva in 1879. The margin words were turned upright.
+- **Settled by:** the parents (Jonas and Rozalija née Vaičiūnaitė), village and parish are the same in both acts.
+- **Used in:** RESEARCH.md, lead 1.
+
+### 1888, later note beside Adomas's baptism
+
+![1888, later note](assets/typography/1888-no164-margin.png)
+
+- **Source:** LVIA f. 1354, ap. 1, 1888, b. 8, l. 62v, No. 164
+- **Reading:** "1951-I-16 gauta", Lithuanian for "received, 16 January 1951".
+- **Settled by:** the letters are clear. Why it was written is not known.
+- **Used in:** Adomas Koreiva, note.
 
 ### Village of the Kareiva family, 1834 to 1874: Dokiai
 
