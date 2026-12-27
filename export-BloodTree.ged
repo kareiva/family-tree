@@ -2259,6 +2259,8 @@
 1 SOUR @S9000000027@
 2 PAGE act No. 106 (son, named among the surviving children of Petronėlė and Martynas)
 1 NOTE That he was the son of Martynas and Petronėlė is confirmed by three acts: his marriage (1874), his mother's death (1876) and his own death (1892).
+1 SOUR @S9000000044@
+2 PAGE act No. 157 (second copy of the 1838 baptism; the same parents, Maciej and Petronela "z Łosiów")
 1 FAMC @F6000000014526205499@
 1 FAMS @F6000000014526358260@
 1 RFN geni:6000000014526358256
@@ -3445,6 +3447,10 @@
 1 SOUR @S9000000036@
 2 PAGE act No. 130 (mother, "z Kałuszkiewiczów")
 1 NOTE Her maiden name is clear in the 1833 marriage act, Kałuszkówna, and in the 1842 act, Kałuszkiewicz. Both are forms of Kaluškaitė.
+1 SOUR @S9000000042@
+2 PAGE act No. 28 (mother)
+1 SOUR @S9000000043@
+2 PAGE act No. 25 (mother)
 1 FAMC @F6000000014526273180@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526205495
@@ -3495,6 +3501,14 @@
 2 PAGE act No. 130 (father, "Michała Marcina")
 1 NOTE Father settled: the 1833 marriage act names his parents as Jerzy (Jurgis) and Magdalena née Iwaszkiewicz, Kareywa. It was made in his lifetime with the couple present and outweighs the patronymic in the 1894 death act.
 1 NOTE The name Mykolas comes from an official correction: "Michała" was added before "Marcina" in the 1842 baptism act of his son Vincentas, by a decree of 28 Feb 1858. See RESEARCH.md, section 8.
+1 SOUR @S9000000042@
+2 PAGE act No. 28 (father, Marcin)
+1 SOUR @S9000000043@
+2 PAGE act No. 25 (father, Marcin)
+1 SOUR @S9000000041@
+2 PAGE act No. 2 (a Marcin is named as a child of Mateusz and Eva Koreywa; probably this man, but see the note)
+1 NOTE Father open again: the 1840 death act of Eva Koreywowa, widow of Mateusz, of Dokiai, names her children as Jerzy, Marcin, Bartłomiej, Maryanna and Rozalia. So Martynas may be a son of Mateusz, as the 1894 act says, with Jurgis his br
+2 CONC other; or a son of Jurgis, as the 1833 act says, and grandson of Mateusz. Nothing is changed; see RESEARCH.md, section 2.
 1 FAMC @F6000000014526163347@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526175430
@@ -3555,6 +3569,18 @@
 2 NOTE Baptised by the vicar, Fr. Mateusz [?]; surname unclear, see TYPOGRAPHY.md. Godparents: Jan Marcynkiewicz and Maryanna, wife of Paweł Woytkiewicz.
 1 SOUR @S9000000027@
 2 PAGE act No. 106 (not named among the surviving children; may have died before 20 Dec 1876)
+1 DEAT
+2 DATE 8 APR 1846
+2 PLAC Dokiai, Čekiškės parapija
+2 CAUS suchoty (consumption)
+2 SOUR @S9000000043@
+3 PAGE act No. 25
+2 NOTE Aged 9 in the act, which fits her birth.
+1 BURI
+2 DATE 10 APR 1846
+2 PLAC Čekiškės kapinės
+2 SOUR @S9000000043@
+3 PAGE act No. 25
 1 FAMC @F6000000014526205499@
 1 RFN geni:6000000014526139705
 1 CHAN
@@ -3583,6 +3609,18 @@
 2 NOTE Baptised by the vicar, Fr. Jędrzej Szwoykun [?], see TYPOGRAPHY.md. Godparents: Paweł Woytkiewicz and Rozalia, wife of Antoni Budrewicz.
 1 SOUR @S9000000027@
 2 PAGE act No. 106 (not named among the surviving children; may have died before 20 Dec 1876)
+1 DEAT
+2 DATE 29 APR 1841
+2 PLAC Dokiai, Čekiškės parapija
+2 CAUS wrzody (ulcers or abscesses)
+2 SOUR @S9000000042@
+3 PAGE act No. 28
+2 NOTE The act gives his age as 4 months; by his baptism he was 3 months.
+1 BURI
+2 DATE 1 MAY 1841
+2 PLAC Čekiškės kapinės
+2 SOUR @S9000000042@
+3 PAGE act No. 28
 1 FAMC @F6000000014526205499@
 1 RFN geni:6000000014526157593
 1 CHAN
@@ -5864,6 +5902,9 @@
 1 SOUR @S9000000035@
 2 PAGE act No. 17 (father of the groom, "Jerzego")
 1 NOTE Now confirmed as the father of Martynas by the 1833 marriage act. This replaces the note above.
+1 SOUR @S9000000041@
+2 PAGE act No. 2 (a Jerzy is named first among the children of Mateusz and Eva Koreywa; probably this man)
+1 NOTE Probably a son of Mateusz Koreywa and Eva née Juszyńska of Dokiai. Not linked, because the act does not name his wife. See RESEARCH.md, section 2.
 1 FAMS @F6000000014526163347@
 1 RFN geni:6000000014526163343
 1 CHAN
@@ -15319,4 +15360,29 @@
 1 NOTE Shows three groups that are not connected to each other: the family of Juozas Lisauskas and Kristina Gladaitė, the family of Adomas Lisauskas and Kotryna Grabauskaitė, and the family of Vincentas Lisauskas and Marcelė Launikonytė wit
 2 CONC h the Juknelis family.
 1 NOTE The first two groups are in research/lisowski-chorazyce-urdomin.ged.
+0 @S9000000041@ SOUR
+1 TITL Čekiškė parish, death entry No. 2, 2 January 1840 (Eva Koreywowa née Juszyńska)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/267796088
+1 REFN LVIA f. 3002, ap. 5, b. 11, scan 80 and No. 2
+1 NOTE In Polish. Ewa z Juszyńskich, 71, died of old age in the village "Dakiach"; widow of Mateusz Koreywa. Children: Jerzy, Marcin, Bartłomiej, Maryanna and Rozalia.
+1 NOTE Buried by the family on 4 January at the chapel "Kruwondy zwaney" (Krūvandai).
+0 @S9000000042@ SOUR
+1 TITL Čekiškė parish, death entry No. 28, 29 April 1841 (Józef Koreywa)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/267796088
+1 REFN LVIA f. 3002, ap. 5, b. 11, scan 96 and No. 28
+1 NOTE In Polish. Village "Dakiach". Parents: peasants Marcin and Petronela Koreywa; her maiden name is written like "Oleszkiewiczów" [?], probably a slip for Kałyszkiewiczów.
+0 @S9000000043@ SOUR
+1 TITL Čekiškė parish, death entry No. 25, 8 April 1846 (Maryanna Koreywa)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/267796088
+1 REFN LVIA f. 3002, ap. 5, b. 11, scan 176 and No. 25
+1 NOTE In Polish. Village "Dakiach". Parents: peasants Marcin and Petronela z Kałuszków Koreywa.
+0 @S9000000044@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 157, 29 December 1838 (Jan Koreywa), second copy
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/267795656
+1 REFN LVIA f. 3002, ap. 5, b. 2, scan 118 and No. 157
+1 NOTE In Polish. The parish's own copy of S9000000017. It has the same parents, so "Maciej" and "Łoś" are not copying mistakes of the other book.
 0 TRLR

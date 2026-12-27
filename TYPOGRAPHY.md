@@ -339,6 +339,18 @@ Zoomed crops of handwritten words that were hard to read, with the reading used 
 
 ## Settled
 
+### 1840, death of Eva Koreywowa
+
+![1840, Eva née Juszyńska](assets/typography/1840-no2-eva.png)
+
+![1840, her husband and children, in two overlapping parts](assets/typography/1840-no2-children.png)
+
+- **Source:** LVIA f. 3002, ap. 5, b. 11, scan 80, No. 2
+- **Letters as written:** we wsi Dakiach umarła pracowita Ewa z Juszyńskich ze starości. The next column: Po pracowitym Mateuszu Koreywie pozostała wdowa; zostawiła dzieci Jerzego, Marcina, Bartłomieja, Maryannę i Rozalię
+- **Reading:** Eva née Juszyńska died in Dokiai of old age, widow of Mateusz Koreywa, leaving children Jerzy, Marcin, Bartłomiej, Maryanna and Rozalia.
+- **Settled by:** the letters are clear, and the 1807 baptism names the same couple.
+- **Used in:** Martynas and Jurgis, notes; RESEARCH.md, lead 2.
+
 ### 1833, parents of Martynas: Jurgis and Magdalena
 
 ![1833, parents of Martynas: Jurgis and Magdalena](assets/typography/1833-no17-groom-parents.png)
