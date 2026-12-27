@@ -319,6 +319,12 @@
 1 SEX F
 1 BIRT
 2 DATE 1909
+2 PLAC Maišymai [?], Rudamina parish, Seinų apskritis
+2 NOTE Aged 16 in March 1926 (act No. 11) and 21 [?] in November 1930 (act No. 36); the two ages differ by one year.
+2 SOUR @S9000000002@
+3 PAGE act No. 36 (born and living in this village)
+2 SOUR @S9000000003@
+3 PAGE act No. 11 (daughter, "Magdė", aged 16)
 1 FAMC @F6000000014526537867@
 1 FAMS @F6000000014526619666@
 1 RFN geni:6000000014526617839
@@ -337,8 +343,19 @@
 1 SEX M
 1 BIRT
 2 DATE ABT 1902
+2 PLAC Margų palivarkas [?], Seinų apskritis
+2 SOUR @S9000000002@
+3 PAGE act No. 36 (age 28 at marriage; birthplace as read from the act)
 1 FAMC @F6000000077885146443@
 1 FAMS @F6000000014526619666@
+1 OCCU farmer (žemdirbys)
+2 SOUR @S9000000002@
+3 PAGE act No. 36
+1 RESI
+2 DATE 26 NOV 1930
+2 PLAC Pakirsniai, Rudamina parish, Seinų apskritis
+2 SOUR @S9000000002@
+3 PAGE act No. 36
 1 RFN geni:6000000014526673433
 1 CHAN
 2 DATE 18 FEB 2015
@@ -929,10 +946,19 @@
 1 SEX M
 1 BIRT
 2 DATE ABT 1869
+2 SOUR @S9000000003@
+3 PAGE act No. 11 (aged 57)
 1 DEAT
 2 DATE 6 MAR 1926
+2 PLAC Maišymai, Rudamina parish, Seinų apskritis
+2 NOTE Cause of death not established. Buried in Rudamina cemetery. Left a widow and seven children.
+2 SOUR @S9000000003@
+3 PAGE act No. 11
 1 FAMC @F6000000014526665576@
 1 FAMS @F6000000014526537867@
+1 OCCU farmer (ūkininkas)
+2 SOUR @S9000000003@
+3 PAGE act No. 11
 1 RFN geni:6000000014526537863
 1 CHAN
 2 DATE 18 FEB 2015
@@ -948,6 +974,11 @@
 2 _MARNM Juknelienė
 1 SEX F
 1 FAMS @F6000000014526537867@
+1 BIRT
+2 DATE ABT 1885
+2 NOTE Aged 41 in March 1926 (widow named in act No. 11).
+2 SOUR @S9000000003@
+3 PAGE act No. 11
 1 RFN geni:6000000014526818040
 1 CHAN
 2 DATE 28 NOV 2016
@@ -1070,6 +1101,12 @@
 2 ADDR
 1 FAMC @F6000000077885627165@
 1 FAMS @F6000000077885146443@
+1 RESI
+2 DATE 26 NOV 1930
+2 PLAC Pakirsniai, Rudamina parish, Seinų apskritis
+2 NOTE Alive on 26 Nov 1930; named as the groom's parent in act No. 36.
+2 SOUR @S9000000002@
+3 PAGE act No. 36
 1 RFN geni:6000000014526554979
 1 CHAN
 2 DATE 11 SEP 2023
@@ -1095,6 +1132,12 @@
 1 OCCU
 1 FAMC @F6000000039213506885@
 1 FAMS @F6000000077885146443@
+1 RESI
+2 DATE 26 NOV 1930
+2 PLAC Pakirsniai, Rudamina parish, Seinų apskritis
+2 NOTE Alive on 26 Nov 1930; named as the groom's parent in act No. 36.
+2 SOUR @S9000000002@
+3 PAGE act No. 36
 1 RFN geni:6000000077886251894
 1 CHAN
 2 DATE 04 MAR 2024
@@ -1531,6 +1574,11 @@
 2 _MARNM Juknelienė
 1 SEX F
 1 FAMS @F6000000014526665576@
+1 DEAT
+2 DATE BEF 1926
+2 NOTE Called deceased ("abudu mirę") in the 1926 death act of their son Mykolas.
+2 SOUR @S9000000003@
+3 PAGE act No. 11 (parents of the deceased)
 1 RFN geni:6000000014526562783
 1 OBJE
 2 FILE https://media.geni.com/p14/ee/fc/0b/2a/5344486a0701723a/magdalenos_paulionytes_ir_vincento_juknelio_vestuviu_irasas_original.jpg?hash=2f9a457d98a9f329b895be991f3a2cc338428697b8b3fce60394a5b7f4cee98d.1804406399
@@ -1550,6 +1598,11 @@
 2 _MARNM Juknelis
 1 SEX M
 1 FAMS @F6000000014526665576@
+1 DEAT
+2 DATE BEF 1926
+2 NOTE Called deceased ("abudu mirę") in the 1926 death act of their son Mykolas.
+2 SOUR @S9000000003@
+3 PAGE act No. 11 (parents of the deceased)
 1 RFN geni:6000000014526665572
 1 OBJE
 2 FILE https://media.geni.com/p14/ee/fc/0b/2a/5344486a0701723a/magdalenos_paulionytes_ir_vincento_juknelio_vestuviu_irasas_original.jpg?hash=2f9a457d98a9f329b895be991f3a2cc338428697b8b3fce60394a5b7f4cee98d.1804406399
@@ -12854,6 +12907,10 @@
 0 @F6000000014526619666@ FAM
 1 MARR
 2 DATE 26 NOV 1930
+2 PLAC Rudamina Roman Catholic church, Seinų apskritis
+2 SOUR @S9000000002@
+3 PAGE act No. 36
+2 NOTE Priest Motiejus Brazauskas. Dispensation from two of the three banns given by the Vilkaviškis bishop on 24 Nov 1930, No. 2273.
 1 WIFE @I6000000014526617839@
 1 HUSB @I6000000014526673433@
 1 CHIL @I6000000014526619663@
@@ -14375,4 +14432,14 @@
 1 TITL Kareivų šeimos genealoginė lentelė (Kareiva family genealogical table)
 1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
 1 PUBL Stamped 2010-12-09
+0 @S9000000002@ SOUR
+1 TITL Rudamina parish, marriage act No. 36, 26 November 1930 (Antanas Lisauskas and Magdalena Juknelytė)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-04
+1 REFN LVIA f. 1627, ap. 1, 1930, b. 10, ll. 90v-91 [?] and No. 36
+0 @S9000000003@ SOUR
+1 TITL Rudamina parish, death act No. 11, 6 March 1926 (Mykolas Juknelis)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-04
+1 REFN LVIA f. 1627, ap. 1, 1926, b. 11, ll. 79v-80 [?] and No. 11
 0 TRLR
