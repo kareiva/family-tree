@@ -1,0 +1,67 @@
+# Lisowski family of Chorążyce (Urdomin parish): research notes
+
+**Status: research lead, not linked to the main tree.** `export-BloodTree.ged` is not changed by this file. The people below are in `lisowski-chorazyce-urdomin.ged` and are not connected to anyone in the main tree.
+
+## Why this exists
+
+The main tree has Vincentas Lisauskas (`@I6000000014526554979@`, born about 1872 in "Horonžicai", parents Tomas Lisauskas and Ieva Mikalauskaitė, no dates). Lisauskas is the usual Lithuanian form of Lisowski, and Horonžicai may be Chorążyce. If that holds, Tomas would belong to the Lisowski family below. **No act seen so far names Tomas, so the link is unproven.**
+
+Two points make the link more plausible:
+
+- **Urdomin is the Polish name of Rudamina** (Lazdijai district). Vincentas's son Antanas married in Rudamina church in 1930 (act No. 36, see below), so the 1850s acts and the 1930 marriage belong to the same parish.
+- **Pakirsniai.** The 1930 act puts Antanas's parents, Vincentas and Marcelė, in Pakirsnių kaimas, Rudamina parish. That is the Pokirsniany where the 1856 bride Katarzyna Kamińska lived. "Horonžicai" also sounds like a Lithuanian spelling of Chorążyce.
+
+Neither point names Tomas, so this stays a lead.
+
+## Family as found
+
+```
+Józef Lisowski Sr. (d. before 1826) + Krystyna "Gład…" [?] (b. ~1786, d. 25 Oct 1826)
+  └─ Józef Lisowski Jr. (b. ~1815)  m. 22 Nov 1853 Marcela Wadzit (b. ~1830),
+        daughter of Andrzej and Katarzyna Wadzit
+        ├─ Jan  b. 8 Aug 1857, d. 23 Mar 1858
+        └─ Jerzy [?]  b. 26th of a month, 1859
+
+Adam Lisowski + Katarzyna Grabowska (dead by 1856)      ← relation to the family above: unknown
+  └─ Jan Lisowski (b. ~1830)  m. 18 Nov 1856 Katarzyna Kamińska (b. ~1830),
+        daughter of Kazimierz and Roza Kamiński, gardeners of Pokirsniany
+```
+
+## Acts used
+
+All six are photocopies from the Lithuanian State Historical Archives (LVIA), fond 1627, inventory 1, Urdomin parish, in Polish handwriting. Dates are given in two calendars in the 1850s acts (Julian/Gregorian).
+
+| Year | Act | Event | Archive reference (as read from the stamp) |
+|---|---|---|---|
+| 1826 | No. 73 | Death of Krystyna Lisowska, widow, aged about 40 | b. 2, l. 14 |
+| 1853 | No. 29 | Marriage of Józef Lisowski and Marcella Wadzit | stamp not seen |
+| 1856 | No. 27 | Marriage of Jan Lisowski and Katarzyna Kamińska | b. 5, l. 414 [?] |
+| 1857 | No. 132 | Baptism of Jan, son of Józef and Marcella | b. 8, l. 191 |
+| 1858 | No. 35 | Death of Jan, infant, son of Józef and Marcella | b. 6, l. 720 |
+| 1859 | No. 116 | Baptism of Jerzy [?], son of Józef and Marcella | b. 8, l. 359 |
+
+## Later document: Rudamina marriage act No. 36 (1930)
+
+Lithuanian-language table-form act. Archive reference from the stamp: LVIA f. 1627, ap. 1, 1930, b. 10, leaves "90v-91" [?] and act No. 36; copy certified 2010-12-04. It is the same fond and inventory as the 1826 to 1859 acts, so fond 1627 covers at least 1826 to 1930. Antanas Lisauskas, 28, farmer, born in Margų palivarkas, living in Pakirsniai, married Magdalena Juknelytė, 21 [?], born and living in Maišiai, on **26 November 1930** in Rudamina Roman Catholic church. Priest: Motiejus Brazauskas. Dispensation from two of the three banns, given by the Vilkaviškis bishop on 24 November 1930, No. 2273. Groom's parents: Vincentas Lisauskas and Marcelė Launikonytė, both alive, in Pakirsniai. Bride's parents: Mykolas Juknelis and Ona Busilaitė (spelling [?]), in Maišiai; the father was dead, the mother alive. This agrees with the main tree (marriage date, ages, parents); it adds places, occupations and act details but changes no existing data.
+
+## What is firm and what is inferred
+
+- **Stated in the acts:** the marriages, the births and deaths of the children, the parents' names and the villages, and that Józef Jr.'s parents (Józef and Krystyna) were both dead by 1853.
+- **Inferred, not stated:** that the widow Krystyna who died in 1826 is Józef Jr.'s mother. The name, village and surname fit, but no act says so.
+- **Guessed:** that Adam Lisowski is a brother of Józef Jr. Jan (married 1856) was godfather to Józef Jr.'s son in 1857, and the boy was named Jan, which suggests the two families were close.
+- **Ages** in these registers are rounded. Birth years are given as "about".
+
+## Corrections made while reading
+
+The mother of Jan and Jerzy was first read as "Maryanna z Andrzej-". The acts say **Marcella/Marcela Wadzit**; "Andrzej" is her father's first name. The tree file uses Marcela Wadzit.
+
+## Uncertain readings
+
+Village names Połuńce and Suminiszki; the groom's age in 1853 (about 38); Jerzy's first name and the month of his birth; the godparents' surnames (Szmid, Połaska, Andrzejowa); witness surnames (Boksza/Bokszta, Błażyński, Adamiński); the archive file and leaf numbers on the 1856 stamp; the year of the 1853 act (read as 1853, stamp missing).
+
+## What would settle the link to Tomas Lisauskas
+
+1. Baptism of Tomasz Lisowski in Chorążyce naming his father (Józef or Adam).
+2. Marriage of Tomasz Lisowski and Ewa/Ieva Mikalauska, probably in the 1860s or early 1870s.
+3. Births of Józef Sr.'s other children, about 1805 to 1825, to see whether Adam belongs in the family.
+4. Vincentas's own birth about 1872 (likely in Russian).
