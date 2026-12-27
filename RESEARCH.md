@@ -66,7 +66,7 @@ Last updated: 2026-12-27.
 - Lisauskas is the usual Lithuanian form of Lisowski. Horonžicai sounds like a Lithuanian spelling of Chorążyce.
 - Urdomin is the Polish name of Rudamina. Vincentas's son Antanas married in Rudamina church on 26 November 1930, and his parents lived in Pakirsniai, Rudamina parish. That is the Pokirsniany of the 1856 act below.
 
-**What has been found.** Seven LVIA photocopies, all from fond 1627, inventory 1. The people and their relations are in `research/lisowski-chorazyce-urdomin.ged` and `research/lisowski-chorazyce-urdomin.md` (added in PR #2).
+**What has been found.** Eight LVIA photocopies, all from fond 1627, inventory 1. The people and their relations are in `research/lisowski-chorazyce-urdomin.ged` and `research/lisowski-chorazyce-urdomin.md` (added in PR #2).
 
 | Year | Act | Event |
 |---|---|---|
@@ -76,6 +76,7 @@ Last updated: 2026-12-27.
 | 1857 | No. 132 | Baptism of Jan, son of Józef and Marcela |
 | 1858 | No. 35 | Death of the infant Jan |
 | 1859 | No. 116 | Baptism of Jerzy [?], son of Józef and Marcela |
+| 1926 | No. 11 | Death of Mykolas Juknelis, father of Magdalena Juknelytė (Rudamina) |
 | 1930 | No. 36 | Marriage of Antanas Lisauskas and Magdalena Juknelytė (Rudamina) |
 
 **Inferred, not stated.** The widow Krystyna of 1826 is probably the mother of Józef Lisowski (married 1853). Adam Lisowski, father of the Jan who married in 1856, may be Józef's brother. No act says either.
@@ -88,7 +89,9 @@ Last updated: 2026-12-27.
 - Vincentas Lisauskas and Marcelė Launikonytė, married 1897 (the tree says Lazdijai).
 - Births of Józef Sr.'s other children, about 1805 to 1825.
 
-**Possible updates to the main tree from the 1930 act** (no conflicts found, not yet applied): Antanas's birthplace Margų palivarkas, residence Pakirsniai, occupation farmer; Magdalena's birthplace Maišiai; the marriage place (Rudamina church) and act details.
+**Main tree updated from the 1926 and 1930 acts** (no conflicts found, additions only): Antanas's birthplace (Margų palivarkas), residence in Pakirsniai and occupation; Magdalena's birthplace (Maišymai [?]); the marriage place and act details; Mykolas Juknelis's death place, burial and occupation; Ona Busilaitė's birth year (about 1885); and the two acts as sources `@S9000000002@` and `@S9000000003@`. The seven Juknelis children in the 1926 act match the seven in the tree by age.
+
+**Open question on the Juknelis side.** The Geni photo attached to Vincentas Juknelis and Elena Šapleraitė (Mykolas's parents) is a wedding record of "Magdalena Paulionytė and Vincentas Juknelis" from a Krosna register. Either Vincentas had another marriage, or the image sits on the wrong profile. Not changed; worth checking.
 
 ## 5. Data problems in the tree
 
@@ -110,7 +113,7 @@ The tree has 506 people and 174 families (after PR #1). 121 people have no paren
 ## Sources used so far
 
 - Geni GEDCOM export `export-BloodTree.ged` (6 December 2026).
-- LVIA genealogical table (2010) and seven LVIA parish act copies, fond 1627.
+- LVIA genealogical table (2010) and eight LVIA parish act copies, fond 1627.
 - Geneteka (Polish Genealogical Society index), szukajwarchiwach.gov.pl, epaveldas.lt, FamilySearch, JewishGen (for the Rudamina and Urdomin names).
 
 ## How changes are made
