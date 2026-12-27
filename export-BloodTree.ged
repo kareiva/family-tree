@@ -200,6 +200,10 @@
 2 GIVN Algirdas
 2 SURN Kareiva
 2 _MARNM Kareiva
+1 NAME Algirdas-Vladislovas /Kareiva/
+2 GIVN Algirdas-Vladislovas
+2 SURN Kareiva
+2 TYPE aka
 1 SEX M
 1 BIRT
 2 DATE 14 AUG 1938
@@ -212,6 +216,7 @@
 1 FAMS @F6000000014525944655@
 1 FAMS @F6000000014526546813@
 1 RFN geni:6000000014526139104
+1 NOTE Full name "Algirdas-Vladislovas" per Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
 1 CHAN
 2 DATE 28 NOV 2016
 3 TIME 12:06:43
@@ -405,6 +410,7 @@
 1 FAMC @F6000000014526327266@
 1 FAMS @F6000000014526166038@
 1 RFN geni:6000000014526157188
+1 NOTE Genealogical table (LVIA, 2010-12-09) gives birth as about 1911 with no place; the existing Houston, TX birthplace is not confirmed by it. Existing data left unchanged.
 1 CHAN
 2 DATE 28 JUL 2021
 3 TIME 03:04:02
@@ -425,6 +431,7 @@
 1 FAMC @F6000000014526140240@
 1 FAMS @F6000000014526166038@
 1 RFN geni:6000000014526255053
+1 NOTE Genealogical table (LVIA, 2010-12-09) spells her name "Michalina". Existing spelling left unchanged.
 1 CHAN
 2 DATE 27 APR 2022
 3 TIME 06:56:11
@@ -436,8 +443,12 @@
 2 GIVN Joana
 2 SURN Kareivaitė
 1 SEX F
+1 BIRT
+2 DATE 5 JUN 1933
+2 SOUR @S9000000001@
 1 FAMC @F6000000014526166038@
 1 RFN geni:6000000014526166035
+1 NOTE Birth date added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
 1 CHAN
 2 DATE 28 NOV 2016
 3 TIME 12:07:09
@@ -451,8 +462,12 @@
 2 SURN Kareiva
 2 _MARNM Kareiva
 1 SEX M
+1 BIRT
+2 DATE 28 MAY 1932
+2 SOUR @S9000000001@
 1 FAMC @F6000000014526166038@
 1 RFN geni:6000000014526225126
+1 NOTE Birth date added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
 1 CHAN
 2 DATE 28 NOV 2016
 3 TIME 12:07:32
@@ -1150,9 +1165,13 @@
 2 SURN Kareiva
 2 _MARNM Kareiva
 1 SEX M
+1 BIRT
+2 DATE 21 NOV 1888
+2 SOUR @S9000000001@
 1 FAMC @F6000000014526358260@
 1 FAMS @F6000000014526327266@
 1 RFN geni:6000000014526161198
+1 NOTE Birth date added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
 1 CHAN
 2 DATE 16 JUL 2025
 3 TIME 11:20:40
@@ -1193,9 +1212,13 @@
 2 SURN Kareiva
 2 _MARNM Kareiva
 1 SEX M
+1 BIRT
+2 DATE 28 JUL 1912
+2 SOUR @S9000000001@
 1 FAMC @F6000000014526327266@
 1 FAMS @F6000000180830080855@
 1 RFN geni:6000000014526327262
+1 NOTE Birth date added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
 1 CHAN
 2 DATE 28 NOV 2016
 3 TIME 12:07:47
@@ -1209,8 +1232,12 @@
 2 SURN Kareivaitė
 2 _MARNM Kareivaitė
 1 SEX F
+1 BIRT
+2 DATE 21 APR 1923
+2 SOUR @S9000000001@
 1 FAMC @F6000000014526327266@
 1 RFN geni:6000000014526358219
+1 NOTE Birth date added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
 1 CHAN
 2 DATE 28 NOV 2016
 3 TIME 12:07:52
@@ -1224,8 +1251,12 @@
 2 SURN Kareivaitė
 2 _MARNM Kareivaitė
 1 SEX F
+1 BIRT
+2 DATE 6 JUL 1924
+2 SOUR @S9000000001@
 1 FAMC @F6000000014526327266@
 1 RFN geni:6000000014526153364
+1 NOTE Birth date added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
 1 CHAN
 2 DATE 28 NOV 2016
 3 TIME 12:07:05
@@ -1239,8 +1270,12 @@
 2 SURN Kareiva
 2 _MARNM Kareiva
 1 SEX M
+1 BIRT
+2 DATE 12 FEB 1929
+2 SOUR @S9000000001@
 1 FAMC @F6000000014526327266@
 1 RFN geni:6000000014526141301
+1 NOTE Birth date added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
 1 CHAN
 2 DATE 28 NOV 2016
 3 TIME 12:06:45
@@ -1864,8 +1899,10 @@
 2 DATE ABT 1856
 1 DEAT
 2 DATE 18 FEB 1892
+1 FAMC @F9000000001@
 1 FAMS @F6000000014526358260@
 1 RFN geni:6000000014526347149
+1 NOTE Parents Pranciškus Vaičiūnas and Marijona Balčiūtė added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09; their dates are unknown.
 1 CHAN
 2 DATE 16 JUL 2025
 3 TIME 21:06:52
@@ -14316,4 +14353,26 @@
 1 NAME Remigijus Lynikas [Juozo]
 0 @S6000000009244755818@ SUBM
 1 NAME Donatas Kardokas
+0 @I9000000001@ INDI
+1 NAME Pranciškus /Vaičiūnas/
+2 GIVN Pranciškus
+2 SURN Vaičiūnas
+1 SEX M
+1 FAMS @F9000000001@
+1 NOTE Added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
+0 @I9000000002@ INDI
+1 NAME Marijona /Balčiūtė/
+2 GIVN Marijona
+2 SURN Balčiūtė
+1 SEX F
+1 FAMS @F9000000001@
+1 NOTE Added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
+0 @F9000000001@ FAM
+1 HUSB @I9000000001@
+1 WIFE @I9000000002@
+1 CHIL @I6000000014526347149@
+0 @S9000000001@ SOUR
+1 TITL Kareivų šeimos genealoginė lentelė (Kareiva family genealogical table)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Stamped 2010-12-09
 0 TRLR
