@@ -66,11 +66,13 @@ Last updated: 2026-12-27.
 - Lisauskas is the usual Lithuanian form of Lisowski. Horonžicai sounds like a Lithuanian spelling of Chorążyce.
 - Urdomin is the Polish name of Rudamina. Vincentas's son Antanas married in Rudamina church on 26 November 1930, and his parents lived in Pakirsniai, Rudamina parish. That is the Pokirsniany of the 1856 act below.
 
-**What has been found.** Ten LVIA photocopies, all from fond 1627, inventory 1. The people and their relations are in `research/lisowski-chorazyce-urdomin.ged` and `research/lisowski-chorazyce-urdomin.md` (added in PR #2).
+**What has been found.** Twelve LVIA photocopies, all from fond 1627, inventory 1. The people and their relations are in `research/lisowski-chorazyce-urdomin.ged` and `research/lisowski-chorazyce-urdomin.md` (added in PR #2).
 
 | Year | Act | Event |
 |---|---|---|
 | 1826 | No. 73 | Death of Krystyna Lisowska, widow, about 40 |
+| 1833 | No. 44 | Death of Teresa Lisowska, daughter of Adam and Katarzyna |
+| 1836 | No. 92 | Baptism of Maryanna, daughter of Adam Lisowski and Katarzyna Grabowska |
 | 1849 | No. 24 [?] | Baptism of Franciszek [?], son of Adam Lisowski and Katarzyna Grabowska |
 | 1853 | No. 29 | Marriage of Józef Lisowski and Marcela Wadzit |
 | 1856 | No. 27 | Marriage of Jan Lisowski and Katarzyna Kamińska |
@@ -83,9 +85,10 @@ Last updated: 2026-12-27.
 
 **Inferred, not stated.** The widow Krystyna of 1826 is probably the mother of Józef Lisowski (married 1853). Adam Lisowski, father of the Jan who married in 1856, may be Józef's brother. No act says either.
 
-**What is missing.** No act names Tomas or Tomasz. Adam Lisowski's known children were born about 1830 (Jan) and in 1849 (Franciszek [?]), which leaves room for a Tomasz in between. Jan's son Michał (1861) is too young to be Vincentas's father. One age in the 1849 act conflicts with Jan's birth year and is probably misread (see the research notes).
+**What is missing.** No act names Tomas or Tomasz. Adam Lisowski's known children were born about 1830 (Jan) and in 1849 (Franciszek [?]), which leaves room for a Tomasz in between. Jan's son Michał (1861) is too young to be Vincentas's father. The 1849 age that seemed to conflict with Jan's birth year was a misreading (the 1836 act fixes Adam and Katarzyna Grabowska at about 30, born about 1806). A new open point: the 1833 death act names an Adam Lisowski who reads as about 60 [?], so there may be an older Adam (born about 1773), possibly Adam's father or uncle. Adam's parents are still unknown.
 
 **Next steps (ask LVIA for fond 1627, ap. 1).**
+- **Adam's own baptism (about 1806) and his marriage to Katarzyna Grabowska (before 1833).** They would name his parents.
 - **Best candidate:** baptisms in Chorążyce, 1831 to 1848, of other children of Adam Lisowski and Katarzyna Grabowska.
 - Baptisms and marriages in Chorążyce in the 1860s and 1870s, to find Tomasz Lisowski and his marriage to Ewa/Ieva Mikalauska.
 - Vincentas's own birth about 1872, probably in Russian.
@@ -116,9 +119,9 @@ The tree has 506 people and 174 families (after PR #1). 121 people have no paren
 ## Sources used so far
 
 - Geni GEDCOM export `export-BloodTree.ged` (6 December 2026).
-- LVIA genealogical table (2010) and ten LVIA parish act copies, fond 1627.
+- LVIA genealogical table (2010) and twelve LVIA parish act copies, fond 1627.
 - Geneteka (Polish Genealogical Society index), szukajwarchiwach.gov.pl, epaveldas.lt, FamilySearch, JewishGen (for the Rudamina and Urdomin names).
 
 ## How changes are made
 
-Every change to the tree goes in as a pull request. A change that deletes data must list what is deleted and which sources invalidated it. Research that is not yet linked to the main tree lives under `research/`.
+Every change to the tree goes in as a pull request. The description of each pull request starts with a **Status** line: "Facts found" (the records state it) or "Research in progress" (leads, inferences or uncertain readings). A change that deletes data must list what is deleted and which sources invalidated it. Research that is not yet linked to the main tree lives under `research/`.

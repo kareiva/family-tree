@@ -6,6 +6,7 @@
 2 FORM LINEAGE-LINKED
 1 CHAR UTF-8
 1 NOTE Updated 2026-12-27: two further acts added (baptisms of 1849 and 1861), SL07 and SL08.
+1 NOTE Updated 2026-12-27 (second batch): act of 1836 (baptism of Maryanna) and act of 1833 (death of Teresa), SL09 and SL10.
 1 SUBM @SUBM1@
 1 NOTE RESEARCH FILE. Separate from export-BloodTree.ged and not linked to it. Built from six photocopied Urdomin parish acts (LVIA f. 1627) read from photog
 2 CONC raphs of handwriting. Transcriptions are unverified. [?] marks uncertain readings. Dates are Gregorian; the acts also give Julian dates.
@@ -156,6 +157,12 @@
 1 SOUR @SL07@
 2 PAGE act No. 24 [?] (father of the child)
 1 NOTE In 1849 the act gives his age as in the forties; the units digit is not legible.
+1 BIRT
+2 DATE ABT 1806
+2 SOUR @SL09@
+3 PAGE act No. 92 (father; aged 30)
+1 NOTE The 1833 death act (No. 44, @SL10@) names a declarant Adam Lisowski whose age reads as about 60 [?]. That is either a misreading of this Adam's age (about 27) o
+2 CONC r an older Adam Lisowski (born about 1773), possibly this Adam's father or uncle. Not resolved.
 0 @IL10@ INDI
 1 NAME Katarzyna /Grabowska/
 2 GIVN Katarzyna
@@ -164,11 +171,16 @@
 1 DEAT
 2 DATE BEF 1856
 2 NOTE Called "zeszła" (deceased) in the 1856 marriage act.
+2 NOTE She was alive in 1849 (act No. 24), so she died between 1849 and 1856.
 1 FAMS @FL04@
 1 SOUR @SL03@
 2 PAGE act No. 27 (as mother of the groom)
 1 SOUR @SL07@
 2 PAGE act No. 24 [?] (mother of the child, "z Grabowskich")
+1 BIRT
+2 DATE ABT 1806
+2 SOUR @SL09@
+3 PAGE act No. 92 (mother; aged 30)
 0 @IL11@ INDI
 1 NAME Jan /Lisowski/
 2 GIVN Jan
@@ -254,6 +266,35 @@
 3 PAGE act No. 225
 1 NOTE Godparents: Paweł Wiercz [?] and Józefa Lisowska (possibly a relative; unknown which).
 1 FAMC @FL05@
+0 @IL17@ INDI
+1 NAME Maryanna /Lisowska/
+2 GIVN Maryanna
+2 SURN Lisowska
+1 SEX F
+1 BIRT
+2 DATE 1836
+2 PLAC Chorążyce, parish of Urdomin
+2 NOTE Born at 1 a.m. the day before the act, which is dated the 29th of a month I could not read [?]. Day and month of birth are therefore unknown.
+1 CHR
+2 DATE 1836
+2 PLAC Urdomin
+2 SOUR @SL09@
+3 PAGE act No. 92
+1 NOTE Godparents: Józef Marcinkiewicz [?] and Marcella Unzelowa [?].
+1 FAMC @FL04@
+0 @IL18@ INDI
+1 NAME Teresa /Lisowska/
+2 GIVN Teresa
+2 SURN Lisowska
+1 SEX F
+1 DEAT
+2 DATE 2 APR 1833
+2 PLAC Chorążyce, parish of Urdomin
+2 SOUR @SL10@
+3 PAGE act No. 44
+2 NOTE Died at 2 p.m. the day before the act of 3 Apr 1833. No age is given, so her birth is unknown.
+1 NOTE First name read as Teresa [?] (the margin may read Tereza).
+1 FAMC @FL04@
 0 @FL01@ FAM
 1 HUSB @IL01@
 1 WIFE @IL02@
@@ -279,8 +320,11 @@
 1 WIFE @IL10@
 1 CHIL @IL11@
 1 CHIL @IL15@
+1 CHIL @IL17@
+1 CHIL @IL18@
 1 NOTE Other children unknown.
 1 NOTE Act No. 24 (1849) names the mother as Katarzyna "z Grabowskich" and her age as 28 [?]. That would make her about 9 at Jan's birth (about 1830), so the age is probably misread (38 would fit) or wrong.
+1 NOTE Update: the 1836 act (No. 92) gives Katarzyna's age as 30 (born about 1806), which fits Jan born about 1830. That supports the reading that the "28" in the 1849 act is a misreading.
 0 @FL05@ FAM
 1 HUSB @IL11@
 1 WIFE @IL12@
@@ -335,4 +379,14 @@
 1 PUBL Photocopy certified by the Lithuanian State Historical Archives (LVIA), 2010-12-04 (last digit may be 7)
 1 REFN LVIA f. 1627, ap. 1, 1861, b. 8, l. 602 and No. 225
 1 NOTE Witnesses: Jerzy Da...el [?] (about 50) and Jerzy Jakuła [?] (24), farmers of Chorążyce. Priest: Kazimierz Smoleński.
+0 @SL09@ SOUR
+1 TITL Urdomin parish, baptism act No. 92, 1836 (Maryanna, daughter of Adam Lisowski and Katarzyna Grabowska)
+1 PUBL Photocopy certified by the Lithuanian State Historical Archives (LVIA), 2010-12-07
+1 REFN LVIA f. 1627, ap. 1, 1836, b. 3, l. 31 and No. 92
+1 NOTE Act dated the 29th [?] of a month not read, at 3 p.m. Witnesses: a farmer of about 45 whose surname reads Unzel [?] and Józef Marcinkiewicz [?] (23), both of Chorążyce. Signed by the father.
+0 @SL10@ SOUR
+1 TITL Urdomin parish, death act No. 44, 3 April 1833 (Teresa Lisowska, daughter of Adam and Katarzyna Lisowski)
+1 PUBL Photocopy certified by the Lithuanian State Historical Archives (LVIA), 2010-12-04
+1 REFN LVIA f. 1627, ap. 1, 1833, b. 2, l. 266 and No. 44
+1 NOTE Declarants: Adam Lisowski (age read as about 60 [?]) and Maciej Antkiewicz [?] (about 40), both of Chorążyce "na gruncie". Priest: Feliks Gawiński, Administrator. Read twice from two photographs with the same result.
 0 TRLR
