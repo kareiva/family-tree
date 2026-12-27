@@ -13,14 +13,25 @@ Two points make the link more plausible:
 
 Neither point names Tomas, so this stays a lead.
 
+## The archive's own chart (2010)
+
+LVIA drew a "Lisauskų šeimos genealoginė lentelė", signed 2010-12-09. It shows **three groups with no line between them**: Juozas and Kristina Gladaitė, Adomas and Kotryna Grabauskaitė, and Vincentas and Marcelė Launikonytė. Vincentas has no dates and no parents on it. So the archive collected the Chorążyce acts but did not establish that Vincentas belongs to that family.
+
+The chart corrected several of my readings, and I checked two of them again on the photographs:
+- the child of 1849 is a girl, **Franciszka**, not Franciszek;
+- the 1853 bride is **Uzdziła**, not Wadzit.
+
+It also adds two children whose acts I have not seen: Józef (13 October 1855), son of Józef and Marcela, and Jan (26 June 1858), son of Jan and Katarzyna.
+
 ## Family as found
 
 ```
-Józef Lisowski Sr. (d. before 1826) + Krystyna "Gład…" [?] (b. ~1786, d. 25 Oct 1826)
-  └─ Józef Lisowski Jr. (b. ~1815)  m. 22 Nov 1853 Marcela Wadzit (b. ~1830),
-        daughter of Andrzej and Katarzyna Wadzit
+Józef Lisowski Sr. (d. before 1826) + Krystyna née Glad- (Gladaitė) (b. ~1786, d. 25 Oct 1826)
+  └─ Józef Lisowski Jr. (b. ~1815)  m. 22 Nov 1853 Marcela Uzdziła (b. ~1830),
+        daughter of Andrzej and Katarzyna Uzdziła
+        ├─ Józef  b. 13 Oct 1855
         ├─ Jan  b. 8 Aug 1857, d. 23 Mar 1858
-        └─ Jerzy [?]  b. 26th of a month, 1859
+        └─ Jerzy  b. 24 Apr 1859
 
 Adam Lisowski (b. ~1806-08, widower in May 1855) + Katarzyna Grabowska (b. ~1805-08, d. 28 May 1855)
    ← relation to the family above: unknown
@@ -30,10 +41,11 @@ Adam Lisowski (b. ~1806-08, widower in May 1855) + Katarzyna Grabowska (b. ~1805
   ├─ Jan  b. 15 Jul 1834 (probably the Jan below; the 1856 act says age 26)
   │     m. 18 Nov 1856 Katarzyna Kamińska (b. ~1830),
   │     daughter of Kazimierz and Roza Kamiński, gardeners of Pokirsniany
+  │     ├─ Jan  b. 26 Jun 1858
   │     └─ Michał  b. 22 Oct 1861
-  ├─ Maryanna  b. 1836
-  ├─ Ewa  b. Jan 1841, d. Jan 1845
-  └─ Franciszek [?]  b. 2 Feb 1849, d. 28 Nov 1849
+  ├─ Maryanna  b. 28 Jun 1836
+  ├─ Ewa  b. 9 Jan 1841, d. 15 Jan 1845
+  └─ Franciszka  b. 2 Feb 1849, d. 28 Nov 1849
 ```
 
 ## Acts used
@@ -52,9 +64,9 @@ All nineteen are photocopies from the Lithuanian State Historical Archives (LVIA
 | 1841 | No. 9 | Baptism of Ewa, daughter of Adam and Katarzyna | b. 3 [?], l. 423 |
 | 1845 | No. 10 | Death of Ewa Lisowska, daughter of Adam and Katarzyna | b. 6, l. 75 |
 | 1848 | No. 110 | Death of Augustyn Lisowski, son of Adam and Katarzyna | b. 6, l. 262 |
-| 1849 | No. 24 [?] | Baptism of Franciszek [?], son of Adam Lisowski and Katarzyna Grabowska | b. 7 [?], l. 7 [?] |
-| 1849 | No. 131 | Death of the infant Franciszek, son of Adam and Katarzyna | b. 6, l. 305 |
-| 1853 | No. 29 | Marriage of Józef Lisowski and Marcella Wadzit | stamp not seen |
+| 1849 | No. 24 [?] | Baptism of Franciszka, daughter of Adam Lisowski and Katarzyna Grabowska | b. 7 [?], l. 7 [?] |
+| 1849 | No. 131 | Death of the infant Franciszka, daughter of Adam and Katarzyna | b. 6, l. 305 |
+| 1853 | No. 29 | Marriage of Józef Lisowski and Marcella Uzdziła | stamp not seen |
 | 1855 | No. 62 | Death of Katarzyna Lisowska née Grabowska, wife of Adam | b. 6, l. 628 |
 | 1856 | No. 27 | Marriage of Jan Lisowski and Katarzyna Kamińska | b. 5, l. 414 [?] |
 | 1857 | No. 132 | Baptism of Jan, son of Józef and Marcella | b. 8, l. 191 |
@@ -78,8 +90,8 @@ Lithuanian-language table-form act. Archive reference from the stamp: LVIA f. 16
 
 ## Third batch (1828 to 1855): what it shows
 
-- **Seven children** of Adam and Katarzyna are now on record: Teresa (1828), Augustyn (1829), Marcela (about 1832), Jan (1834), Maryanna (1836), Ewa (1841) and Franciszek [?] (1849). None is a Tomasz.
-- **Deaths.** Teresa (1833), Marcela (1833), Ewa (1845) and Franciszek (1849) died as children or infants. Augustyn died on 31 October 1848, probably at about 18 (the age reads as 12 to me, which does not fit his 1829 baptism). Katarzyna died on 28 May 1855; Adam was alive then.
+- **Seven children** of Adam and Katarzyna are now on record: Teresa (1828), Augustyn (1829), Marcela (about 1832), Jan (1834), Maryanna (1836), Ewa (1841) and Franciszka (1849). None is a Tomasz.
+- **Deaths.** Teresa (1833), Marcela (1833), Ewa (1845) and Franciszka (1849) died as children or infants. Augustyn died on 31 October 1848, probably at about 18 (the age reads as 12 to me, which does not fit his 1829 baptism). Katarzyna died on 28 May 1855; Adam was alive then.
 - **Jan was born in July 1834, not about 1830.** The 1861 act gives Jan's age as 28 [?], which agrees with 1834. The 1856 marriage act gives 26, which does not. Jan is kept as two records (IL11 and IL21) until the 1856 age is re-checked.
 - **Ewa's 1845 death act** reads "eight" for her age. Her 1841 baptism implies about four, so that reading is probably wrong.
 - **Ages of Adam and Katarzyna** (21 and 22 in 1829, 21 and 20 in 1828, 30 and 30 in 1836) fit births about 1806 to 1808, and Katarzyna's age of about 50 in 1855 fits about 1805.
@@ -87,7 +99,7 @@ Lithuanian-language table-form act. Archive reference from the stamp: LVIA f. 16
 
 ## Corrections made while reading
 
-The mother of Jan and Jerzy was first read as "Maryanna z Andrzej-". The acts say **Marcella/Marcela Wadzit**; "Andrzej" is her father's first name. The tree file uses Marcela Wadzit.
+The mother of Jan and Jerzy was first read as "Maryanna z Andrzej-". "Andrzej" is her father's first name. Her surname was then read as Wadzit; it is **Uzdziła**. The 1849 child was read as a boy, Franciszek; she is a girl, **Franciszka**.
 
 ## Uncertain readings
 
