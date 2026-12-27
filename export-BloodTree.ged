@@ -457,6 +457,10 @@
 1 NOTE Aged 20 on 7 Nov 1931 and 25 on 29 Sep 1937. If both ages are exact he was born in autumn 1911, which fits "about 1911" in the genealogical table. No act names a birthplace.
 1 SOUR @S9000000007@
 2 PAGE act No. 73 (father; "Vincentas, Adomo sūnus, Kareiva")
+1 SOUR @S9000000015@
+2 PAGE act No. 64 (father, "Vincentas sūnus Adomo Kareiva")
+1 SOUR @S9000000016@
+2 PAGE act No. 77 (father, "Vincentas, sūnus Adomo, Kareiva")
 1 FAMC @F6000000014526327266@
 1 FAMS @F6000000014526166038@
 1 RFN geni:6000000014526157188
@@ -492,6 +496,10 @@
 2 PAGE act No. 30 (bride, farmer's daughter, aged 22)
 1 SOUR @S9000000007@
 2 PAGE act No. 73 (mother; "Mikalina Bačiūnaitė")
+1 SOUR @S9000000015@
+2 PAGE act No. 64 (mother)
+1 SOUR @S9000000016@
+2 PAGE act No. 77 (mother)
 1 FAMC @F6000000014526140240@
 1 FAMS @F6000000014526166038@
 1 RFN geni:6000000014526255053
@@ -509,7 +517,16 @@
 1 SEX F
 1 BIRT
 2 DATE 5 JUN 1933
+2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
+2 SOUR @S9000000016@
+3 PAGE act No. 77
 2 SOUR @S9000000001@
+1 CHR
+2 DATE 6 JUN 1933
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000016@
+3 PAGE act No. 77
+2 NOTE Baptised by the parish priest, Fr. Vaitkevičius. Godparents: Stanislovas Milčius and Valentina Milčienė. The act writes the name Joanna.
 1 FAMC @F6000000014526166038@
 1 RFN geni:6000000014526166035
 1 NOTE Birth date added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
@@ -528,7 +545,16 @@
 1 SEX M
 1 BIRT
 2 DATE 28 MAY 1932
+2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
+2 SOUR @S9000000015@
+3 PAGE act No. 64
 2 SOUR @S9000000001@
+1 CHR
+2 DATE 4 JUN 1932
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000015@
+3 PAGE act No. 64
+2 NOTE Baptised by the vicar, Fr. Lapinskas. Godparents: Ignacas Meiliūnas and Ieva Kareivienė.
 1 FAMC @F6000000014526166038@
 1 RFN geni:6000000014526225126
 1 NOTE Birth date added from Source: Kareivų šeimos genealoginė lentelė, Lietuvos valstybės istorijos archyvas, 2010-12-09.
@@ -1237,6 +1263,16 @@
 1 SEX F
 1 BIRT
 2 DATE 14 OCT 1885
+2 PLAC Думблавки [?], Tryškių parapija [?]
+2 SOUR @S9000000013@
+3 PAGE act No. 155
+2 NOTE The act dates from the Russian Empire, so 14 October is most likely Old Style (26 October in the Gregorian calendar). The baptism, 3 November, falls on a Sunday only when read as Old Style. Date left as written.
+1 CHR
+2 DATE 3 NOV 1885
+2 PLAC Tryškių bažnyčia [?]
+2 SOUR @S9000000013@
+3 PAGE act No. 155
+2 NOTE The parish reads "Тришскомъ", probably Tryškiai; see TYPOGRAPHY.md. Godparents: Jan Sadowski and Petronela, wife of Antoni Козырика [?].
 1 DEAT
 2 DATE 29 SEP 1937
 2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
@@ -1295,6 +1331,8 @@
 2 PAGE act No. 30 (father of the groom)
 1 SOUR @S9000000006@
 2 PAGE act No. 57 (surviving husband, aged 49)
+1 SOUR @S9000000014@
+2 PAGE act No. 18 (father of the child)
 1 FAMC @F6000000014526358260@
 1 FAMS @F6000000014526327266@
 1 RFN geni:6000000014526161198
@@ -1321,9 +1359,20 @@
 3 CTRY Lithuania
 1 DEAT
 2 DATE 2 FEB 1922
+2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
+2 SOUR @S9000000014@
+3 PAGE act No. 18
+2 CAUS vočia (abscess) [?]
+2 NOTE The act calls him Stasys and gives his age as 7 months, which fits the birth date. For the illness see TYPOGRAPHY.md.
 2 ADDR
 3 CITY Kauno rajonas
 3 CTRY Lithuania
+1 BURI
+2 DATE 4 FEB 1922
+2 PLAC Čekiškės kapinės
+2 SOUR @S9000000014@
+3 PAGE act No. 18
+2 NOTE Buried by the parishioners themselves ("Patys parapijiečiai").
 1 FAMC @F6000000014526327266@
 1 RFN geni:6000000014526366078
 1 CHAN
@@ -2026,6 +2075,8 @@
 2 SURN Smilgytė
 2 _MARNM Staškauskienė
 1 SEX F
+1 SOUR @S9000000013@
+2 PAGE act No. 155 (mother, Ева, née Смильгисовна)
 1 FAMS @F6000000014526201242@
 1 RFN geni:6000000014526192131
 1 CHAN
@@ -2041,6 +2092,8 @@
 2 SURN Staškauskas
 2 _MARNM Staškauskas
 1 SEX M
+1 SOUR @S9000000013@
+2 PAGE act No. 155 (father, Павелъ Сташковскій, peasant of Tryškiai [?] volost)
 1 FAMS @F6000000014526201242@
 1 RFN geni:6000000014526201238
 1 CHAN
@@ -3117,6 +3170,11 @@
 2 PAGE act No. 104 (mother, "z Kaluszków")
 1 SOUR @S9000000005@
 2 PAGE act No. 6 (mother of the groom, Petronela, from the Kaluškas)
+1 SOUR @S9000000011@
+2 PAGE act No. 99 (mother, "z Kałyszków")
+1 SOUR @S9000000012@
+2 PAGE act No. 12 (mother, maiden name written like "Kałyszkiewicz" [?])
+1 NOTE Maiden name in the acts: Kaluszka (1834), Kałyszko (1836), Kałyszkiewicz [?] (1841) and Кал?шко (1874). All are treated as forms of Kaluškaitė; see TYPOGRAPHY.md.
 1 FAMC @F6000000014526273180@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526205495
@@ -3141,6 +3199,10 @@
 2 PAGE act No. 104 (father, Marcin)
 1 SOUR @S9000000005@
 2 PAGE act No. 6 (father of the groom, Martynas)
+1 SOUR @S9000000011@
+2 PAGE act No. 99 (father, Marcin)
+1 SOUR @S9000000012@
+2 PAGE act No. 12 (father, Marcin)
 1 FAMC @F6000000014526163347@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526175430
@@ -3159,6 +3221,7 @@
 1 SEX F
 1 BIRT
 2 DATE 22 SEP 1834
+2 PLAC Dokiai, Čekiškės parapija
 2 SOUR @S9000000004@
 3 PAGE act No. 104
 1 CHR
@@ -3185,6 +3248,15 @@
 1 SEX F
 1 BIRT
 2 DATE 1 SEP 1836
+2 PLAC Dokiai, Čekiškės parapija
+2 SOUR @S9000000011@
+3 PAGE act No. 99
+1 CHR
+2 DATE 1 SEP 1836
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000011@
+3 PAGE act No. 99
+2 NOTE Baptised by the vicar, Fr. Mateusz [?]; surname unclear, see TYPOGRAPHY.md. Godparents: Jan Marcynkiewicz and Maryanna, wife of Paweł Woytkiewicz.
 1 FAMC @F6000000014526205499@
 1 RFN geni:6000000014526139705
 1 CHAN
@@ -3202,6 +3274,15 @@
 1 SEX M
 1 BIRT
 2 DATE 30 JAN 1841
+2 PLAC Dokiai, Čekiškės parapija
+2 SOUR @S9000000012@
+3 PAGE act No. 12
+1 CHR
+2 DATE 30 JAN 1841
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000012@
+3 PAGE act No. 12
+2 NOTE Baptised by the vicar, Fr. Jędrzej Szwoykun [?], see TYPOGRAPHY.md. Godparents: Paweł Woytkiewicz and Rozalia, wife of Antoni Budrewicz.
 1 FAMC @F6000000014526205499@
 1 RFN geni:6000000014526157593
 1 CHAN
@@ -14596,6 +14677,7 @@
 1 NOTE The village (reads like Dahiąg [?]) and the parish church (reads like Cz[?]kiej [?]) were not read. They would show where Martynas Mykolas Kareiva lived in 1834.
 1 NOTE Second reading, from an enlarged photograph and the later Čekiškė acts: the church is "Czekiskim" and the parish "Parafyi Czekiskiej", so Čekiškė. The village, written like "Dakiach" or "Dahiąg", is probably Dokiai [?]. The surname r
 2 CONC eads "Koreyw-". This replaces the note above.
+1 NOTE Settled: the village is Dokiai. The 1836 act of the next child (S9000000011) writes it clearly as "Dakiach", with the same parish. See TYPOGRAPHY.md.
 0 @S9000000005@ SOUR
 1 TITL Marriage entry No. 6, 3 February 1874 (Jonas Koreiva and Rozalija Vaičiūnaitė)
 1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
@@ -14605,6 +14687,7 @@
 2 CONC ) Roman Catholic church.
 1 NOTE Parents: Martynas (Марцинъ) and Petronela née Kaluška Koreiva (groom); Pranciškus and Marijona Vaičiūnas (Войчунъ), her maiden name partly blotted, Бал[?]овъ, which fits Balčiūtė (bride). Witnesses: Kazimieras Vaičiūnas, Adolfas Guiv
 2 CONC ida [?] and Ant[anas?] Koreiva. The right edge of the page is cut off.
+1 NOTE Settled: "Дакъ" is Dokiai; the 1836 and 1841 acts of the same family have "Dakiach". See TYPOGRAPHY.md.
 1 NOTE Banns on 20 and 27 January and 2 February. Read from a photograph; not checked against the paper copy.
 0 @S9000000006@ SOUR
 1 TITL Čekiškė parish, death entry No. 57, 29 September 1937 (Eleonora Kareivienė née Staškauskaitė)
@@ -14641,4 +14724,43 @@
 1 REFN LVIA f. 1671, ap. 18, 1931, b. 23, l. 53v and No. 30
 1 NOTE Both lived in Dokių kaimas, Čekiškė parish. Groom 20, a farmer's son; bride 22, a farmer's daughter; neither married before.
 1 NOTE Groom's parents: Adomas Kareiva and Eleonora Staškauskaitė (written "Stakauskaitė"). Bride's parents: Juozapas Bačiūnas and Antanina Radzevičiūtė. Ink covers part of two lines in the parents and witnesses column.
+0 @S9000000011@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 99, 1 September 1836 (Maryanna Koreywa)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 669, ap. 1, 1836, b. 807, l. 159v and No. 99
+1 NOTE In Polish. Born and baptised 1 September 1836. Village "we wsi Dakiach, Parafii Czekiskiej", which is Dokiai, Čekiškė parish.
+1 NOTE Parents: Marcin and Petronela "z Kałyszków" Koreywa, married. The margin reads "Koreywów".
+0 @S9000000012@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 12, 30 January 1841 (Józef Koreywa)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 669, ap. 1, 1841, b. 932, l. 144v and No. 12
+1 NOTE In Polish. Born and baptised 30 January 1841. Village "we wsi Dakiach" of the same parish, which is Dokiai.
+1 NOTE Parents: Marcin and Petronela Koreywa, married. Her maiden name is corrected in the ink and reads like "Kałyszkiewicz" [?].
+0 @S9000000013@ SOUR
+1 TITL Baptism entry No. 155, 3 November 1885 (Eleonora Staškauskaitė)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 669, ap. 8, 1885, b. 62, l. 224v and No. 155
+1 NOTE In Russian. Parish and volost read "Тришскомъ" and "Тришской", probably Tryškiai (Тришки). The village reads "Думблавкахъ" [?] and is not identified.
+1 NOTE Child: Леонора. Parents: peasants Павелъ and Ева, née Смильгисовна, Сташковскіе. The margin reads "Сташковскихъ".
+0 @S9000000014@ SOUR
+1 TITL Čekiškė parish, death entry No. 18, 2 February 1922 (Stasys Kareiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1922, b. 15, l. 65v and No. 18
+1 NOTE Died in Dokiai village, Čekiškė valsčius, Kaunas apskritis, aged 7 months; child of Adomas Kareiva.
+0 @S9000000015@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 64, 4 June 1932 (Kazimieras Kareiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1671, ap. 18, 1932, b. 25, l. 159(80) and No. 64
+1 NOTE Born 28 May 1932 in Dokių kaimas. Parents: Vincentas, son of Adomas, Kareiva and Mikalina Bačiūnaitė, farmers.
+0 @S9000000016@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 77, 6 June 1933 (Joana Kareivaitė)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1671, ap. 18, 1933, b. 28, l. 179 and No. 77
+1 NOTE Born 5 June 1933 in Dokių kaimas. Parents: Vincentas, son of Adomas, Kareiva and Mikalina Bačiūnaitė, farmers.
 0 TRLR
