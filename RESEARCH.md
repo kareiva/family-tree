@@ -14,7 +14,7 @@ Last updated: 2026-12-27.
 | 4 | Is Vincentas Lisauskas (born about 1872) from the Lisowski family of Chorążyce? | Plausible, not proven | Find a record naming Tomasz Lisowski; see requests U1 to U7 |
 | 5 | Tree data problems (merged generations, one conflicting birth, duplicates) | Listed, not fixed | Review one by one with sources |
 | 6 | Where was the Staškauskas family of Eleonora (born 1885) from? | One act, probably Tryškiai parish; village not identified | See requests T1 to T3 |
-| 7 | Is the Jan baptised on 29 December 1838 really Jonas, son of Martynas? | Conflict: the act names other parents | See requests C4 and C5 |
+| 7 | Is the Jan baptised on 29 December 1838 really Jonas, son of Martynas? | His parents are confirmed by three acts; only the 1838 act and the birth date are in doubt | See requests C4 and C5 |
 
 ## To do: archive requests
 
@@ -30,7 +30,9 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 - [x] **C6.** Baptism of Adomas, 21 November 1888. Found: LVIA f. 1354, ap. 1, 1888, b. 8, l. 62v, No. 164. Names Jonas and Rozalija Корейва. (Lead 1)
 - [ ] **C7.** Any act naming Ieva Kareivienė, godmother in Dokiai in 1932. (Lead 2)
 - [ ] **C8.** Marriage of Adomas Kareiva and Eleonora Staškauskaitė, about 1910; the parish is not known. (Lead 6)
-- [ ] **C9.** Baptisms of the other children of Jonas and Rozalija: Kazimieras (1 February 1875), Rozalija (1 November 1887) and Ieva (no date in the tree). (Lead 2)
+- [ ] **C9.** Baptisms of the other children of Jonas and Rozalija: Rozalija (1 November 1887) and Ieva (no date in the tree). Kazimieras (1875) is found: LVIA f. 1354, ap. 1, 1875, b. 3, l. 191, No. 17. (Lead 2)
+- [ ] **C10.** Deaths of Marijona (born 1836) and Juozas (born 1841) before December 1876, and of Vincentas (born 1879) and Ona (born 1885) before March 1892. They are not named among their parents' surviving children. (Lead 2)
+- [ ] **C11.** Death of Martynas Koreiva, 28 September 1894. Might name his parents. (Lead 2)
 
 **Eleonora's parish, probably Tryškiai** (fond 669, ap. 8)
 
@@ -93,7 +95,7 @@ Adomas, baptised as Корейва in 1888, is Kareiva in every Lithuanian act f
 **Where the line lived: Čekiškė parish.** On the first reading the places in the 1834 act could not be read. Enlarged, and compared with the later acts, the church is "Czekiskim" and the parish "Czekiskiej", which is Čekiškė.
 - 1834, 1836 and 1841: three children of Martynas and Petronėlė born in "Dakiach", Čekiškė parish. The 1836 spelling is clear.
 - 1874: Jonas and Rozalija married in Čekiškė church, both from "Дакъ".
-- 1877 to 1888 (six acts): children of Jonas and Rozalija born in "Дакяхъ".
+- 1875 to 1892 (twelve acts): seven children of Jonas and Rozalija born in "Дакяхъ"; Petronėlė (1876), Jonas and Rozalija (1892) and two small daughters died there.
 - 1909 and 1913: Mikalina Bačiūnaitė was born, and Kazimieras Koreiva died, in the same village ("Дакяхъ", "Дакияхъ").
 - 1922 to 1938 (eight acts): Adomas's family in Dokių kaimas, Čekiškės valsčius, Kaunas county (clearly written).
 
@@ -217,7 +219,12 @@ Every change to the tree goes in as a pull request. The description of each pull
 - **A clerk's mistake.** The village, the surname and the name Petronela all match, the child fits the gap between 1836 and 1841, and his age in 1874 (35) fits. But two names would both have to be wrong.
 - **Another family.** A Maciej and Petronela Koreywa may have lived in Dokiai too. Then this Jan is not our Jonas, whose real baptism is still to be found.
 
-**What is not in doubt.** The 1874 marriage act names Jonas's parents as Marcin and Petronela, so the line through Martynas stands. Only the birth date is open. Nothing is changed in the tree.
+**What is not in doubt.** Three acts make Jonas the son of Martynas and Petronėlė, so the line stands:
+- 1874, his marriage: parents Марцинъ and Petronela (f. 669, ap. 9, b. 28, l. 109v, No. 6).
+- 1876, his mother's death: Petronėlė leaves a widower Martynas and children Jonas, Vincentas and Jozefata (f. 1354, ap. 1, b. 4, l. 139v, No. 106).
+- 1892, his own death: "Янъ Мартиновъ Корейво", Jonas, son of Martynas, widower of Rozalija (f. 1354, ap. 1, b. 7, l. 156v, No. 55).
+
+**What is open: his birth date.** His ages do not agree. He is 35 in February 1874, so born about 1838, but 48 in March 1892, so born about 1843 or 1844. Ages at death are often rough, and Vincentas was born on 9 December 1842, so the 1874 age fits better. Nothing is changed in the tree.
 
 **Next steps.**
 - Archive requests C4 and C5 in [To do: archive requests](#to-do-archive-requests).
