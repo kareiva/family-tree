@@ -1,0 +1,111 @@
+# Kareiva family tree
+
+The paternal line of the Kareiva (Koreiva, Koreywa, Koreywo) family of Dokiai, Čekiškė parish, Kaunas county.
+
+The full tree is in [`export-BloodTree.ged`](export-BloodTree.ged), with a source for each fact found in the archives. Open questions are in [RESEARCH.md](RESEARCH.md), and hard-to-read words in [TYPOGRAPHY.md](TYPOGRAPHY.md).
+
+**Keep this repository private.** It names living people. For anyone who may be living, this page gives at most the year of birth.
+
+Last updated: 2026-12-28.
+
+## Direct line, father to son
+
+| # | Name | Born | Married | Died |
+|---|---|---|---|---|
+| 1 | **Jurgis** | not known | Magdalena Ivaškevičiūtė, date not known | not known |
+| 2 | **Martynas Mykolas** | about 1809 | Petronėlė Kaluškaitė, 24 Oct 1833, Čekiškė | 28 Sep 1894, Dokiai |
+| 3 | **Jonas** | 29 Dec 1838 (in doubt), Dokiai | Rozalija Vaičiūnaitė, 3 Feb 1874, Čekiškė | 13 Mar 1892, Dokiai |
+| 4 | **Adomas** | 21 Nov 1888, Dokiai | Eleonora Staškauskaitė, about 1910 | after 1937 |
+| 5 | **Vincentas** | about 1911, place in doubt | Mikalina Bačiūnaitė, 7 Nov 1931, Čekiškė | not known |
+| 6 | **Algirdas** | 14 Aug 1938, Dokiai | Birutė Petronėlė Lisauskaitė, date not known; later Marija, date not known | 10 Feb 2011, Vilnius |
+| 7 | **Aivaras** | 1960, Kalvarija | Rita Kučinskaitė, date not known | |
+| 8 | **Simonas** and **Grinvydas** | 1983; not recorded | Simonas: Božena Ruselevič, 2016, Vilnius | |
+
+## Everyone born Kareiva, eldest to youngest
+
+A blank means the tree has no information. People are grouped by generation and sorted by birth within it.
+
+### Generation 1
+
+| Name | Born | Died | Married |
+|---|---|---|---|
+| Jurgis | | | Magdalena Ivaškevičiūtė |
+
+### Generation 2: child of Jurgis and Magdalena
+
+| Name | Born | Died | Married |
+|---|---|---|---|
+| Martynas Mykolas | about 1809 | 28 Sep 1894, Dokiai | Petronėlė Kaluškaitė (about 1814 to 20 Dec 1876), 24 Oct 1833, Čekiškė |
+
+### Generation 3: children of Martynas and Petronėlė
+
+| Name | Born | Died | Married |
+|---|---|---|---|
+| Jozefata | 22 Sep 1834, Dokiai | after Sep 1894 | |
+| Marijona | 1 Sep 1836, Dokiai | | |
+| Jonas | 29 Dec 1838 (in doubt), Dokiai | 13 Mar 1892, Dokiai | Rozalija Vaičiūnaitė (about 1856 to 18 Feb 1892), 3 Feb 1874, Čekiškė |
+| Juozas | 30 Jan 1841, Dokiai | | |
+| Vincentas | 9 Dec 1842, Dokiai | 14 Feb 1922 | |
+
+### Generation 4: children of Jonas and Rozalija
+
+| Name | Born | Died | Married |
+|---|---|---|---|
+| Kazimieras | 1 Feb 1875, Dokiai | 24 Oct 1913, Dokiai | Marcijona Paskalskaitė |
+| Michalina | 14 May 1877, Dokiai | 19 Nov 1879, Dokiai | |
+| Vincentas | 25 Oct 1879, Dokiai | | |
+| Jonas | 24 Feb 1881, Dokiai | 24 Jan 1902, Dokiai | never married |
+| Antanina | 14 Jun 1883, Dokiai | | Juozas Pocius |
+| Ona | 13 Nov 1885, Dokiai | | |
+| Rozalija | 1 Nov 1887, Dokiai | 8 Dec 1887, Dokiai | |
+| Adomas | 21 Nov 1888, Dokiai | after Sep 1937 | Eleonora Staškauskaitė (14 Oct 1885 to 29 Sep 1937), about 1910 |
+| Ieva | not known, before Feb 1892 | | |
+
+### Generation 5: children of Adomas and Eleonora
+
+| Name | Born | Died | Married |
+|---|---|---|---|
+| Vincentas | about 1911; the tree says Houston, Texas, unconfirmed | | Mikalina Bačiūnaitė (born 25 Aug 1909, Dokiai), 7 Nov 1931, Čekiškė |
+| Kazimieras | 28 Jul 1912, Dokiai | | Juozapota Šukytė, Čekiškė; the tree's year, 1836, is a mistake |
+| Stanislovas | 1 Jul 1921, Dokiai | 2 Feb 1922, Dokiai | |
+| Jadvyga | 21 Apr 1923, Dokiai | | |
+| Genovaitė | 6 Jul 1924, Dokiai | | |
+| Vytautas Mykolas | 1929, Dokiai | | |
+
+### Generation 6: children of Vincentas and Mikalina
+
+| Name | Born | Died | Married |
+|---|---|---|---|
+| Kazimieras | 1932, Dokiai | | |
+| Joana | 1933, Dokiai | | |
+| Algirdas | 14 Aug 1938, Dokiai | 10 Feb 2011, Vilnius | Birutė Petronėlė Lisauskaitė; Marija |
+
+### Generations 7 to 9: descendants of Algirdas
+
+| Name | Parents | Born | Married |
+|---|---|---|---|
+| Aivaras | Algirdas and Birutė | 1960, Kalvarija | Rita Kučinskaitė |
+| Artūras | Algirdas and Birutė | | Edita |
+| Girmantė Ugnė | Algirdas and Marija | | |
+| Simonas | Aivaras and Rita | 1983 | Božena Ruselevič, 2016, Vilnius |
+| Grinvydas | Aivaras and Rita | | |
+| Sigutė | Artūras and Edita | | |
+| Martynas | Artūras | | |
+| Olivija Vasara | Simonas and Božena | 2018, Vilnius | |
+
+## Other Kareivas in Dokiai, not linked
+
+These people are in the Čekiškė registers for the same village. No record yet says how they are related to the line above, so they are not in the tree.
+
+| Name | Record |
+|---|---|
+| Mateusz Koreywo and Eva née Juszyńska | Noble couple; daughter Rosalia baptised 14 Sep 1807 (LVIA f. 669, ap. 1, b. 590, scan 46) |
+| Eva Koreywowa | Godmother, 5 Oct 1809; probably the wife of Mateusz (same book) |
+| Bartłomiej Kareywa | Witness at the wedding of Martynas, 24 Oct 1833 (f. 669, ap. 1, b. 724, l. 39v, No. 17); his village is not stated |
+| Maciej and Petronela née Łoś [?], Koreywa | Son Jan baptised 29 Dec 1838 (f. 669, ap. 1, b. 878, l. 146v, No. 157; same text in f. 3002, ap. 5, b. 2, scan 118) |
+
+## Notes on the dates
+
+- Dates before 1918 are written as in the acts. Most are in the old Russian (Julian) calendar, 12 days behind ours in the 1800s and 13 days in the 1900s.
+- **Jonas, 1838:** three acts name Martynas and Petronėlė as his parents, but the baptism with this date names other parents. See RESEARCH.md, section 7.
+- **Spelling:** Koreiva and Kareiva are the same surname. See RESEARCH.md, section 1.
