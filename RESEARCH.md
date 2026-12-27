@@ -66,24 +66,27 @@ Last updated: 2026-12-27.
 - Lisauskas is the usual Lithuanian form of Lisowski. Horonžicai sounds like a Lithuanian spelling of Chorążyce.
 - Urdomin is the Polish name of Rudamina. Vincentas's son Antanas married in Rudamina church on 26 November 1930, and his parents lived in Pakirsniai, Rudamina parish. That is the Pokirsniany of the 1856 act below.
 
-**What has been found.** Eight LVIA photocopies, all from fond 1627, inventory 1. The people and their relations are in `research/lisowski-chorazyce-urdomin.ged` and `research/lisowski-chorazyce-urdomin.md` (added in PR #2).
+**What has been found.** Ten LVIA photocopies, all from fond 1627, inventory 1. The people and their relations are in `research/lisowski-chorazyce-urdomin.ged` and `research/lisowski-chorazyce-urdomin.md` (added in PR #2).
 
 | Year | Act | Event |
 |---|---|---|
 | 1826 | No. 73 | Death of Krystyna Lisowska, widow, about 40 |
+| 1849 | No. 24 [?] | Baptism of Franciszek [?], son of Adam Lisowski and Katarzyna Grabowska |
 | 1853 | No. 29 | Marriage of Józef Lisowski and Marcela Wadzit |
 | 1856 | No. 27 | Marriage of Jan Lisowski and Katarzyna Kamińska |
 | 1857 | No. 132 | Baptism of Jan, son of Józef and Marcela |
 | 1858 | No. 35 | Death of the infant Jan |
 | 1859 | No. 116 | Baptism of Jerzy [?], son of Józef and Marcela |
+| 1861 | No. 225 | Baptism of Michał, son of Jan Lisowski and Katarzyna Kamińska |
 | 1926 | No. 11 | Death of Mykolas Juknelis, father of Magdalena Juknelytė (Rudamina) |
 | 1930 | No. 36 | Marriage of Antanas Lisauskas and Magdalena Juknelytė (Rudamina) |
 
 **Inferred, not stated.** The widow Krystyna of 1826 is probably the mother of Józef Lisowski (married 1853). Adam Lisowski, father of the Jan who married in 1856, may be Józef's brother. No act says either.
 
-**What is missing.** No act names Tomas or Tomasz.
+**What is missing.** No act names Tomas or Tomasz. Adam Lisowski's known children were born about 1830 (Jan) and in 1849 (Franciszek [?]), which leaves room for a Tomasz in between. Jan's son Michał (1861) is too young to be Vincentas's father. One age in the 1849 act conflicts with Jan's birth year and is probably misread (see the research notes).
 
 **Next steps (ask LVIA for fond 1627, ap. 1).**
+- **Best candidate:** baptisms in Chorążyce, 1831 to 1848, of other children of Adam Lisowski and Katarzyna Grabowska.
 - Baptisms and marriages in Chorążyce in the 1860s and 1870s, to find Tomasz Lisowski and his marriage to Ewa/Ieva Mikalauska.
 - Vincentas's own birth about 1872, probably in Russian.
 - Vincentas Lisauskas and Marcelė Launikonytė, married 1897 (the tree says Lazdijai).
@@ -113,7 +116,7 @@ The tree has 506 people and 174 families (after PR #1). 121 people have no paren
 ## Sources used so far
 
 - Geni GEDCOM export `export-BloodTree.ged` (6 December 2026).
-- LVIA genealogical table (2010) and eight LVIA parish act copies, fond 1627.
+- LVIA genealogical table (2010) and ten LVIA parish act copies, fond 1627.
 - Geneteka (Polish Genealogical Society index), szukajwarchiwach.gov.pl, epaveldas.lt, FamilySearch, JewishGen (for the Rudamina and Urdomin names).
 
 ## How changes are made
