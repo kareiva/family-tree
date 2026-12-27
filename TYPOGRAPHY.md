@@ -15,7 +15,7 @@ Zoomed crops of handwritten words that were hard to read, with the reading used 
 - **Letters as written:** Мате[у?][ш?]евъ
 - **Reading:** Матеушевъ, son of Mateusz (Motiejus). Also possible: a form of Матвѣй, which is the same or a close name.
 - **Why:** "Мате" and "евъ" are clear; the two letters between them are not. No reading fits Jurgis (Юрьевъ, Георгіевъ).
-- **Status:** open
+- **Status:** open as a reading. The question of his father is settled by the 1833 marriage act: Jurgis.
 - **Used in:** Martynas Mykolas Kareiva and Jurgis Kareiva, notes; RESEARCH.md, lead 2
 
 ### 1885, parish of Eleonora's baptism
@@ -304,7 +304,73 @@ Zoomed crops of handwritten words that were hard to read, with the reading used 
 - **Status:** open
 - **Used in:** Rozalija Kareivaitė, burial
 
+### 1833, village of the bride Petronėlė
+
+![1833, village of the bride Petronėlė](assets/typography/1833-no17-bride-village.png)
+
+- **Source:** LVIA f. 669, ap. 1, 1833, b. 724, l. 39v, No. 17
+- **Letters as written:** Wsi Besmiere
+- **Reading:** Besmiere or Besmierz; modern name not found.
+- **Why:** The letters are fairly clear, but the place is not identified. It is in Čekiškė parish.
+- **Status:** open
+- **Used in:** Petronėlė Kaluškaitė, source note
+
+### 1842, godparents of Vincentas
+
+![1842, godparents of Vincentas](assets/typography/1842-no130-godparents.png)
+
+- **Source:** LVIA f. 669, ap. 1, 1842, b. 963, l. 155v, No. 130
+- **Letters as written:** Uro / dzeni Ka[?]itan / Staszkiewicz z / Heleną Sabo / czyńską Pan / ną
+- **Reading:** Kajetan Staszkiewicz and Helena Saboczyńska.
+- **Why:** The first name is the least certain word.
+- **Status:** open
+- **Used in:** Vincentas Kareiva (1842), baptism note
+
+### 1921, surname of the godfather
+
+![1921, surname of the godfather](assets/typography/1921-no101-godfather.png)
+
+- **Source:** LVIA f. 669, ap. 9, 1921, b. 173, ll. 52v-53, No. 101
+- **Letters as written:** (Pra)nas Džiaugis
+- **Reading:** Džiaugys.
+- **Why:** The letters after Dž are run together.
+- **Status:** open
+- **Used in:** Stanislovas Kareiva, baptism note
+
 ## Settled
+
+### 1833, parents of Martynas: Jurgis and Magdalena
+
+![1833, parents of Martynas: Jurgis and Magdalena](assets/typography/1833-no17-groom-parents.png)
+
+- **Source:** LVIA f. 669, ap. 1, 1833, b. 724, l. 39v, No. 17
+- **Letters as written:** Pracowitych Jerzego i Magdaleny z Iwaszkie / wiczów Kareywów
+- **Reading:** "of the peasants Jerzy and Magdalena née Iwaszkiewicz, Kareywa".
+- **Settled by:** the letters are clear and match the couple already in the tree.
+- **Status:** settled
+- **Used in:** Martynas, Jurgis and Magdalena; RESEARCH.md, lead 2
+
+### 1842, corrected status and name of the father
+
+![1842, corrected status and name of the father](assets/typography/1842-no130-correction.png)
+
+- **Source:** LVIA f. 669, ap. 1, 1842, b. 963, l. 155v, No. 130
+- **Letters as written:** ~~Pracowitych~~ Urodzonych Michała / Marcina
+- **Reading:** "of the noble-born Michał Marcin", over the struck-out "of the peasants Marcin".
+- **Settled by:** the letters are clear. The decree below gives the reason.
+- **Status:** settled
+- **Used in:** Vincentas and Martynas, notes; RESEARCH.md, lead 8
+
+### 1842, note of the 1858 decree
+
+![1842, note of the 1858 decree](assets/typography/1842-no130-decree.png)
+
+- **Source:** LVIA f. 669, ap. 1, 1842, b. 963, l. 155v, No. 130
+- **Letters as written:** По Указу Тельшевской Консисторіи отъ 28 Февраля 1858 года за № 1674 исправлено. За архиваріуса Губернскій Секретарь Гудовичъ [?]
+- **Reading:** "Corrected by decree of the Telšiai Consistory of 28 February 1858, No. 1674. For the archivist, Provincial Secretary Gudovich [?]".
+- **Settled by:** the date and number are clear; the signature is not certain.
+- **Status:** settled
+- **Used in:** Vincentas, note; request C13
 
 ### 1892, Jonas's father: Martynas
 

@@ -2,19 +2,20 @@
 
 Open questions about the Kareiva bloodline tree (`export-BloodTree.ged`), what has been checked, and what to do next. Nothing here is proven unless it says so. Update this file when a lead is settled or a new one appears.
 
-Last updated: 2026-12-27.
+Last updated: 2026-12-28.
 
 ## At a glance
 
 | # | Lead | Status | Best next step |
 |---|---|---|---|
 | 1 | Is "Koreiva" the same name as modern "Kareiva"? | **Settled: yes.** The same parents are Карейва in 1877 and Корейва in 1879 to 1888 | None needed |
-| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | **Conflict over his father:** the tree says Jurgis (no source), his 1894 death act says son of Mateusz [?] | Requests C1 and C2 decide it |
+| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | **Parents confirmed** by his 1833 marriage act: Jurgis and Magdalena née Ivaškevičiūtė. Nothing earlier yet | See requests C2 and C14 |
 | 3 | Parish and village for Trumpaliai/Trompole (Aivaras Kareiva, born 1960) | Parish unconfirmed, Puńsk likeliest | Check a gazetteer and the Puńsk registers |
 | 4 | Is Vincentas Lisauskas (born about 1872) from the Lisowski family of Chorążyce? | Plausible, not proven | Find a record naming Tomasz Lisowski; see requests U1 to U7 |
 | 5 | Tree data problems (merged generations, one conflicting birth, duplicates) | Listed, not fixed | Review one by one with sources |
 | 6 | Where was the Staškauskas family of Eleonora (born 1885) from? | One act, probably Tryškiai parish; village not identified | See requests T1 to T3 |
 | 7 | Is the Jan baptised on 29 December 1838 really Jonas, son of Martynas? | His parents are confirmed by three acts; only the 1838 act and the birth date are in doubt | See requests C4 and C5 |
+| 8 | Was the family noble? | Open. An official correction of 1858 calls Martynas "Urodzony" (noble-born); all other acts say peasant | See request C13 |
 
 ## To do: archive requests
 
@@ -22,18 +23,20 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 
 **Čekiškė parish** (fonds 669, 1354 and 1671; family in Dokiai village)
 
-- [ ] **C1.** Marriage of Martynas Koreiva and Petronėlė Kaluškaitė, 24 October 1833. **Most important request:** it should name his father, Jurgis or Mateusz. (Lead 2)
-- [ ] **C2.** Baptism of Martynas Koreiva, about 1809. His age at death, 90, points to about 1804, so search 1803 to 1811. The father may be Jurgis or Mateusz/Maciej. (Lead 2)
-- [ ] **C3.** Baptism of Vincentas, son of Martynas, 1842. (Lead 2)
+- [x] **C1.** Marriage of Martynas Kareiva and Petronėlė Kaluškaitė, 24 October 1833. Found: LVIA f. 669, ap. 1, 1833, b. 724, l. 39v, No. 17. (Lead 2)
+- [ ] **C2.** Baptism of Martynas, son of Jurgis and Magdalena, about 1809. He was 24 in 1833. (Lead 2)
+- [x] **C3.** Baptism of Vincentas, son of Martynas, 1842. Found: LVIA f. 669, ap. 1, 1842, b. 963, l. 155v, No. 130. (Lead 2)
 - [ ] **C4.** Baptisms from 1837 to 1840: a Jan, son of **Marcin** Koreywa. (Lead 7)
 - [ ] **C5.** Other children, or the marriage, of **Maciej** and Petronela Koreywa. If they exist, there were two families. (Lead 7)
 - [x] **C6.** Baptism of Adomas, 21 November 1888. Found: LVIA f. 1354, ap. 1, 1888, b. 8, l. 62v, No. 164. Names Jonas and Rozalija Корейва. (Lead 1)
 - [ ] **C7.** Any act naming Ieva Kareivienė, godmother in Dokiai in 1932. (Lead 2)
 - [ ] **C8.** Marriage of Adomas Kareiva and Eleonora Staškauskaitė, about 1910; the parish is not known. (Lead 6)
-- [ ] **C9.** Baptisms of the other children of Jonas and Rozalija: Rozalija (1 November 1887) and Ieva (no date in the tree). Kazimieras (1875) is found: LVIA f. 1354, ap. 1, 1875, b. 3, l. 191, No. 17. (Lead 2)
+- [ ] **C9.** Baptism of Ieva, daughter of Jonas and Rozalija, birth date unknown; alive in 1892 and listed last among the children, so perhaps born about 1890. Kazimieras (1875) and Rozalija (1887) are found: f. 1354, ap. 1, 1875, b. 3, l. 191, No. 17, and f. 669, ap. 9, 1887, b. 65, l. 400, No. 161. (Lead 2)
 - [ ] **C10.** Deaths of Marijona (born 1836) and Juozas (born 1841) before December 1876, and of Vincentas (born 1879) and Ona (born 1885) before March 1892. They are not named among their parents' surviving children. (Lead 2)
 - [x] **C11.** Death of Martynas Koreiva, 28 September 1894. Found: LVIA f. 1354, ap. 1, 1894, b. 9, l. 4, No. 92. Gives a patronymic, not both parents. (Lead 2)
-- [ ] **C12.** The source for Jurgis Kareiva and Magdalena Ivaškevičiūtė as parents of Martynas. (Lead 2)
+- [x] **C12.** The source for Jurgis Kareiva and Magdalena Ivaškevičiūtė as parents of Martynas. It is the 1833 marriage act, see C1. (Lead 2)
+- [ ] **C13.** The decree of the Telšiai Consistory of 28 February 1858, No. 1674, and any nobility file for Koreiva/Kareiva of Dokiai or Vilkija volost, about 1830 to 1860. A nobility file may hold a family tree going back to the 1700s. (Lead 8)
+- [ ] **C14.** Marriage of Jurgis Kareiva and Magdalena Ivaškevičiūtė, before about 1809, and baptisms of their other children. Bartłomiej Kareywa, witness in 1833, may be one. (Lead 2)
 
 **Eleonora's parish, probably Tryškiai** (fond 669, ap. 8)
 
@@ -70,6 +73,8 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 | 1885 | Ona | Корейвовъ |
 | 1888 | Adomas | Корейвовъ |
 
+The oldest act found, the marriage of Martynas in 1833, already has Kareywa, with an "a". So both forms were in use from the start.
+
 Adomas, baptised as Корейва in 1888, is Kareiva in every Lithuanian act from 1922 on, and the 1924 and 1929 acts call him "Jono sūnus" (son of Jonas). The words are shown in [TYPOGRAPHY.md](TYPOGRAPHY.md). The older evidence is kept below.
 
 **What supports it.**
@@ -87,34 +92,36 @@ Adomas, baptised as Корейва in 1888, is Kareiva in every Lithuanian act f
 
 ## 2. The end of the Kareiva line
 
-**What the tree has.** The line stops at Martynas Mykolas Kareiva (about 1809 to 1894), whose parents are Jurgis Kareiva and Magdalena Ivaškevičiūtė. No dates or places are known for them, and the tree cites no source for them.
+**What the tree has.** The line stops at Martynas Mykolas Kareiva (about 1809 to 1894), whose parents are Jurgis Kareiva and Magdalena Ivaškevičiūtė. No dates are known for them.
 
-**Conflict: who was Martynas's father?** His death act (LVIA f. 1354, ap. 1, 1894, b. 9, l. 4, No. 92) calls him "Марцинъ Матеушевъ [?] Корейво". The patronymic starts clearly with "Мате", which means son of Mateusz (Motiejus) and cannot be Jurgis. The word is in [TYPOGRAPHY.md](TYPOGRAPHY.md).
-- **For Mateusz:** it is a church record, and the only one found so far that says anything about his father.
-- **For Jurgis:** he and Magdalena Ivaškevičiūtė are named as a couple with her maiden name, which suggests someone took them from a record, perhaps the 1833 marriage. That record has not been seen.
-- **Weight:** a patronymic given by neighbours for a man of 90 can be wrong. A marriage or baptism act would outweigh it.
-- **A possible link to section 7 (a guess):** the odd 1838 baptism names the father of Jan as Maciej. Maciej and Mateusz are often mixed up, and both can be Motiejus in Lithuanian. The clerk may have written the grandfather's name, or Jan may be a son of that older Maciej.
+**Settled: Martynas's father was Jurgis.** The marriage act of 24 October 1833 (LVIA f. 669, ap. 1, 1833, b. 724, l. 39v, No. 17) names the groom's parents as "Jerzego i Magdaleny z Iwaszkiewiczów Kareywów". Jerzy is Jurgis. The act also gives:
+- the groom: Marcin Kareywa, 24, of the village Dakie, so born about 1809;
+- the bride: Petronela Kałuszkówna, 19, of the village "Besmiere" [?];
+- her parents: Adam and **Rozalia** née Bachanowska. The tree calls her mother Marijona Bakanauskaitė, with no source; both first names are now kept;
+- a witness, Bartłomiej Kareywa, who is not in the tree and is probably a relative.
 
-Nothing is changed in the tree. Notes are added to Martynas and Jurgis.
+**The 1894 death act disagrees** and calls Martynas "Матеушевъ" [?], son of Mateusz (f. 1354, ap. 1, 1894, b. 9, l. 4, No. 92; see [TYPOGRAPHY.md](TYPOGRAPHY.md)). It was given by others when he was very old. The marriage act was made with him present, so it is preferred.
 
 **New source.** A photographed Lithuanian State Historical Archives (LVIA) "Kareivių šeimos genealoginė lentelė", stamped 2010-12-09, was checked against the tree and merged in PR #1. It confirms the marriage of Martynas and Petronėlė (24 October 1833) and their children, the marriage of Jonas and Rozalija (3 February 1874), Adomas and Eleonora Staškauskaitė (about 1910), Vincentas and Mikalina (7 November 1931) and the birth of Algirdas (14 August 1938). The chart gives no villages, parishes or sources.
 
 **1834 baptism act.** A photocopy from LVIA fond 669 (not 1627) is the baptism entry of Jozefata, born 22 September 1834, daughter of Marcin (Martynas) and Petronela née Kaluszka. The birth date and the mother's maiden name match the tree (Jozefata Koreivaitė, daughter of Martynas Mykolas Kareiva and Petronėlė Kaluškaitė), and the act is cited on those three people. Reference: f. 669, ap. 1, 1834, b. 741, l. 138, No. 104. It is a printed Polish register form, a different kind of record from the Urdomin acts.
 
 **Where the line lived: Čekiškė parish.** On the first reading the places in the 1834 act could not be read. Enlarged, and compared with the later acts, the church is "Czekiskim" and the parish "Czekiskiej", which is Čekiškė.
-- 1834, 1836 and 1841: three children of Martynas and Petronėlė born in "Dakiach", Čekiškė parish. The 1836 spelling is clear.
+- 1833: Martynas lived in Dakie when he married.
+- 1834, 1836, 1841 and 1842: four children of Martynas and Petronėlė born in "Dakiach", Čekiškė parish. The 1836 spelling is clear.
 - 1874: Jonas and Rozalija married in Čekiškė church, both from "Дакъ".
 - 1875 to 1892 (twelve acts): seven children of Jonas and Rozalija born in "Дакяхъ"; Petronėlė (1876), Jonas and Rozalija (1892) and two small daughters died there.
 - 1909 and 1913: Mikalina Bačiūnaitė was born, and Kazimieras Koreiva died, in the same village ("Дакяхъ", "Дакияхъ").
 - 1894 and 1902: Martynas and his grandson Jonas died in "Дакяхъ".
-- 1922 to 1938 (nine acts): Adomas's family in Dokių kaimas, Čekiškės valsčius, Kaunas county (clearly written).
+- 1912: Kazimieras, son of Adomas, born in "Даки".
+- 1921 to 1938 (ten acts): Adomas's family in Dokių kaimas, Čekiškės valsčius, Kaunas county (clearly written).
 
-"Dakie" and "Dokiai" are taken to be the same village: same family, same parish, and the older forms are the Polish and Russian spellings. So the line lived in Dokiai from at least 1834 to 1938. The words are shown in [TYPOGRAPHY.md](TYPOGRAPHY.md).
+"Dakie" and "Dokiai" are taken to be the same village: same family, same parish, and the older forms are the Polish and Russian spellings. So the line lived in Dokiai from at least 1833 to 1938. The words are shown in [TYPOGRAPHY.md](TYPOGRAPHY.md).
 
 **Old Style dates.** The 1834 and 1874 acts come from the Russian Empire, so their dates are most likely Julian. The marriage of 3 February 1874 would be 15 February in the Gregorian calendar. The tree keeps the dates as written.
 
 **Next steps.**
-- Archive requests C1 to C3, C7 and G1 in [To do: archive requests](#to-do-archive-requests).
+- Archive requests C2, C7, C14 and G1 in [To do: archive requests](#to-do-archive-requests).
 - Find out who Ieva Kareivienė was, godmother in Dokiai in 1932. No one in the tree has that married name with that first name; she may belong to another branch in the village.
 
 ## 3. Trumpaliai/Trompole and the parish
@@ -229,6 +236,8 @@ Every change to the tree goes in as a pull request. The description of each pull
 - **A clerk's mistake.** The village, the surname and the name Petronela all match, the child fits the gap between 1836 and 1841, and his age in 1874 (35) fits. But two names would both have to be wrong.
 - **Another family.** A Maciej and Petronela Koreywa may have lived in Dokiai too. Then this Jan is not our Jonas, whose real baptism is still to be found.
 
+**A hint for the clerk's mistake.** The godmother in 1838 was Wiktoria, wife of Jerzy Bachanowicz [?]. The 1833 marriage act shows that Petronėlė's own mother was née Bachanowska, a very similar surname. A relative of hers would be a natural godmother for her child.
+
 **What is not in doubt.** Three acts make Jonas the son of Martynas and Petronėlė, so the line stands:
 - 1874, his marriage: parents Марцинъ and Petronela (f. 669, ap. 9, b. 28, l. 109v, No. 6).
 - 1876, his mother's death: Petronėlė leaves a widower Martynas and children Jonas, Vincentas and Jozefata (f. 1354, ap. 1, b. 4, l. 139v, No. 106).
@@ -238,3 +247,18 @@ Every change to the tree goes in as a pull request. The description of each pull
 
 **Next steps.**
 - Archive requests C4 and C5 in [To do: archive requests](#to-do-archive-requests).
+
+## 8. Was the family noble?
+
+**What was found.** The 1842 baptism act of Vincentas, son of Martynas (LVIA f. 669, ap. 1, 1842, b. 963, l. 155v, No. 130), was changed years later:
+- "Pracowitych", the usual word for peasants, is struck out.
+- "Urodzonych", a style used for nobles, is written above it.
+- "Michała" is added before "Marcina", so the father becomes Michał Marcin. This explains the name Martynas **Mykolas** in the tree.
+- A Russian note in the margin gives the authority: a decree of the Telšiai Consistory of 28 February 1858, No. 1674.
+
+**What it may mean.** Someone applied to have the family's status changed in the church books. A likely reason is a claim to noble rank, but no such file has been seen.
+
+**What speaks against it.** The 1833 marriage act calls the family "Pracowici", and the acts from 1874 on call them peasants of Vilkija volost. So the claim may have failed, may have been dropped, or may concern only one branch.
+
+**Next steps.**
+- Archive request C13 in [To do: archive requests](#to-do-archive-requests).
