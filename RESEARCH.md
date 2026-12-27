@@ -8,7 +8,7 @@ Last updated: 2026-12-27.
 
 | # | Lead | Status | Best next step |
 |---|---|---|---|
-| 1 | Is "Koreiva" the same name as modern "Kareiva"? | Well supported: one brother is Корейво in 1913 and the other Kareiva from 1922, both sons of Jonas | See request C6 |
+| 1 | Is "Koreiva" the same name as modern "Kareiva"? | **Settled: yes.** The same parents are Карейва in 1877 and Корейва in 1879 to 1888 | None needed |
 | 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | Stops at parents Jurgis Kareiva and Magdalena Ivaškevičiūtė | See requests C1 to C3 |
 | 3 | Parish and village for Trumpaliai/Trompole (Aivaras Kareiva, born 1960) | Parish unconfirmed, Puńsk likeliest | Check a gazetteer and the Puńsk registers |
 | 4 | Is Vincentas Lisauskas (born about 1872) from the Lisowski family of Chorążyce? | Plausible, not proven | Find a record naming Tomasz Lisowski; see requests U1 to U7 |
@@ -27,9 +27,10 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 - [ ] **C3.** Baptism of Vincentas, son of Martynas, 1842. (Lead 2)
 - [ ] **C4.** Baptisms from 1837 to 1840: a Jan, son of **Marcin** Koreywa. (Lead 7)
 - [ ] **C5.** Other children, or the marriage, of **Maciej** and Petronela Koreywa. If they exist, there were two families. (Lead 7)
-- [ ] **C6.** Baptism of Adomas, 21 November 1888. Should name his father Jonas and show the spelling of the surname. (Lead 1)
+- [x] **C6.** Baptism of Adomas, 21 November 1888. Found: LVIA f. 1354, ap. 1, 1888, b. 8, l. 62v, No. 164. Names Jonas and Rozalija Корейва. (Lead 1)
 - [ ] **C7.** Any act naming Ieva Kareivienė, godmother in Dokiai in 1932. (Lead 2)
 - [ ] **C8.** Marriage of Adomas Kareiva and Eleonora Staškauskaitė, about 1910; the parish is not known. (Lead 6)
+- [ ] **C9.** Baptisms of the other children of Jonas and Rozalija: Kazimieras (1 February 1875), Rozalija (1 November 1887) and Ieva (no date in the tree). (Lead 2)
 
 **Eleonora's parish, probably Tryškiai** (fond 669, ap. 8)
 
@@ -55,24 +56,31 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 
 **Question.** Is "Koreiva" a spelling variant of "Kareiva" on the paternal line?
 
+**Answer: yes, settled.** Six baptisms from Čekiškė parish (LVIA f. 1354, ap. 1) are for children of the same couple, Jonas and Rozalija née Vaičiūnaitė, in the same village, Dokiai:
+
+| Year | Child | Surname as written |
+|---|---|---|
+| 1877 | Michalina | **Карейвовъ** (Kareiva) |
+| 1879 | Vincentas | Корейвовъ (Koreiva) |
+| 1881 | Jonas | Корейвовъ |
+| 1883 | Antanina | Корейвовъ |
+| 1885 | Ona | Корейвовъ |
+| 1888 | Adomas | Корейвовъ |
+
+Adomas, baptised as Корейва in 1888, is Kareiva in every Lithuanian act from 1922 on, and the 1924 and 1929 acts call him "Jono sūnus" (son of Jonas). The words are shown in [TYPOGRAPHY.md](TYPOGRAPHY.md). The older evidence is kept below.
+
 **What supports it.**
 - In the tree, the children of Jonas Kareiva and Rozalija Vaičiūnaitė are recorded under both spellings.
 - Polish clerks wrote the name in many ways: Kareiwa, Karejwo, Karejwa, Kareywa, Korejwo, Korejwa, Kurejwa, Kurejwo, Korewo.
 - Priests often rendered Lithuanian surnames in Polish or Latin forms.
 - An iGenea page is the only outside source found. It contradicts itself, so it is weak.
-- Church acts from one parish, Čekiškė, show the spelling change within the family. The baptisms of Jozefata (1834), Marijona (1836) and Juozas (1841), in Polish, have Koreyw-, and the margin in 1836 has "Koreywów". The 1874 marriage of Jonas (in Russian) has Корейва, with his parents as Корейвовъ. The 1937 and 1938 acts (in Lithuanian) call Jonas's son Adomas and his family Kareiva. The step from Jonas to Adomas comes from the tree and the 2010 table.
-- The 1924 and 1929 baptism acts of Adomas's children, also from Čekiškė, call him "Adomas Jono sūnus Kareiva" (Adomas, son of Jonas). That is church evidence for the father's first name. The surname of Jonas is not written there, so Adomas's own baptism (21 November 1888) would be the direct proof.
+- Church acts from one parish, Čekiškė, show the spelling change within the family. The baptisms of Jozefata (1834), Marijona (1836) and Juozas (1841), in Polish, have Koreyw-, and the margin in 1836 has "Koreywów". The 1874 marriage of Jonas (in Russian) has Корейва, with his parents as Корейвовъ. The 1937 and 1938 acts (in Lithuanian) call Jonas's son Adomas and his family Kareiva. The step from Jonas to Adomas is confirmed by the 1888 baptism above.
+- The 1924 and 1929 baptism acts of Adomas's children, also from Čekiškė, call him "Adomas Jono sūnus Kareiva" (Adomas, son of Jonas). That is church evidence for the father's first name. The surname of Jonas is not written there; Adomas's own baptism of 1888, now found, supplies it.
 - The 1913 death act of Adomas's brother calls him "Казимиръ Ивановъ Корейво" (Kazimieras, son of Jonas), of the same village. So one son of a Jonas in Dokiai is Корейво in Russian in 1913 and another is Kareiva in Lithuanian from 1922. That they are brothers comes from the tree and the 2010 table.
-
-**What is missing.** No single act has been found that shows one family under both spellings.
 
 **Geneteka searches.** Births in the Podlaskie province for "Kareiwa" and "Koreiwa" gave 88 and 104 hits, mostly in Kalinówka Kościelna, Korycin, Knyszyn, Suwałki, Jeleniewo, Wiżajny, Wąsosz and Białystok. Two pages of results were compared with the tree's Kareiva births (1834 to 1842 and 1875 to 1887). None matched.
 
-**Next steps.**
-- The Čekiškė acts place this line near Kaunas, not in Podlaskie, so the Geneteka hits above are probably other families. Search the Čekiškė registers first.
-- Search Geneteka marriages and deaths for the same spellings in Puńsk, Sejny and Smolniki.
-- Archive request C6 in [To do: archive requests](#to-do-archive-requests).
-- Look for acts that name a father as Kareiwa/Korejwo and a child as Kareiva in the same village.
+**Next steps.** None for this question. The Čekiškė acts place the line near Kaunas, not in Podlaskie, so the Geneteka hits above are probably other families.
 
 ## 2. The end of the Kareiva line
 
@@ -85,6 +93,7 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 **Where the line lived: Čekiškė parish.** On the first reading the places in the 1834 act could not be read. Enlarged, and compared with the later acts, the church is "Czekiskim" and the parish "Czekiskiej", which is Čekiškė.
 - 1834, 1836 and 1841: three children of Martynas and Petronėlė born in "Dakiach", Čekiškė parish. The 1836 spelling is clear.
 - 1874: Jonas and Rozalija married in Čekiškė church, both from "Дакъ".
+- 1877 to 1888 (six acts): children of Jonas and Rozalija born in "Дакяхъ".
 - 1909 and 1913: Mikalina Bačiūnaitė was born, and Kazimieras Koreiva died, in the same village ("Дакяхъ", "Дакияхъ").
 - 1922 to 1938 (eight acts): Adomas's family in Dokių kaimas, Čekiškės valsčius, Kaunas county (clearly written).
 

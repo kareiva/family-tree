@@ -1320,7 +1320,16 @@
 1 SEX M
 1 BIRT
 2 DATE 21 NOV 1888
+2 PLAC Dokiai, Čekiškės parapija
+2 SOUR @S9000000025@
+3 PAGE act No. 164
 2 SOUR @S9000000001@
+1 CHR
+2 DATE 22 NOV 1888
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000025@
+3 PAGE act No. 164
+2 NOTE Baptised Адамъ by the parish priest, Fr. Vaitkevičius. Godparents: Pranciškus Доняучисъ [?] and Julijona, wife of Antanas Stankevičius.
 1 RESI
 2 DATE 1937
 2 PLAC Dokių kaimas, Čekiškės valsčius, Kauno apskritis
@@ -1343,6 +1352,7 @@
 2 PAGE act No. 57 (surviving husband, aged 49)
 1 SOUR @S9000000014@
 2 PAGE act No. 18 (father of the child)
+1 NOTE A later note beside his baptism, in Lithuanian, reads "1951-I-16 gauta" (received), so someone used or requested the entry in January 1951.
 1 FAMC @F6000000014526358260@
 1 FAMS @F6000000014526327266@
 1 RFN geni:6000000014526161198
@@ -2212,6 +2222,15 @@
 1 SEX M
 1 BIRT
 2 DATE 24 FEB 1881
+2 PLAC Dokiai, Čekiškės parapija
+2 SOUR @S9000000022@
+3 PAGE act No. 26
+1 CHR
+2 DATE 24 FEB 1881
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000022@
+3 PAGE act No. 26
+2 NOTE Baptised Иванъ by the vicar, Fr. Pawłowski. Godparents, of the gentry: Leonard [?] and Marcjanna [?], unmarried; surnames not read, see TYPOGRAPHY.md.
 1 DEAT
 2 DATE 24 JAN 1902
 1 FAMC @F6000000014526358260@
@@ -2231,6 +2250,15 @@
 1 SEX F
 1 BIRT
 2 DATE 14 JUN 1883
+2 PLAC Dokiai, Čekiškės parapija
+2 SOUR @S9000000023@
+3 PAGE act No. 83
+1 CHR
+2 DATE 14 JUN 1883
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000023@
+3 PAGE act No. 83
+2 NOTE Baptised by Fr. Dobkevičius. Godparents: Jurgis Пацевичъ [?] and Marijona Stankevičiūtė, unmarried.
 1 FAMC @F6000000014526358260@
 1 FAMS @F6000000020573772919@
 1 RFN geni:6000000014526148897
@@ -2266,6 +2294,15 @@
 1 SEX M
 1 BIRT
 2 DATE 25 OCT 1879
+2 PLAC Dokiai, Čekiškės parapija
+2 SOUR @S9000000021@
+3 PAGE act No. 169
+1 CHR
+2 DATE 27 OCT 1879
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000021@
+3 PAGE act No. 169
+2 NOTE Baptised by Fr. Józef Кравчетон [?]. Godparents: Kazimieras Vaičiūnas and Aleksandra, wife of a man whose name is not read; see TYPOGRAPHY.md.
 1 FAMC @F6000000014526358260@
 1 RFN geni:6000000014526252441
 1 CHAN
@@ -2281,6 +2318,15 @@
 1 SEX F
 1 BIRT
 2 DATE 13 NOV 1885
+2 PLAC Dokiai, Čekiškės parapija
+2 SOUR @S9000000024@
+3 PAGE act No. 164
+1 CHR
+2 DATE 17 NOV 1885
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000024@
+3 PAGE act No. 164
+2 NOTE Baptised Anna by the parish priest, Fr. Vaitkevičius. Godparents: Antanas Stankevičius and Petronėlė, wife of Kazimieras Vaičiūnas.
 1 FAMC @F6000000014526358260@
 1 RFN geni:6000000014526165966
 1 CHAN
@@ -2296,6 +2342,15 @@
 1 SEX F
 1 BIRT
 2 DATE 14 MAY 1877
+2 PLAC Dokiai, Čekiškės parapija
+2 SOUR @S9000000020@
+3 PAGE act No. 54
+1 CHR
+2 DATE 14 MAY 1877
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000020@
+3 PAGE act No. 54
+2 NOTE Baptised Michalina by the vicar, Fr. Kukevičius [?]. Godparents: Jan Balsys and Józefa Vaičiūnaitė, unmarried.
 1 DEAT
 2 DATE 19 NOV 1879
 1 FAMC @F6000000014526358260@
@@ -13331,6 +13386,19 @@
 3 PAGE act No. 6
 2 NOTE The act is in Russian and gives one date, 3 February. It is almost certainly Old Style (Julian), which is 15 Feb 1874 in the Gregorian calendar: the banns of 20 and 27 January and the wedding day itself fall on Sundays only when rea
 3 CONC d as Julian dates. The date is left as written in the act.
+1 SOUR @S9000000020@
+2 PAGE act No. 54 (parents of Michalina)
+1 SOUR @S9000000021@
+2 PAGE act No. 169 (parents of Vincentas)
+1 SOUR @S9000000022@
+2 PAGE act No. 26 (parents of Jonas)
+1 SOUR @S9000000023@
+2 PAGE act No. 83 (parents of Antanina)
+1 SOUR @S9000000024@
+2 PAGE act No. 164 (parents of Ona)
+1 SOUR @S9000000025@
+2 PAGE act No. 164 (parents of Adomas)
+1 NOTE The surname of this couple is written Карейвовъ in the 1877 baptism and Корейвовъ in the five baptisms from 1879 to 1888. Same parents, village and parish, so Koreiva and Kareiva are one surname.
 1 WIFE @I6000000014526347149@
 1 HUSB @I6000000014526358256@
 1 CHIL @I6000000132433278073@
@@ -14844,4 +14912,46 @@
 1 REFN LVIA f. 1354, ap. 1, 1913, b. 14, l. 37v and No. 72
 1 NOTE In Russian. Died in Dokiai ("Дакияхъ") of paralysis, aged 39, peasant of Vilkija volost. Left a wife, Марціанна изъ Паскальскихъ; no children are mentioned.
 1 NOTE The surname is written Корейво in the text and the margin.
+0 @S9000000020@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 54, 14 May 1877 (Michalina Kareiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1877, b. 6, l. 47v and No. 54
+1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar).
+1 NOTE Parents: Янъ and Розалія изъ Войчюновъ Карейвовъ, peasants of Vilkija volost. The margin reads Карейвовъ, with a clear "а"; in the text the "а" is written over another letter.
+0 @S9000000021@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 169, 27 October 1879 (Vincentas Koreiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1879, b. 6, l. 98 and No. 169
+1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar).
+1 NOTE Parents: Янъ and Розалія изъ Войчуновъ Корейвовъ, peasants of Vilkija volost, Лебедз[?] community. Village "Дакяхъ".
+0 @S9000000022@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 26, 24 February 1881 (Jonas Koreiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1881, b. 6, l. 127v and No. 26
+1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar).
+1 NOTE Parents: Иванъ and Розалія, née Вайчюнасовна, Корейвовъ, peasants of Vilkija volost, Čekiškė community. Village "Дакяхъ".
+0 @S9000000023@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 83, 14 June 1883 (Antanina Koreiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1883, b. 6, l. 177 and No. 83
+1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar).
+1 NOTE Parents: Янъ and Розалія изъ Войчюнасовъ Корейвовъ, peasants of Vilkija volost. Village "Дакяхъ".
+0 @S9000000024@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 164, 17 November 1885 (Ona Koreiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1885, b. 6, l. 233 and No. 164
+1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar).
+1 NOTE Parents: Янъ and Розалія изъ Вайчюновъ Корейвовъ, peasants of Vilkija volost. Village "Дакяхъ". The margin reads Корейвовна.
+0 @S9000000025@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 164, 22 November 1888 (Adomas Koreiva)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Photocopy certified 2010-12-07
+1 REFN LVIA f. 1354, ap. 1, 1888, b. 8, l. 62v and No. 164
+1 NOTE In Russian. The dates are as written, most likely Old Style (12 days behind the Gregorian calendar).
+1 NOTE Parents: Янъ and Розалія изъ Вайчюнасовъ Корейвовъ, peasants of Vilkija volost. Village "Дакяхъ". Later note in the margin: "1951-I-16 gauta".
 0 TRLR
