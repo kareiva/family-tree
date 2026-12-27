@@ -11,7 +11,7 @@ Last updated: 2026-12-28.
 | 1 | Is "Koreiva" the same name as modern "Kareiva"? | **Settled: yes.** The same parents are Карейва in 1877 and Корейва in 1879 to 1888 | None needed |
 | 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | **Parents confirmed** by his 1833 marriage act: Jurgis and Magdalena née Ivaškevičiūtė. Nothing earlier yet | See requests C2 and C14 |
 | 3 | Parish and village for Trumpaliai/Trompole (Aivaras Kareiva, born 1960) | Parish unconfirmed, Puńsk likeliest | Check a gazetteer and the Puńsk registers |
-| 4 | Is Vincentas Lisauskas (born about 1872) from the Lisowski family of Chorążyce? | Plausible, not proven | Find a record naming Tomasz Lisowski; see requests U1 to U7 |
+| 4 | Is Vincentas Lisauskas (born about 1872) from the Lisowski family of Chorążyce? | **Not proven.** The archive's own chart of 2010 does not connect them | A record naming Tomasz Lisowski; see requests U1 to U7 |
 | 5 | Tree data problems (merged generations, one conflicting birth, duplicates) | Listed, not fixed | Review one by one with sources |
 | 6 | Where was the Staškauskas family of Eleonora (born 1885) from? | One act, probably Tryškiai parish; village not identified | See requests T1 to T3 |
 | 7 | Is the Jan baptised on 29 December 1838 really Jonas, son of Martynas? | His parents are confirmed by three acts; only the 1838 act and the birth date are in doubt | See requests C4 and C5 |
@@ -20,6 +20,8 @@ Last updated: 2026-12-28.
 ## To do: archive requests
 
 Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one place. Tick an item when the record arrives and note the pull request that used it. Add new requests here, not in the sections below.
+
+**Look online first.** The archive's registers are being published on [epaveldas.lt](https://www.epaveldas.lt/). The index [gimin.es](https://gimin.es) lists 29 books for Čekiškė, 21 for Rudamina and 1 for Tryškiai, but on 28 December 2026 it had read none of them in full. Many requests below may be answered by leafing through those books, or by searching the index again later. Its records are read by AI and must be checked against the page.
 
 **Čekiškė parish** (fonds 669, 1354 and 1671; family in Dokiai village)
 
@@ -48,7 +50,7 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 
 - [ ] **U1.** Baptism of Adam Lisowski, about 1806 to 1808. Should name his parents. (Lead 4)
 - [ ] **U2.** Marriage of Adam Lisowski and Katarzyna Grabowska, before 1828. (Lead 4)
-- [ ] **U3.** Lisowski baptisms in Chorążyce, 1837 to 1840 and 1842 to 1848, all households. (Lead 4)
+- [ ] **U3.** Lisowski baptisms in Chorążyce, 1837 to 1840 and 1842 to 1848, all households. Also the two acts known only from the chart: Józef, 1 (13) October 1855, and Jan, 14 (26) June 1858. (Lead 4)
 - [ ] **U4.** Lisowski baptisms and marriages in Chorążyce, 1860s and 1870s, to find Tomasz and his marriage to Ewa/Ieva Mikalauska. (Lead 4)
 - [ ] **U5.** Birth of Vincentas Lisauskas, about 1872, probably in Russian. (Lead 4)
 - [ ] **U6.** Marriage of Vincentas Lisauskas and Marcelė Launikonytė, 1897; the tree says Lazdijai. (Lead 4)
@@ -142,6 +144,8 @@ Adomas, baptised as Корейва in 1888, is Kareiva in every Lithuanian act f
 
 ## 4. Vincentas Lisauskas and the Lisowski family of Chorążyce
 
+**The archive's chart (2010).** LVIA's "Lisauskų šeimos genealoginė lentelė", signed 9 December 2010, shows three separate groups with no line between them: Juozas and Kristina Gladaitė, Adomas and Kotryna Grabauskaitė, and Vincentas and Marcelė Launikonytė. Vincentas has no dates and no parents there. So the archive did not find the link either, and his parents Tomas and Ieva come from a source we do not know. The chart matches the main tree on the Juknelis family, and added one missing birth date (1937).
+
 **The question.** Vincentas Lisauskas (born about 1872 in "Horonžicai", parents Tomas Lisauskas and Ieva Mikalauskaitė, no dates) may belong to the Lisowski family of Chorążyce in Urdomin parish.
 
 **Why it is plausible.**
@@ -162,9 +166,9 @@ Adomas, baptised as Корейва in 1888, is Kareiva in every Lithuanian act f
 | 1841 | No. 9 | Baptism of Ewa, daughter of Adam and Katarzyna |
 | 1845 | No. 10 | Death of Ewa Lisowska, daughter of Adam and Katarzyna |
 | 1848 | No. 110 | Death of Augustyn Lisowski, son of Adam and Katarzyna |
-| 1849 | No. 24 [?] | Baptism of Franciszek [?], son of Adam Lisowski and Katarzyna Grabowska |
-| 1849 | No. 131 | Death of the infant Franciszek, son of Adam and Katarzyna |
-| 1853 | No. 29 | Marriage of Józef Lisowski and Marcela Wadzit |
+| 1849 | No. 24 [?] | Baptism of Franciszka, daughter of Adam Lisowski and Katarzyna Grabowska |
+| 1849 | No. 131 | Death of the infant Franciszka, daughter of Adam and Katarzyna |
+| 1853 | No. 29 | Marriage of Józef Lisowski and Marcela Uzdziła |
 | 1855 | No. 62 | Death of Katarzyna Lisowska née Grabowska, wife of Adam |
 | 1856 | No. 27 | Marriage of Jan Lisowski and Katarzyna Kamińska |
 | 1857 | No. 132 | Baptism of Jan, son of Józef and Marcela |
@@ -176,7 +180,7 @@ Adomas, baptised as Корейва in 1888, is Kareiva in every Lithuanian act f
 
 **Inferred, not stated.** The widow Krystyna of 1826 is probably the mother of Józef Lisowski (married 1853). Adam Lisowski, father of the Jan who married in 1856, may be Józef's brother. No act says either.
 
-**What is missing.** No act names Tomas or Tomasz. Adam Lisowski and Katarzyna Grabowska now have seven children on record, 1828 to 1849: Teresa, Augustyn, Marcela, Jan, Maryanna, Ewa and Franciszek [?]. None is a Tomasz. Four died as children or infants, and Augustyn died at about 18, so Jan is the only son known to have married. A Tomasz born 1837 to 1840 or 1842 to 1848 is still possible, but it gets less likely with each act read. Jan's son Michał (1861) is too young to be Vincentas's father.
+**What is missing.** No act names Tomas or Tomasz. Adam Lisowski and Katarzyna Grabowska now have seven children on record, 1828 to 1849: Teresa, Augustyn, Marcela, Jan, Maryanna, Ewa and Franciszka. None is a Tomasz. Four died as children or infants, and Augustyn died at about 18, so Jan is the only son known to have married. A Tomasz born 1837 to 1840 or 1842 to 1848 is still possible, but it gets less likely with each act read. Jan's son Michał (1861) is too young to be Vincentas's father.
 
 **What the third batch settled and left open.** Katarzyna died on 28 May 1855 and Adam was alive then. Jan was born on 15 July 1834, not about 1830; the 1856 marriage act gives his age as 26, which does not fit and needs re-checking. The 1833 death act still names an Adam Lisowski who reads as about 60 [?], so there may be an older Adam (born about 1773). Adam's parents are still unknown.
 
@@ -206,7 +210,7 @@ The tree has 506 people and 174 families (after PR #1). 121 people have no paren
 ## Sources used so far
 
 - Geni GEDCOM export `export-BloodTree.ged` (6 December 2026).
-- LVIA genealogical table (2010) and twenty-one LVIA parish act copies, fond 1627.
+- LVIA genealogical charts of the Kareiva and Lisauskas families (2010) and twenty-one LVIA parish act copies, fond 1627.
 - Geneteka (Polish Genealogical Society index), szukajwarchiwach.gov.pl, epaveldas.lt, FamilySearch, JewishGen (for the Rudamina and Urdomin names).
 
 ## How changes are made
@@ -257,6 +261,8 @@ Every change to the tree goes in as a pull request. The description of each pull
 - A Russian note in the margin gives the authority: a decree of the Telšiai Consistory of 28 February 1858, No. 1674.
 
 **What it may mean.** Someone applied to have the family's status changed in the church books. A likely reason is a claim to noble rank, but no such file has been seen.
+
+**Noble families of the same name nearby.** The index gimin.es has Корейва/Корейво families in "okolicas" (villages of petty nobles) of the neighbouring Vilkija parish, for example a baptism of 19 June 1865 at Užubaliai [?] with noble godparents (LVIA f. 1348, ap. 1, b. 2, act 131, [page image](https://gimin.es/lt/kadras/1348_1_2/0200)). A Bartłomiej Koreiva also appears there in 1871, a peasant of "Валмонтышки" (f. 1348, ap. 1, b. 4, act 19, [page image](https://gimin.es/lt/kadras/1348_1_4/0101)); a Bartłomiej Kareywa was a witness at Martynas's wedding in 1833. No link to our family is shown. These are AI readings that I have not checked against the pages.
 
 **What speaks against it.** The 1833 marriage act calls the family "Pracowici", and the acts from 1874 on call them peasants of Vilkija volost. So the claim may have failed, may have been dropped, or may concern only one branch.
 

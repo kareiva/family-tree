@@ -185,6 +185,9 @@
 2 SURN Lisauskaitė
 2 _MARNM Kareivienė
 1 SEX F
+1 BIRT
+2 DATE 13 MAR 1937
+2 SOUR @S9000000040@
 1 FAMC @F6000000014526619666@
 1 FAMS @F6000000014525944655@
 1 RFN geni:6000000014526009145
@@ -343,6 +346,7 @@
 3 PAGE act No. 11 (daughter, "Magdė", aged 16)
 1 FAMC @F6000000014526537867@
 1 FAMS @F6000000014526619666@
+1 SOUR @S9000000040@
 1 RFN geni:6000000014526617839
 1 CHAN
 2 DATE 28 NOV 2016
@@ -372,6 +376,7 @@
 2 PLAC Pakirsniai, Rudamina parish, Seinų apskritis
 2 SOUR @S9000000002@
 3 PAGE act No. 36
+1 SOUR @S9000000040@
 1 RFN geni:6000000014526673433
 1 CHAN
 2 DATE 18 FEB 2015
@@ -388,6 +393,7 @@
 1 SEX F
 1 BIRT
 2 DATE 3 SEP 1932
+2 SOUR @S9000000040@
 1 FAMC @F6000000014526619666@
 1 FAMS @F6000000023512835157@
 1 RFN geni:6000000014526619663
@@ -1042,6 +1048,7 @@
 1 OCCU farmer (ūkininkas)
 2 SOUR @S9000000003@
 3 PAGE act No. 11
+1 SOUR @S9000000040@
 1 RFN geni:6000000014526537863
 1 CHAN
 2 DATE 18 FEB 2015
@@ -1062,6 +1069,7 @@
 2 NOTE Aged 41 in March 1926 (widow named in act No. 11).
 2 SOUR @S9000000003@
 3 PAGE act No. 11
+1 SOUR @S9000000040@
 1 RFN geni:6000000014526818040
 1 CHAN
 2 DATE 28 NOV 2016
@@ -1079,6 +1087,7 @@
 1 BIRT
 2 DATE ABT 1901
 1 FAMC @F6000000014526537867@
+1 SOUR @S9000000040@
 1 RFN geni:6000000014526558909
 1 CHAN
 2 DATE 28 NOV 2016
@@ -1096,6 +1105,7 @@
 1 BIRT
 2 DATE ABT 1903
 1 FAMC @F6000000014526537867@
+1 SOUR @S9000000040@
 1 RFN geni:6000000014526617933
 1 CHAN
 2 DATE 28 NOV 2016
@@ -1113,6 +1123,7 @@
 1 BIRT
 2 DATE ABT 1915
 1 FAMC @F6000000014526537867@
+1 SOUR @S9000000040@
 1 RFN geni:6000000014526688291
 1 CHAN
 2 DATE 28 NOV 2016
@@ -1130,6 +1141,7 @@
 1 BIRT
 2 DATE 1919
 1 FAMC @F6000000014526537867@
+1 SOUR @S9000000040@
 1 RFN geni:6000000014526674252
 1 CHAN
 2 DATE 28 NOV 2016
@@ -1147,6 +1159,7 @@
 1 BIRT
 2 DATE ABT 1923
 1 FAMC @F6000000014526537867@
+1 SOUR @S9000000040@
 1 RFN geni:6000000014526816178
 1 CHAN
 2 DATE 28 NOV 2016
@@ -1164,6 +1177,7 @@
 1 BIRT
 2 DATE 1920
 1 FAMC @F6000000014526537867@
+1 SOUR @S9000000040@
 1 RFN geni:6000000014526840045
 1 CHAN
 2 DATE 18 FEB 2015
@@ -1190,6 +1204,8 @@
 2 NOTE Alive on 26 Nov 1930; named as the groom's parent in act No. 36.
 2 SOUR @S9000000002@
 3 PAGE act No. 36
+1 SOUR @S9000000040@
+1 NOTE The LVIA chart of 2010 gives no dates and no parents for him and does not connect him to the other Lisauskas families on it. His birth of about 1872 and his parents Tomas and Ieva come from another, unnamed source.
 1 RFN geni:6000000014526554979
 1 CHAN
 2 DATE 11 SEP 2023
@@ -1221,6 +1237,7 @@
 2 NOTE Alive on 26 Nov 1930; named as the groom's parent in act No. 36.
 2 SOUR @S9000000002@
 3 PAGE act No. 36
+1 SOUR @S9000000040@
 1 RFN geni:6000000077886251894
 1 CHAN
 2 DATE 04 MAR 2024
@@ -1805,6 +1822,7 @@
 2 NOTE Called deceased ("abudu mirę") in the 1926 death act of their son Mykolas.
 2 SOUR @S9000000003@
 3 PAGE act No. 11 (parents of the deceased)
+1 SOUR @S9000000040@
 1 RFN geni:6000000014526562783
 1 OBJE
 2 FILE https://media.geni.com/p14/ee/fc/0b/2a/5344486a0701723a/magdalenos_paulionytes_ir_vincento_juknelio_vestuviu_irasas_original.jpg?hash=2f9a457d98a9f329b895be991f3a2cc338428697b8b3fce60394a5b7f4cee98d.1804406399
@@ -1829,6 +1847,7 @@
 2 NOTE Called deceased ("abudu mirę") in the 1926 death act of their son Mykolas.
 2 SOUR @S9000000003@
 3 PAGE act No. 11 (parents of the deceased)
+1 SOUR @S9000000040@
 1 RFN geni:6000000014526665572
 1 OBJE
 2 FILE https://media.geni.com/p14/ee/fc/0b/2a/5344486a0701723a/magdalenos_paulionytes_ir_vincento_juknelio_vestuviu_irasas_original.jpg?hash=2f9a457d98a9f329b895be991f3a2cc338428697b8b3fce60394a5b7f4cee98d.1804406399
@@ -15293,4 +15312,11 @@
 1 PUBL Photocopy certified 2010-12-07
 1 REFN LVIA f. 669, ap. 9, 1921, b. 173, ll. 52v-53 and No. 101
 1 NOTE In Lithuanian. Born 1 July 1921 in Dokių kaimas. Parents: Adomas Kareiva and Levanora Staškauskytė, farmers. The margin reads "Kareivų".
+0 @S9000000040@ SOUR
+1 TITL Lisauskų šeimos genealoginė lentelė (genealogical chart of the Lisauskas family)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Signed and dated 2010-12-09
+1 NOTE Shows three groups that are not connected to each other: the family of Juozas Lisauskas and Kristina Gladaitė, the family of Adomas Lisauskas and Kotryna Grabauskaitė, and the family of Vincentas Lisauskas and Marcelė Launikonytė wit
+2 CONC h the Juknelis family.
+1 NOTE The first two groups are in research/lisowski-chorazyce-urdomin.ged.
 0 TRLR

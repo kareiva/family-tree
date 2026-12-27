@@ -26,6 +26,7 @@
 1 FAMS @FL01@
 1 SOUR @SL02@
 2 PAGE act No. 29 (as parent of the groom)
+1 SOUR @SL20@
 0 @IL02@ INDI
 1 NAME Krystyna /Lisowska/
 2 GIVN Krystyna
@@ -47,6 +48,8 @@
 1 FAMS @FL01@
 1 SOUR @SL02@
 2 PAGE act No. 29 (as mother of the groom)
+1 SOUR @SL20@
+1 NOTE The LVIA chart gives her maiden name as Gladaitė and treats the widow who died in 1826 and the mother of Józef as one woman.
 0 @IL03@ INDI
 1 NAME Józef /Lisowski/
 2 GIVN Józef
@@ -67,11 +70,12 @@
 2 PAGE act No. 132 (father)
 1 SOUR @SL06@
 2 PAGE act No. 116 (father)
+1 SOUR @SL20@
 0 @IL04@ INDI
-1 NAME Marcela /Wadzit/
+1 NAME Marcela /Uzdziła/
 2 GIVN Marcela
-2 SURN Wadzit
-1 NAME Marcella /Wadzitówna/
+2 SURN Uzdziła
+1 NAME Marcella /Uzdziłówna/
 2 TYPE aka
 1 SEX F
 1 BIRT
@@ -84,7 +88,8 @@
 2 PAGE act No. 29 (bride)
 1 SOUR @SL04@
 2 PAGE act No. 132 (mother)
-1 NOTE Called Marcella in 1853 and Marcelli (genitive) in 1857 and 1858; "z Wadzitów" in 1859. An earlier draft of this research misread her as Maryanna.
+1 NOTE Called Marcella in 1853 and Marcelli (genitive) in 1857 and 1858. Her surname was first misread as Wadzit; the 1853 act has Uzdziłówna in the margin and text, and the LVIA chart has Uzdzila.
+1 SOUR @SL20@
 0 @IL05@ INDI
 1 NAME Jan /Lisowski/
 2 GIVN Jan
@@ -107,26 +112,30 @@
 2 NOTE Died the evening before the act of 12/24 March 1858, at 8 p.m. Age read as "half a year" [?]; about 7 months by the two acts.
 1 NOTE Godparents in 1857: Jan Lisowski and Krystyna "Połaska" [?]. The godfather may be Jan Lisowski, son of Adam, married 1856 (IL11); this is only a guess.
 1 FAMC @FL02@
+1 SOUR @SL20@
 0 @IL06@ INDI
 1 NAME Jerzy /Lisowski/
 2 GIVN Jerzy
 2 SURN Lisowski
 1 SEX M
 1 BIRT
-2 DATE 1859
+2 DATE 24 APR 1859
 2 PLAC Chorążyce, parish of Urdomin
-2 NOTE Born on the 26th of the month; month not read. The act is dated 16/28 of the same month, 1859.
+2 SOUR @SL20@
+2 NOTE The chart gives 12 (24) April 1859. I had read the day as the 26th, without the month.
 1 CHR
-2 DATE 1859
+2 DATE 28 APR 1859
 2 PLAC Urdomin
 2 SOUR @SL06@
 3 PAGE act No. 116
 1 NOTE First name read as Jerzy [?]; could be Józef. Godparents: Szymon Szmid [?] and Krystyna Andrzejowa/Andrzejewska [?].
 1 FAMC @FL02@
+1 NOTE The LVIA chart confirms the name Jurgis (Jerzy). The baptism date combines the act's 16/28 with the month from the chart.
+1 SOUR @SL20@
 0 @IL07@ INDI
-1 NAME Andrzej /Wadzit/
+1 NAME Andrzej /Uzdziła/
 2 GIVN Andrzej
-2 SURN Wadzit
+2 SURN Uzdziła
 1 SEX M
 1 OCCU farmer (gospodarz)
 1 RESI
@@ -134,15 +143,17 @@
 1 FAMS @FL03@
 1 SOUR @SL02@
 2 PAGE act No. 29 (as parent of the bride)
+1 SOUR @SL20@
 0 @IL08@ INDI
-1 NAME Katarzyna /Wadzit/
+1 NAME Katarzyna /Uzdziła/
 2 GIVN Katarzyna
-2 SURN Wadzit
+2 SURN Uzdziła
 1 SEX F
 1 NOTE Surname is her husband's; maiden name not given.
 1 FAMS @FL03@
 1 SOUR @SL02@
 2 PAGE act No. 29 (as parent of the bride)
+1 SOUR @SL20@
 0 @IL09@ INDI
 1 NAME Adam /Lisowski/
 2 GIVN Adam
@@ -184,6 +195,8 @@
 2 PAGE act No. 62 (named as the widower)
 1 NOTE Third batch: his age is 21 in both 1828 and 1829 and 30 in 1836, so he was born about 1806 to 1808. He was alive on 28 May 1855, when the act calls him the widower of Katarzyna.
 1 NOTE Lived in house No. 10, Chorążyce (1829) and No. 15 [?] (1828). Seven children of his and Katarzyna's are on record, 1828 to 1849; none is a Tomasz.
+1 SOUR @SL20@
+1 NOTE The LVIA chart puts his birth at about 1801 and gives no parents. The ages in the acts of 1828 to 1836 point to about 1806 to 1808.
 0 @IL10@ INDI
 1 NAME Katarzyna /Grabowska/
 2 GIVN Katarzyna
@@ -223,6 +236,8 @@
 1 SOUR @SL18@
 2 PAGE act No. 131 (mother)
 1 NOTE Third batch: ages of 20 (1828), 22 (1829), 30 (1836) and about 50 (1855) put her birth at about 1805 to 1808. Always called "z Grabowskich" (née Grabowska).
+1 SOUR @SL20@
+1 NOTE The LVIA chart calls her Grabalaitė (Grabauskaitė), born about 1805. In the 1849 baptism her age reads forty; the earlier reading of 28 was wrong.
 0 @IL11@ INDI
 1 NAME Jan /Lisowski/
 2 GIVN Jan
@@ -240,6 +255,8 @@
 1 SOUR @SL08@
 2 PAGE act No. 225 (father of Michał; age read as 28 [?])
 1 NOTE The 1834 baptism act (SL14) records a Jan born 15 Jul 1834 to Adam and Katarzyna (IL21). He is probably this man: the 1861 act gives this Jan's age as 28 [?]. The 1856 age of 26 does not fit and needs re-checking.
+1 SOUR @SL20@
+1 NOTE The LVIA chart treats the Jan who married in 1856 and the Jan born on 15 July 1834 (IL21) as one man.
 0 @IL12@ INDI
 1 NAME Katarzyna /Kamińska/
 2 GIVN Katarzyna
@@ -257,6 +274,7 @@
 2 PAGE act No. 27 (bride)
 1 SOUR @SL08@
 2 PAGE act No. 225 (mother of Michał; age read as 25 [?])
+1 SOUR @SL20@
 0 @IL13@ INDI
 1 NAME Kazimierz /Kamiński/
 2 GIVN Kazimierz
@@ -268,6 +286,7 @@
 1 FAMS @FL06@
 1 SOUR @SL03@
 2 PAGE act No. 27 (as parent of the bride)
+1 SOUR @SL20@
 0 @IL14@ INDI
 1 NAME Roza /Kamińska/
 2 GIVN Roza
@@ -277,11 +296,13 @@
 1 FAMS @FL06@
 1 SOUR @SL03@
 2 PAGE act No. 27 (as parent of the bride)
+1 SOUR @SL20@
+1 NOTE Rozalija on the LVIA chart.
 0 @IL15@ INDI
-1 NAME Franciszek /Lisowski/
-2 GIVN Franciszek
-2 SURN Lisowski
-1 SEX M
+1 NAME Franciszka /Lisowska/
+2 GIVN Franciszka
+2 SURN Lisowska
+1 SEX F
 1 BIRT
 2 DATE 2 FEB 1849
 2 PLAC Chorążyce, parish of Urdomin
@@ -291,14 +312,15 @@
 2 PLAC Urdomin
 2 SOUR @SL07@
 3 PAGE act No. 24 [?]
-1 NOTE First name read as Franciszek [?]. Godparents: Adam Mostowski [?] and Agata or Anna Lisowska [?].
+1 NOTE A girl: the baptism act says "dziecię płci żeńskiej" and Franciszka, and the death act says "córka". First misread as a boy, Franciszek. Godparents: Adam Moskalis [?] and Agata Lisowska.
 1 FAMC @FL04@
 1 DEAT
 2 DATE 28 NOV 1849
 2 PLAC Chorążyce, parish of Urdomin
 2 SOUR @SL18@
 3 PAGE act No. 131
-2 NOTE Died at 2 p.m. the day before the act of 17/29 Nov 1849 [?], aged under one year (the age is not legible). The first name Franciszek is confirmed by this act.
+2 NOTE Died the day before the act of 17/29 Nov 1849, at 2 o'clock, aged under one year.
+1 SOUR @SL20@
 0 @IL16@ INDI
 1 NAME Michał /Lisowski/
 2 GIVN Michał
@@ -315,17 +337,19 @@
 3 PAGE act No. 225
 1 NOTE Godparents: Paweł Wiercz [?] and Józefa Lisowska (possibly a relative; unknown which).
 1 FAMC @FL05@
+1 SOUR @SL20@
 0 @IL17@ INDI
 1 NAME Maryanna /Lisowska/
 2 GIVN Maryanna
 2 SURN Lisowska
 1 SEX F
 1 BIRT
-2 DATE 1836
+2 DATE 28 JUN 1836
 2 PLAC Chorążyce, parish of Urdomin
-2 NOTE Born at 1 a.m. the day before the act, which is dated the 29th of a month I could not read [?]. Day and month of birth are therefore unknown.
+2 SOUR @SL20@
+2 NOTE Born at 1 a.m. the day before the act, which is dated the 29th; the month comes from the LVIA chart.
 1 CHR
-2 DATE 1836
+2 DATE 29 JUN 1836
 2 PLAC Urdomin
 2 SOUR @SL09@
 3 PAGE act No. 92
@@ -356,6 +380,8 @@
 2 SOUR @SL12@
 3 PAGE act No. 35
 2 NOTE Godparents: Tomasz Boksza and Teresa Ma[?]unowa.
+1 SOUR @SL20@
+1 NOTE The LVIA chart treats the Teresa born in 1828 and the one who died in 1833 as the same child.
 0 @IL19@ INDI
 1 NAME Augustyn /Lisowski/
 2 GIVN Augustyn
@@ -378,6 +404,7 @@
 3 PAGE act No. 110
 2 NOTE Died at about noon the day before the act of 1 Nov 1848. The age reads as 12 to me; 18 would fit his birth, so I think I misread it. Not resolved.
 1 FAMC @FL04@
+1 SOUR @SL20@
 0 @IL20@ INDI
 1 NAME Marcela /Lisowska/
 2 GIVN Marcela
@@ -394,6 +421,8 @@
 3 PAGE act No. 110
 2 NOTE Died at 1 p.m. the day before the act of 23 Aug 1833.
 1 FAMC @FL04@
+1 SOUR @SL20@
+1 NOTE Born about 1831 on the LVIA chart.
 0 @IL21@ INDI
 1 NAME Jan /Lisowski/
 2 GIVN Jan
@@ -411,27 +440,50 @@
 2 NOTE Godparents: Ludwik Kelart [?], innkeeper of Urdomin, and Maryanna Rudzkowska [?].
 1 NOTE Probably the same man as Jan, IL11 (married 1856). Kept as a separate record because the 1856 act gives his age as 26, which would mean about 1830; the two have not been merged.
 1 FAMC @FL04@
+1 SOUR @SL20@
 0 @IL22@ INDI
 1 NAME Ewa /Lisowska/
 2 GIVN Ewa
 2 SURN Lisowska
 1 SEX F
 1 BIRT
-2 DATE JAN 1841
+2 DATE 9 JAN 1841
 2 PLAC Chorążyce, parish of Urdomin
-2 NOTE Day not read; born a few days before the act.
+2 SOUR @SL20@
 1 CHR
 2 DATE JAN 1841
 2 PLAC Urdomin
 2 SOUR @SL15@
 3 PAGE act No. 9
 1 DEAT
-2 DATE JAN 1845
+2 DATE 15 JAN 1845
 2 PLAC Chorążyce, parish of Urdomin
 2 SOUR @SL16@
 3 PAGE act No. 10
 2 NOTE Died the day before the act (act date read as the 16th [?]). Her age reads as "eight"; the 1841 baptism implies about four, so the reading is probably wrong. Identification as the same Ewa is probable, not certain.
 1 FAMC @FL04@
+1 SOUR @SL20@
+1 NOTE The LVIA chart confirms that the Ewa of 1841 and of 1845 are the same child.
+0 @IL23@ INDI
+1 NAME Józef /Lisowski/
+2 GIVN Józef
+2 SURN Lisowski
+1 SEX M
+1 BIRT
+2 DATE 13 OCT 1855
+2 SOUR @SL20@
+2 NOTE 1 (13) October 1855 on the chart. The act has not been seen.
+1 FAMC @FL02@
+0 @IL24@ INDI
+1 NAME Jan /Lisowski/
+2 GIVN Jan
+2 SURN Lisowski
+1 SEX M
+1 BIRT
+2 DATE 26 JUN 1858
+2 SOUR @SL20@
+2 NOTE 14 (26) June 1858 on the chart. The act has not been seen.
+1 FAMC @FL05@
 0 @FL01@ FAM
 1 HUSB @IL01@
 1 WIFE @IL02@
@@ -446,6 +498,7 @@
 2 SOUR @SL02@
 3 PAGE act No. 29
 2 NOTE Act dated 10/22 November (Julian/Gregorian), 3 p.m. Year read as 1853 with moderate confidence; the archive stamp was not on the photograph. Banns dates not read.
+1 CHIL @IL23@
 1 CHIL @IL05@
 1 CHIL @IL06@
 0 @FL03@ FAM
@@ -467,7 +520,7 @@
 2 DATE BEF FEB 1828
 2 NOTE No marriage act seen. Dated only by the birth of Teresa on 3 Feb 1828, so they were married by about 1827.
 1 NOTE Other children unknown.
-1 NOTE Children found so far, in order: Teresa 1828, Augustyn 1829, Marcela about 1832, Jan 1834, Maryanna 1836, Ewa 1841, Franciszek 1849. No Tomasz. Teresa, Marcela and Ewa died as children; Franciszek died in infancy; Augustyn died at about 18.
+1 NOTE Children found so far, in order: Teresa 1828, Augustyn 1829, Marcela about 1832, Jan 1834, Maryanna 1836, Ewa 1841, Franciszka 1849. No Tomasz. Teresa, Marcela and Ewa died as children; Franciszka died in infancy; Augustyn died at about 18.
 1 NOTE Act No. 24 (1849) names the mother as Katarzyna "z Grabowskich" and her age as 28 [?]. That would make her about 9 at Jan's birth (about 1830), so the age is probably misread (38 would fit) or wrong.
 1 NOTE Update: the 1836 act (No. 92) gives Katarzyna's age as 30 (born about 1806), which fits Jan born about 1830. That supports the reading that the "28" in the 1849 act is a misreading.
 0 @FL05@ FAM
@@ -479,6 +532,7 @@
 2 SOUR @SL03@
 3 PAGE act No. 27
 2 NOTE Act dated 6/18 November (Julian/Gregorian), 4 p.m. Banns 2, 9 and 16 November. Witnesses: Adam Gliński (40) and Marcin Michałowski (34), farmers of Chorążyce. Neither spouse could write.
+1 CHIL @IL24@
 1 CHIL @IL16@
 0 @FL06@ FAM
 1 HUSB @IL13@
@@ -490,7 +544,7 @@
 1 REFN LVIA f. 1627, ap. 1, 1826, b. 2, l. 14 (and No. 73)
 1 NOTE Witnesses: Wawrzyniec Błażyński [?] (about 50) and Krzysztof Adamiński [?] (about 42), farmers of Chorążyce.
 0 @SL02@ SOUR
-1 TITL Urdomin parish, marriage act No. 29, 22 November 1853 (Józef Lisowski and Marcella Wadzit)
+1 TITL Urdomin parish, marriage act No. 29, 22 November 1853 (Józef Lisowski and Marcella Uzdziła)
 1 PUBL Photocopy of an act held by the Lithuanian State Historical Archives (LVIA)
 1 REFN LVIA f. 1627, ap. 1 (year and file taken from the act; archive stamp not seen)
 1 NOTE Witnesses: Marcin Michałowski (about 30) and a second farmer (about 50) whose name was not read, both of Chorążyce.
@@ -570,7 +624,7 @@
 1 REFN LVIA f. 1627, ap. 1, 1848, b. 6, l. 262 and No. 110
 1 NOTE Declarants: Marcin K[?]kowski (about 50) and Wincenty [?] (about 30), farmers of Chorążyce; probably the same two men as in the 1849 acts. Signed Gawiński, parish priest [?].
 0 @SL18@ SOUR
-1 TITL Urdomin parish, death act No. 131, 17/29 November 1849 [?] (Franciszek Lisowski, infant, son of Adam and Katarzyna)
+1 TITL Urdomin parish, death act No. 131, 17/29 November 1849 [?] (Franciszka Lisowska, infant, daughter of Adam and Katarzyna)
 1 PUBL Photocopy certified by the Lithuanian State Historical Archives (LVIA), 2010-12-04
 1 REFN LVIA f. 1627, ap. 1, 1849, b. 6, l. 305 and No. 131
 1 NOTE Act at 8 p.m. Declarants: Marcin Michałowski (about 50) and Wincenty R[?] (about 30), farmers of Chorążyce. Signed Gawiński, parish priest [?].
@@ -579,4 +633,9 @@
 1 PUBL Photocopy certified by the Lithuanian State Historical Archives (LVIA), 2010-12-04
 1 REFN LVIA f. 1627, ap. 1, 1855, b. 6, l. 628 and No. 62
 1 NOTE Act at 8 p.m. Declarants: Marcin Michałowski (reads 34 [?]; he is about 50 in 1849) and Szymon Boksza (about 60), farmers of Chorążyce. The act names her husband Adam Lisowski as the widower. Priest's name not read.
+0 @SL20@ SOUR
+1 TITL Lisauskų šeimos genealoginė lentelė (genealogical chart of the Lisauskas family)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Signed and dated 2010-12-09
+1 NOTE Made by the archive from the acts. Names are in Lithuanian form. It does not connect the families of Juozas, Adomas and Vincentas Lisauskas.
 0 TRLR
