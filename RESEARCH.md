@@ -9,7 +9,7 @@ Last updated: 2026-12-27.
 | # | Lead | Status | Best next step |
 |---|---|---|---|
 | 1 | Is "Koreiva" the same name as modern "Kareiva"? | No primary-record proof | Find a Polish-language act that gives both forms for one family |
-| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | Stops at parents Jurgis Kareiva and Magdalena Ivaškevičiūtė | Ask LVIA for the records behind the 2010 genealogical table |
+| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | Stops at parents Jurgis Kareiva and Magdalena Ivaškevičiūtė | Read the village and parish on the 1834 baptism act (LVIA f. 669); ask LVIA for the records behind the 2010 table |
 | 3 | Parish and village for Trumpaliai/Trompole (Aivaras Kareiva, born 1960) | Parish unconfirmed, Puńsk likeliest | Check a gazetteer and the Puńsk registers |
 | 4 | Is Vincentas Lisauskas (born about 1872) from the Lisowski family of Chorążyce? | Plausible, not proven | Find a record naming Tomasz Lisowski |
 | 5 | Tree data problems (merged generations, one conflicting birth, duplicates) | Listed, not fixed | Review one by one with sources |
@@ -38,8 +38,12 @@ Last updated: 2026-12-27.
 
 **New source.** A photographed Lithuanian State Historical Archives (LVIA) "Kareivių šeimos genealoginė lentelė", stamped 2010-12-09, was checked against the tree and merged in PR #1. It confirms the marriage of Martynas and Petronėlė (24 October 1833) and their children, the marriage of Jonas and Rozalija (3 February 1874), Adomas and Eleonora Staškauskaitė (about 1910), Vincentas and Mikalina (7 November 1931) and the birth of Algirdas (14 August 1938). The chart gives no villages, parishes or sources.
 
+**1834 baptism act.** A photocopy from LVIA fond 669 (not 1627) is the baptism entry of Jozefata, born 22 September 1834, daughter of Marcin (Martynas) and Petronela née Kaluszka. The birth date and the mother's maiden name match the tree (Jozefata Koreivaitė, daughter of Martynas Mykolas Kareiva and Petronėlė Kaluškaitė), and the act is now cited on those three people. It also names a village and a parish church, which would show where the family lived, but I could not read either (the village looks like "Dahiąg" [?], the parish like "Cz[?]kiej" [?]). Reference: f. 669, ap. 1, 1834, b. 741, l. 138, No. 104. It is a printed Polish register form, a different kind of record from the Urdomin acts.
+
 **Next steps.**
+- Get a clearer scan, or ask LVIA to read the village and parish on act No. 104 of 1834. That settles where Martynas lived.
 - Ask LVIA which records the chart was built from. Those references would give villages and parishes.
+- Once the parish is known, look for the baptisms of Martynas's other children there: Marijona (1836), Jonas (1838), Juozas (1841) and Vincentas (1842).
 - Search for Martynas's baptism and marriage, about 1809 and 1833, in the parish he lived in.
 
 ## 3. Trumpaliai/Trompole and the parish
