@@ -5,6 +5,7 @@
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
 1 CHAR UTF-8
+1 NOTE Updated 2026-12-27: two further acts added (baptisms of 1849 and 1861), SL07 and SL08.
 1 SUBM @SUBM1@
 1 NOTE RESEARCH FILE. Separate from export-BloodTree.ged and not linked to it. Built from six photocopied Urdomin parish acts (LVIA f. 1627) read from photog
 2 CONC raphs of handwriting. Transcriptions are unverified. [?] marks uncertain readings. Dates are Gregorian; the acts also give Julian dates.
@@ -152,6 +153,9 @@
 1 FAMS @FL04@
 1 SOUR @SL03@
 2 PAGE act No. 27 (as father of the groom)
+1 SOUR @SL07@
+2 PAGE act No. 24 [?] (father of the child)
+1 NOTE In 1849 the act gives his age as in the forties; the units digit is not legible.
 0 @IL10@ INDI
 1 NAME Katarzyna /Grabowska/
 2 GIVN Katarzyna
@@ -163,6 +167,8 @@
 1 FAMS @FL04@
 1 SOUR @SL03@
 2 PAGE act No. 27 (as mother of the groom)
+1 SOUR @SL07@
+2 PAGE act No. 24 [?] (mother of the child, "z Grabowskich")
 0 @IL11@ INDI
 1 NAME Jan /Lisowski/
 2 GIVN Jan
@@ -177,6 +183,8 @@
 1 FAMS @FL05@
 1 SOUR @SL03@
 2 PAGE act No. 27 (groom)
+1 SOUR @SL08@
+2 PAGE act No. 225 (father of Michał; age read as 28 [?])
 0 @IL12@ INDI
 1 NAME Katarzyna /Kamińska/
 2 GIVN Katarzyna
@@ -192,6 +200,8 @@
 1 FAMS @FL05@
 1 SOUR @SL03@
 2 PAGE act No. 27 (bride)
+1 SOUR @SL08@
+2 PAGE act No. 225 (mother of Michał; age read as 25 [?])
 0 @IL13@ INDI
 1 NAME Kazimierz /Kamiński/
 2 GIVN Kazimierz
@@ -212,6 +222,38 @@
 1 FAMS @FL06@
 1 SOUR @SL03@
 2 PAGE act No. 27 (as parent of the bride)
+0 @IL15@ INDI
+1 NAME Franciszek /Lisowski/
+2 GIVN Franciszek
+2 SURN Lisowski
+1 SEX M
+1 BIRT
+2 DATE 2 FEB 1849
+2 PLAC Chorążyce, parish of Urdomin
+2 NOTE Born the day before the act of 3 Feb 1849; the birth hour is not legible.
+1 CHR
+2 DATE 3 FEB 1849
+2 PLAC Urdomin
+2 SOUR @SL07@
+3 PAGE act No. 24 [?]
+1 NOTE First name read as Franciszek [?]. Godparents: Adam Mostowski [?] and Agata or Anna Lisowska [?].
+1 FAMC @FL04@
+0 @IL16@ INDI
+1 NAME Michał /Lisowski/
+2 GIVN Michał
+2 SURN Lisowski
+1 SEX M
+1 BIRT
+2 DATE 22 OCT 1861
+2 PLAC Chorążyce, parish of Urdomin
+2 NOTE Born at 8 p.m. the evening before the act of 23 Oct 1861.
+1 CHR
+2 DATE 23 OCT 1861
+2 PLAC Urdomin
+2 SOUR @SL08@
+3 PAGE act No. 225
+1 NOTE Godparents: Paweł Wiercz [?] and Józefa Lisowska (possibly a relative; unknown which).
+1 FAMC @FL05@
 0 @FL01@ FAM
 1 HUSB @IL01@
 1 WIFE @IL02@
@@ -236,7 +278,9 @@
 1 HUSB @IL09@
 1 WIFE @IL10@
 1 CHIL @IL11@
+1 CHIL @IL15@
 1 NOTE Other children unknown.
+1 NOTE Act No. 24 (1849) names the mother as Katarzyna "z Grabowskich" and her age as 28 [?]. That would make her about 9 at Jan's birth (about 1830), so the age is probably misread (38 would fit) or wrong.
 0 @FL05@ FAM
 1 HUSB @IL11@
 1 WIFE @IL12@
@@ -246,6 +290,7 @@
 2 SOUR @SL03@
 3 PAGE act No. 27
 2 NOTE Act dated 6/18 November (Julian/Gregorian), 4 p.m. Banns 2, 9 and 16 November. Witnesses: Adam Gliński (40) and Marcin Michałowski (34), farmers of Chorążyce. Neither spouse could write.
+1 CHIL @IL16@
 0 @FL06@ FAM
 1 HUSB @IL13@
 1 WIFE @IL14@
@@ -280,4 +325,14 @@
 1 PUBL Photocopy certified by the Lithuanian State Historical Archives (LVIA), 2010-12-07
 1 REFN LVIA f. 1627, ap. 1, 1859, b. 8, l. 359 (and No. 116)
 1 NOTE Priest: Kazimierz Smoleński, parish priest of Urdomin.
+0 @SL07@ SOUR
+1 TITL Urdomin parish, baptism act No. 24 [?], 3 February 1849 (child of Adam Lisowski and Katarzyna Grabowska)
+1 PUBL Photocopy certified by the Lithuanian State Historical Archives (LVIA), 2010-12-04
+1 REFN LVIA f. 1627, ap. 1, 1849, b. 7 [?], l. 7 [?] and No. 24 [?]
+1 NOTE Witnesses: Marcin Michałowski (about 50) and Wincenty Łubiński [?] (about 30), farmers of Chorążyce. Leaf and act numbers are hard to read on the stamp.
+0 @SL08@ SOUR
+1 TITL Urdomin parish, baptism act No. 225, 23 October 1861 (Michał, son of Jan Lisowski and Katarzyna Kamińska)
+1 PUBL Photocopy certified by the Lithuanian State Historical Archives (LVIA), 2010-12-04 (last digit may be 7)
+1 REFN LVIA f. 1627, ap. 1, 1861, b. 8, l. 602 and No. 225
+1 NOTE Witnesses: Jerzy Da...el [?] (about 50) and Jerzy Jakuła [?] (24), farmers of Chorążyce. Priest: Kazimierz Smoleński.
 0 TRLR
