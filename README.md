@@ -12,7 +12,7 @@ Last updated: 2026-12-28.
 
 | # | Name | Born | Married | Died |
 |---|---|---|---|---|
-| 1 | **Jurgis** (father, or perhaps elder brother, of Martynas) | not known | Magdalena Ivaškevičiūtė, date not known | not known |
+| 1 | **Jurgis** (shown as father, but more likely elder brother, of Martynas) | not known | Magdalena Ivaškevičiūtė, date not known | not known |
 | 2 | **Martynas Mykolas** | about 1809 | Petronėlė Kaluškaitė, 24 Oct 1833, Čekiškė | 28 Sep 1894, Dokiai |
 | 3 | **Jonas** | 29 Dec 1838 (in doubt), Dokiai | Rozalija Vaičiūnaitė, 3 Feb 1874, Čekiškė | 13 Mar 1892, Dokiai |
 | 4 | **Adomas** | 21 Nov 1888, Dokiai | Eleonora Staškauskaitė, about 1910 | after 1937 |
@@ -21,7 +21,7 @@ Last updated: 2026-12-28.
 | 7 | **Aivaras** | 1960, Kalvarija | Rita Kučinskaitė, date not known | |
 | 8 | **Simonas** and **Grinvydas** | 1983; not recorded | Simonas: Božena Ruselevič, 2016, Vilnius | |
 
-**One step further back:** Mateusz Koreywa and Eva née Juszyńska (about 1769 to 2 Jan 1840) of Dokiai are very probably the parents of Jurgis. They may also be the parents, not the grandparents, of Martynas. See RESEARCH.md, section 2.
+**One step further back:** Mateusz Koreywa and Eva née Juszyńska (about 1769 to 2 Jan 1840) of Dokiai are very probably the parents of Jurgis, and more likely the parents than the grandparents of Martynas. See RESEARCH.md, section 2.
 
 ## Everyone born Kareiva, eldest to youngest
 
@@ -33,11 +33,16 @@ A blank means the tree has no information. People are grouped by generation and 
 |---|---|---|---|
 | Jurgis | | | Magdalena Ivaškevičiūtė |
 
-### Generation 2: child of Jurgis and Magdalena
+### Generation 2: children of Jurgis and Magdalena
+
+Martynas is listed here because the 1833 marriage act says so, but he is more likely a brother of Jurgis: Magdalena had a child as late as 1844.
 
 | Name | Born | Died | Married |
 |---|---|---|---|
 | Martynas Mykolas | about 1809 | 28 Sep 1894, Dokiai | Petronėlė Kaluškaitė (about 1814 to 20 Dec 1876), 24 Oct 1833, Čekiškė |
+| Petras | 29 Jun 1836, Dokiai | | |
+| Ieva | 22 Dec 1837, Čekiškė | | |
+| Petronėlė | 9 May 1844, Dokiai | | |
 
 ### Generation 3: children of Martynas and Petronėlė
 
@@ -104,7 +109,8 @@ These people are in the Čekiškė registers for the same village. No record yet
 | Mateusz Koreywa and Eva née Juszyńska | Eva died 2 Jan 1840, aged 71, his widow (LVIA f. 3002, ap. 5, b. 11, scan 80, No. 2). Probably ancestors, see above |
 | Their children in 1840 | Jerzy, Marcin, Bartłomiej, Maryanna, Rozalia (same act). Jerzy is probably Jurgis, and Marcin may be Martynas |
 | Rosalia, their daughter | Baptised 14 Sep 1807, Dokiai (f. 669, ap. 1, b. 590, scan 46) |
-| Bartłomiej Kareywa | Witness at the wedding of Martynas, 24 Oct 1833 (f. 669, ap. 1, b. 724, l. 39v, No. 17); probably the son of Mateusz and Eva |
+| Bartłomiej Kareywa | Witness at the wedding of Martynas, 24 Oct 1833 (f. 669, ap. 1, b. 724, l. 39v, No. 17); probably the son of Mateusz and Eva. Children: Kazimierz (2 Feb 1843), Mateusz (17 Sep 1844) and Maryanna (15 Aug 1846), f. 3002, ap. 5, b. 2, scans 246, 299 and 356 |
+| Antoni Koreywa | Son of Jerzy and Magdalena née Jurksz… [?], born 13 Jun 1840, Čekiškė (f. 3002, ap. 5, b. 2, scan 166, No. 48). Probably a son of Jurgis |
 | Maciej and Petronela née Łoś [?], Koreywa | Son Jan baptised 29 Dec 1838 (f. 669, ap. 1, b. 878, l. 146v, No. 157; same text in f. 3002, ap. 5, b. 2, scan 118) |
 
 ## Notes on the dates

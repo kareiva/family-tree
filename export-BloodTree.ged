@@ -2261,6 +2261,9 @@
 1 NOTE That he was the son of Martynas and Petronėlė is confirmed by three acts: his marriage (1874), his mother's death (1876) and his own death (1892).
 1 SOUR @S9000000044@
 2 PAGE act No. 157 (second copy of the 1838 baptism; the same parents, Maciej and Petronela "z Łosiów")
+1 SOUR @S9000000049@
+2 PAGE year 1838, No. 157 ("Корейво Янъ Матвѣевъ", son of Maciej)
+1 NOTE The yearly indexes for 1836 to 1847 list no other child of a Maciej Koreywa and no Jan, son of Marcin. This makes a clerk's mistake in the 1838 act more likely than a second family, but does not prove it. See RESEARCH.md, section 7.
 1 FAMC @F6000000014526205499@
 1 FAMS @F6000000014526358260@
 1 RFN geni:6000000014526358256
@@ -3451,6 +3454,8 @@
 2 PAGE act No. 28 (mother)
 1 SOUR @S9000000043@
 2 PAGE act No. 25 (mother)
+1 SOUR @S9000000047@
+2 PAGE act No. 56 (godmother, "Petronela", wife of Marcin Koreywa)
 1 FAMC @F6000000014526273180@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526205495
@@ -3509,6 +3514,9 @@
 2 PAGE act No. 2 (a Marcin is named as a child of Mateusz and Eva Koreywa; probably this man, but see the note)
 1 NOTE Father open again: the 1840 death act of Eva Koreywowa, widow of Mateusz, of Dokiai, names her children as Jerzy, Marcin, Bartłomiej, Maryanna and Rozalia. So Martynas may be a son of Mateusz, as the 1894 act says, with Jurgis his br
 2 CONC other; or a son of Jurgis, as the 1833 act says, and grandson of Mateusz. Nothing is changed; see RESEARCH.md, section 2.
+1 SOUR @S9000000045@
+2 PAGE act No. 74 (godfather, "Marcin Kareywo", of Piotr, son of Jerzy and Magdalena; probably this man)
+1 NOTE Father, new evidence: Magdalena née Iwaszkiewicz, his mother in the 1833 act, had children in 1836, 1837 and 1844. So Jurgis is more likely his brother and Mateusz his father. The link is not changed. See RESEARCH.md, section 2.
 1 FAMC @F6000000014526163347@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526175430
@@ -5883,6 +5891,13 @@
 1 SEX F
 1 SOUR @S9000000035@
 2 PAGE act No. 17 (mother of the groom, "Magdaleny z Iwaszkiewiczów")
+1 SOUR @S9000000045@
+2 PAGE act No. 74 (mother, "z Iwaszków" [?])
+1 SOUR @S9000000046@
+2 PAGE act No. 157 (mother, "z Iwaszkiów")
+1 SOUR @S9000000047@
+2 PAGE act No. 56 (mother, "z Iwaszkiewiczów")
+1 NOTE She had a child on 9 May 1844, so she is very unlikely to be the mother of Martynas, born about 1809, although the 1833 marriage act names her as such. See RESEARCH.md, section 2.
 1 FAMS @F6000000014526163347@
 1 RFN geni:6000000014526143449
 1 CHAN
@@ -5905,6 +5920,23 @@
 1 SOUR @S9000000041@
 2 PAGE act No. 2 (a Jerzy is named first among the children of Mateusz and Eva Koreywa; probably this man)
 1 NOTE Probably a son of Mateusz Koreywa and Eva née Juszyńska of Dokiai. Not linked, because the act does not name his wife. See RESEARCH.md, section 2.
+1 RESI
+2 DATE 29 JUN 1836
+2 PLAC Dokiai, Čekiškės parapija
+2 SOUR @S9000000045@
+3 PAGE act No. 74
+1 RESI
+2 DATE 22 DEC 1837
+2 PLAC Čekiškė
+2 SOUR @S9000000046@
+3 PAGE act No. 157
+1 RESI
+2 DATE 9 MAY 1844
+2 PLAC Dokiai, Čekiškės parapija
+2 SOUR @S9000000047@
+3 PAGE act No. 56
+1 NOTE Father of Petras (1836), Ieva (1837) and Petronėlė (1844), with Magdalena née Iwaszkiewicz. A son Antoni (13 Jun 1840, Čekiškė, S9000000048) is probably his too, but the mother's maiden name there is different [?], so he is not added.
+1 NOTE Now doubtful as the father of Martynas and more likely his elder brother: his wife still had a child in 1844, 35 years after Martynas was born. This replaces the note "Now confirmed as the father". See RESEARCH.md, section 2.
 1 FAMS @F6000000014526163347@
 1 RFN geni:6000000014526163343
 1 CHAN
@@ -14006,6 +14038,9 @@
 1 WIFE @I6000000014526143449@
 1 HUSB @I6000000014526163343@
 1 CHIL @I6000000014526175430@
+1 CHIL @I9000000005@
+1 CHIL @I9000000006@
+1 CHIL @I9000000007@
 0 @F6000000020573793177@ FAM
 1 WIFE @I6000000020573621496@
 1 HUSB @I6000000020573793172@
@@ -15074,6 +15109,60 @@
 1 SOUR @S9000000018@
 2 PAGE act No. 129 (known only from his son's patronymic, "Станиславовъ")
 1 NOTE Added from the patronymic of Juozas Bačiūnas in the 1909 baptism act. The act does not name him directly; dates and wife are unknown.
+0 @I9000000005@ INDI
+1 NAME Petras /Kareiva/
+2 GIVN Petras
+2 SURN Kareiva
+1 SEX M
+1 BIRT
+2 DATE 29 JUN 1836
+2 PLAC Dokiai, Čekiškės parapija
+2 SOUR @S9000000045@
+3 PAGE act No. 74
+1 CHR
+2 DATE 29 JUN 1836
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000045@
+3 PAGE act No. 74
+2 NOTE Godparents: Marcin Kareywo and Anna, wife of Bartłomiej Rosinkiewicz [?].
+1 FAMC @F6000000014526163347@
+1 NOTE Written "Piotr" in the act, in Polish.
+0 @I9000000006@ INDI
+1 NAME Ieva /Kareivaitė/
+2 GIVN Ieva
+2 SURN Kareivaitė
+1 SEX F
+1 BIRT
+2 DATE 22 DEC 1837
+2 PLAC Čekiškė
+2 SOUR @S9000000046@
+3 PAGE act No. 157
+1 CHR
+2 DATE 23 DEC 1837
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000046@
+3 PAGE act No. 157
+2 NOTE Godparents: Adam Juszyński [?] and Anna, wife of Tomasz Dzindzilewski [?].
+1 FAMC @F6000000014526163347@
+1 NOTE Written "Ewa" in the act, in Polish.
+0 @I9000000007@ INDI
+1 NAME Petronėlė /Kareivaitė/
+2 GIVN Petronėlė
+2 SURN Kareivaitė
+1 SEX F
+1 BIRT
+2 DATE 9 MAY 1844
+2 PLAC Dokiai, Čekiškės parapija
+2 SOUR @S9000000047@
+3 PAGE act No. 56
+1 CHR
+2 DATE 9 MAY 1844
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000047@
+3 PAGE act No. 56
+2 NOTE Godparents: Wincenty Iwaszkiewicz and Petronela, wife of Marcin Koreywa.
+1 FAMC @F6000000014526163347@
+1 NOTE Written "Petronela" in the act, in Polish.
 0 @F9000000001@ FAM
 1 HUSB @I9000000001@
 1 WIFE @I9000000002@
@@ -15385,4 +15474,34 @@
 1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/267795656
 1 REFN LVIA f. 3002, ap. 5, b. 2, scan 118 and No. 157
 1 NOTE In Polish. The parish's own copy of S9000000017. It has the same parents, so "Maciej" and "Łoś" are not copying mistakes of the other book.
+0 @S9000000045@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 74, 29 June 1836 (Piotr Kareywo)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/267795656
+1 REFN LVIA f. 3002, ap. 5, b. 2, scan 46 and No. 74
+1 NOTE In Polish. Parents: Jerzy and Magdalena "z Iwaszków" [?], Kareywa, of the village "Dakiach". Godfather Marcin Kareywo.
+0 @S9000000046@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 157, 23 December 1837 (Ewa Koreywa)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/267795656
+1 REFN LVIA f. 3002, ap. 5, b. 2, scan 86 and No. 157
+1 NOTE In Polish. Parents: Jerzy and Magdalena "z Iwaszkiów" Koreywa. Born on 22 December in the town of Čekiškė.
+0 @S9000000047@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 56, 9 May 1844 (Petronela Koreywa)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/267795656
+1 REFN LVIA f. 3002, ap. 5, b. 2, scan 289 and No. 56
+1 NOTE In Polish. Parents: Jerzy and Magdalena "z Iwaszkiewiczów" Koreywa, of the village "Dokiach". Godparents Wincenty Iwaszkiewicz and Petronela, wife of Marcin Koreywa.
+0 @S9000000048@ SOUR
+1 TITL Čekiškė parish, baptism entry No. 48, 13 June 1840 (Antoni Koreywa)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/267795656
+1 REFN LVIA f. 3002, ap. 5, b. 2, scan 166 and No. 48
+1 NOTE In Polish. Parents: Jerzy and Magdalena "z Jurkszów" [?] Koreywa, of the town of Čekiškė. Not linked to anyone in the tree, because the maiden name differs.
+0 @S9000000049@ SOUR
+1 TITL Čekiškė parish, alphabetical indexes of baptisms, 1836 to 1847
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/267795656
+1 REFN LVIA f. 3002, ap. 5, b. 2, scans 403 to 448
+1 NOTE In Russian, bound at the back of the baptism book, one index per year, with the father's name as a patronymic. No index for 1835 was found.
 0 TRLR
