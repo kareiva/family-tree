@@ -349,6 +349,16 @@ Zoomed crops of handwritten words that were hard to read, with the reading used 
 
 ## Settled
 
+### 1832, marriage of Jurgis and Magdalena
+
+![1832, groom, bride and their parents](assets/typography/1832-no23-marriage.png)
+
+- **Source:** LVIA f. 669, ap. 1, 1832, b. 701, l. 42, scan 49, No. 23
+- **Letters as written:** Pracowitych Jerzego Koreywa młodziana lat dwadziestu pięciu ze Wsi Dakiow z Magdaleną Iwaszkiewiczowną Panną lat dziewiętnastu z Luczun [?]. The next column: Pracowitych Mateusza i Ewy z Juszyńskich Koreywow ślubnych małżonków Syna, z Pracowitych Mateusza i Ewy z Czeplińskich Iwaszkiewiczow ślubnych małżonków Córką
+- **Reading:** Jerzy Koreywa, bachelor, 25, of Dokiai, son of Mateusz and Ewa née Juszyńska; Magdalena Iwaszkiewicz, maiden, 19, daughter of Mateusz and Ewa née Czeplińska.
+- **Settled by:** the letters are clear, except the village of the bride.
+- **Used in:** Jurgis, Magdalena and their parents; RESEARCH.md, lead 2.
+
 ### 1836, 1837 and 1844, Jurgis and Magdalena née Iwaszkiewicz
 
 ![1836, parents of Piotr](assets/typography/1836-no74-parents.png)
