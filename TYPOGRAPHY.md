@@ -337,7 +337,31 @@ Zoomed crops of handwritten words that were hard to read, with the reading used 
 - **Status:** open
 - **Used in:** Stanislovas Kareiva, baptism note
 
+### 1840, maiden name of Antoni's mother
+
+![1840, maiden name of Antoni's mother](assets/typography/1840-no48-mother.png)
+
+- **Source:** LVIA f. 3002, ap. 5, b. 2, scan 166, No. 48
+- **Letters as written:** Magdaleny z Jurkszow [?] Koreywow
+- **Reading:** Jurksza [?], or a badly written Iwaszkiewicz.
+- **Why it matters:** if it is Iwaszkiewicz, Antoni is a son of Jurgis and Magdalena.
+- **Used in:** RESEARCH.md, lead 2.
+
 ## Settled
+
+### 1836, 1837 and 1844, Jurgis and Magdalena née Iwaszkiewicz
+
+![1836, parents of Piotr](assets/typography/1836-no74-parents.png)
+
+![1837, parents of Ewa](assets/typography/1837-no157-parents.png)
+
+![1844, parents of Petronela](assets/typography/1844-no56-parents.png)
+
+- **Source:** LVIA f. 3002, ap. 5, b. 2, scans 46, 86 and 289, Nos. 74, 157 and 56
+- **Letters as written:** Magdaleny z Iwaszków [?] (1836), z Iwaszkiów (1837), z Iwaszkiewiczów (1844)
+- **Reading:** Magdalena née Iwaszkiewicz (Ivaškevičiūtė), wife of Jerzy Koreywa.
+- **Settled by:** the 1844 name is written in full and matches the 1833 marriage act; the couple, surname and parish are the same.
+- **Used in:** Jurgis, Magdalena, Petras, Ieva and Petronėlė; RESEARCH.md, lead 2.
 
 ### 1840, death of Eva Koreywowa
 
