@@ -15206,6 +15206,23 @@
 2 GIVN Motiejus
 2 SURN Kareiva
 1 SEX M
+1 BIRT
+2 DATE ABT 1768
+2 SOUR @S9000000056@
+3 PAGE death of 24 May 1814
+2 NOTE From his age, 46, at death.
+1 DEAT
+2 DATE 24 MAY 1814
+2 PLAC Dokiai, Čekiškės parapija
+2 CAUS sudden death ("morte inopinata")
+2 SOUR @S9000000056@
+3 PAGE death of 24 May 1814
+1 BURI
+2 DATE 25 MAY 1814
+2 PLAC Čekiškės parapijos kapinės
+2 SOUR @S9000000056@
+3 PAGE death of 24 May 1814
+2 NOTE The act says he was buried the next day in the parish cemetery.
 1 SOUR @S9000000050@
 2 PAGE act No. 23 (father of the groom, "Mateusza")
 1 SOUR @S9000000041@
@@ -15215,6 +15232,11 @@
 2 PAGE act No. 92 (father of the deceased, by patronymic "Матеушевъ" [?])
 1 SOUR @S9000000051@
 2 PAGE baptism of 12 Nov 1810 (father of Martinus, "generoso Mathaeo Koreywo")
+1 NOTE Death found: 24 May 1814, aged 46, "Maritus Evae" (S9000000056). This replaces the words "He died before 2 Jan 1840" in the older note.
+1 SOUR @S9000000054@
+2 PAGE baptism of 16 Jan 1800 (father of Josephus)
+1 SOUR @S9000000055@
+2 PAGE baptism of 8 Aug 1813 (father of Bartholomaeus)
 1 FAMS @F9000000004@
 0 @I9000000009@ INDI
 1 NAME Ieva /Juszyńska/
@@ -15238,6 +15260,10 @@
 1 SOUR @S9000000051@
 2 PAGE baptism of 12 Nov 1810 (mother of Martinus, "Eva Pareygowna" [?])
 1 NOTE Her surname is Juszyńska in the acts of 1807, 1832 and 1840, but reads Pareygowna [?] in the 1810 baptism of Martynas. Not explained.
+1 SOUR @S9000000054@
+2 PAGE baptism of 16 Jan 1800 (mother of Josephus, "Heva Juczynska")
+1 SOUR @S9000000055@
+2 PAGE baptism of 8 Aug 1813 (mother of Bartholomaeus, "Eva Juszynska")
 1 FAMS @F9000000004@
 0 @I9000000010@ INDI
 1 NAME Motiejus /Ivaškevičius/
@@ -15265,6 +15291,40 @@
 1 SOUR @S9000000053@
 2 PAGE marriage of 21 Nov 1805 (bride, of the village Luczuny)
 1 FAMS @F9000000005@
+0 @I9000000012@ INDI
+1 NAME Juozas /Kareiva/
+2 GIVN Juozas
+2 SURN Kareiva
+1 SEX M
+1 CHR
+2 DATE 16 JAN 1800
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000054@
+3 PAGE baptism of 16 Jan 1800
+2 NOTE Godparents: Simon Korsak and Heva Tautkaycie. Old Style.
+1 NOTE Written Josephus in the act, in Latin. He is not among the children named in his mother's death act of 1840, so he had probably died by then.
+1 FAMC @F9000000004@
+0 @I9000000013@ INDI
+1 NAME Baltramiejus /Kareiva/
+2 GIVN Baltramiejus
+2 SURN Kareiva
+1 SEX M
+1 BIRT
+2 DATE 3 AUG 1813
+2 PLAC Dokiai, Čekiškės parapija
+2 SOUR @S9000000055@
+3 PAGE baptism of 8 Aug 1813
+2 NOTE The day, 3, is not quite clear [?].
+1 CHR
+2 DATE 8 AUG 1813
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000055@
+3 PAGE baptism of 8 Aug 1813
+2 NOTE Godparents: Martinus Bogdanowicz and Anna Rosynkiewiczowa. Old Style.
+1 SOUR @S9000000041@
+2 PAGE act No. 2 (named as a son, "Bartłomieja")
+1 NOTE Written Bartholomaeus in Latin and Bartłomiej in Polish. Probably the witness at the wedding of Martynas in 1833. See RESEARCH.md, section 2.
+1 FAMC @F9000000004@
 0 @F9000000001@ FAM
 1 HUSB @I9000000001@
 1 WIFE @I9000000002@
@@ -15279,7 +15339,9 @@
 1 HUSB @I9000000008@
 1 WIFE @I9000000009@
 1 CHIL @I6000000014526163343@
+1 CHIL @I9000000012@
 1 CHIL @I6000000014526175430@
+1 CHIL @I9000000013@
 1 NOTE Jurgis is named as their son in his marriage act of 1832. Martynas is placed here as almost certain, see the note on him.
 0 @F9000000005@ FAM
 1 MARR
@@ -15647,4 +15709,22 @@
 1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/266608904
 1 REFN LVIA f. 669, ap. 1, 1805, b. 357, scan 33 (left page, facing leaf 25)
 1 NOTE In Latin. The entry does not name the parents of the couple.
+0 @S9000000054@ SOUR
+1 TITL Čekiškė parish, baptism, 16 January 1800 (Josephus Koreywo)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/266597389
+1 REFN LVIA f. 669, ap. 1, 1800, b. 103, l. 34, scan 40
+1 NOTE In Latin. Parents "ex Legitimis Conjugibus, Patre Mathaeo Koreywo, Matre Heva Juczynska de Villa Dakie". No rank is given. The entries are not numbered.
+0 @S9000000055@ SOUR
+1 TITL Čekiškė parish, baptism, 8 August 1813 (Bartholomaeus Koreywo)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/398102
+1 REFN LVIA f. 669, ap. 1, b. 590, scan 87 (left page)
+1 NOTE In Latin. Parents "ex legitimis et nobillibus Coniugibus: Patre G. Mathaeo Koreywo, matre Eva Juszynska". "Omnes de Villa Dakie". The entries are not numbered.
+0 @S9000000056@ SOUR
+1 TITL Čekiškė parish, death, 24 May 1814 (Mathaeus Koreywo)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/266685765
+1 REFN LVIA f. 669, ap. 1, 1814, b. 433, l. 33, scan 43
+1 NOTE In Latin. "Laboriosus Mathaeus Koreywo Maritus Evae, aetatis suae 46 annorum, morte inopinata, de Villa Dakie". The entries are not numbered.
 0 TRLR
