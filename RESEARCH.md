@@ -9,7 +9,7 @@ Last updated: 2026-12-28.
 | # | Lead | Status | Best next step |
 |---|---|---|---|
 | 1 | Is "Koreiva" the same name as modern "Kareiva"? | **Settled: yes.** The same parents are Карейва in 1877 and Корейва in 1879 to 1888 | None needed |
-| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | **Mateusz (Motiejus) Koreywa and Eva née Juszyńska of Dokiai.** His baptism of 12 November 1810 names Mateusz as the father. Only the mother's surname differs there | Find anything earlier on Mateusz and Eva (C17) |
+| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | **Mateusz (Motiejus) Koreywa and Eva née Juszyńska of Dokiai.** His baptism of 12 November 1810 names Mateusz as the father. Only the mother's surname differs there | Find the parents of Mateusz (C17 to C19) |
 | 3 | Parish and village for Trumpaliai/Trompole (Aivaras Kareiva, born 1960) | Parish unconfirmed, Puńsk likeliest | Check a gazetteer and the Puńsk registers |
 | 4 | Is Vincentas Lisauskas (born about 1872) from the Lisowski family of Chorążyce? | **Not proven.** The archive's own chart of 2010 does not connect them | A record naming Tomasz Lisowski; see requests U1 to U7 |
 | 5 | Tree data problems (merged generations, one conflicting birth, duplicates) | Listed, not fixed | Review one by one with sources |
@@ -42,7 +42,9 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 
 - [ ] **C15.** Death of Jurgis Kareiva, after about August 1843, because his daughter was born in May 1844. It may give a patronymic, as the act of Martynas does. Deaths to 1848 are searched by margin names, so start with 1849. (Lead 2)
 - [ ] **C16.** Baptism of Jurgis Kareiva, about 1806 or 1807, because he was 25 in February 1832. (Lead 2) Not found in Čekiškė from February 1803 to January 1810.
-- [ ] **C17.** Marriage of Mateusz Koreywa and Eva Juszyńska, before about 1807, and the revision lists (census) of the owner of Dokiai for 1811, 1816, 1834, 1850 and 1858, which list men with their fathers. FamilySearch has Kaunas province lists from 1843 on, [catalog 3246183](https://www.familysearch.org/search/catalog/3246183), but needs a login. (Lead 2)
+- [ ] **C17.** Marriage of Mateusz Koreywa and Eva Juszyńska. Not found in Čekiškė, 1796 to 1807; not checked: 1801 and May to August 1800. The Latin entries of that time do not name parents, but they give the groom's home parish. (Lead 2)
+- [ ] **C18.** Revision lists (census) of the owner of Dokiai, for 1795, 1811, 1816, 1834, 1850 and 1858. They list men with their fathers, so they are the best chance to name the father of Mateusz. FamilySearch has Kaunas province lists from 1843 on, [catalog 3246183](https://www.familysearch.org/search/catalog/3246183), but needs a login. (Lead 2)
+- [ ] **C19.** Baptism of Mateusz, probably 1760 to 1780. Čekiškė has no baptism book on EAIS before 1782. The neighbouring parishes are the next place to look. (Lead 2)
 
 **Eleonora's parish, probably Tryškiai** (fond 669, ap. 8)
 
@@ -156,6 +158,15 @@ This agrees with the death act of Eva of 1840, which names Jerzy first among her
 
 **What the 1833 act also says:** the bride is Petronela Kałuszkówna, 19, of "Besmiere" [?], which is Besmiercie, a village in Čekiškė parish; her parents are Adam and **Rozalia** née Bachanowska. The tree has Marijona Bakanauskaitė, without a source; both first names are kept.
 
+**The parents of Mateusz: not found yet.** These Čekiškė books were read for any Koreywo, in reduced page views, so a faint or odd spelling could have been missed:
+- Baptisms 1782 to 1788 (f. 3002, ap. 5, b. 1), 48 scans: none.
+- Deaths 1775 to 1802 (f. 3002, ap. 5, b. 10), 98 scans: none.
+- Marriages 1796 to 1807, in the yearly books of the diocese (f. 669, ap. 1, b. 72, 78, 92, 259, 1463, 355, 357, 369, 370): none. Not checked: 1801 and May to August 1800. The 1794 book lists no Čekiškė.
+
+**What this suggests:** the Koreywos came to Dokiai from another parish, not long before 1805, when the first of them appears there. The Juszyński family is different: it is in Dokiai from at least 1783. So Mateusz may have moved to his wife's village. This is a guess, not a finding.
+
+**The parents of Magdalena are confirmed.** Mateusz Iwaszkiewicz and Eva Czaplińska married in Čekiškė on 21 November 1805 (f. 669, ap. 1, b. 357, scan 33). Their daughter Magdalena was baptised on 8 or 9 November 1808 (f. 669, ap. 1, b. 590, scan 52). The village is Luczuny in both, which settles the "Luczun" [?] of the 1832 act. By this baptism she was 23, not 19, when she married, unless a younger sister had the same name.
+
 **Searched so far.** Čekiškė baptisms from 18 February 1803 to the end of 1810 (f. 669, ap. 1, b. 590, scans 10 to 70). Four entries name a Kareiva: Georgius, son of Josephus (1805), Rosalia, daughter of Mathaeus (1807), the godmother Eva (1809) and Martinus, son of Mathaeus (1810). Jurgis, son of Mateusz, is not there, so his age at marriage is wrong or he was baptised elsewhere. Also searched: the baptism indexes for 1836 to 1847, and Čekiškė deaths from 1835 to 1848 by the names in the margins. No death of Mateusz, Jurgis or Magdalena was found, so Mateusz died before 1835.
 
 **New source.** A photographed Lithuanian State Historical Archives (LVIA) "Kareivių šeimos genealoginė lentelė", stamped 2010-12-09, was checked against the tree and merged in PR #1. It confirms the marriage of Martynas and Petronėlė (24 October 1833) and their children, the marriage of Jonas and Rozalija (3 February 1874), Adomas and Eleonora Staškauskaitė (about 1910), Vincentas and Mikalina (7 November 1931) and the birth of Algirdas (14 August 1938). The chart gives no villages, parishes or sources.
@@ -177,7 +188,7 @@ This agrees with the death act of Eva of 1840, which names Jerzy first among her
 **Old Style dates.** The 1834 and 1874 acts come from the Russian Empire, so their dates are most likely Julian. The marriage of 3 February 1874 would be 15 February in the Gregorian calendar. The tree keeps the dates as written.
 
 **Next steps.**
-- Archive requests C2, C7, C15, C16 and G1 in [To do: archive requests](#to-do-archive-requests).
+- Archive requests C7, C15 to C19 and G1 in [To do: archive requests](#to-do-archive-requests).
 - Find out who Ieva Kareivienė was, godmother in Dokiai in 1932. No one in the tree has that married name with that first name; she may belong to another branch in the village.
 
 ## 3. Trumpaliai/Trompole and the parish

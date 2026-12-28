@@ -37,7 +37,7 @@ A blank means the tree has no information. People are grouped by generation and 
 
 | Name | Born | Died | Married |
 |---|---|---|---|
-| Jurgis | about 1807 | | Magdalena Ivaškevičiūtė (born about 1813), 21 Feb 1832, Čekiškė |
+| Jurgis | about 1807 | | Magdalena Ivaškevičiūtė (baptised Nov 1808, or born about 1813 by her age at marriage), 21 Feb 1832, Čekiškė |
 | Martynas Mykolas | baptised 12 Nov 1810 | 28 Sep 1894, Dokiai | Petronėlė Kaluškaitė (about 1814 to 20 Dec 1876), 24 Oct 1833, Čekiškė |
 
 Eva's death act of 1840 also names Bartłomiej, Maryanna and Rozalia. They are not in the tree yet; see the last table.
