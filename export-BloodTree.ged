@@ -5915,6 +5915,13 @@
 2 SOUR @S9000000050@
 3 PAGE act No. 23
 2 NOTE From her age, 19, at her marriage on 21 Feb 1832. So she cannot be the mother of Martynas, born about 1809.
+1 CHR
+2 DATE BET 8 NOV 1808 AND 9 NOV 1808
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000052@
+3 PAGE baptism of 8 or 9 Nov 1808
+2 NOTE Daughter of Mathaeus Iwaszkiewicz and Eva Czaplińska, of the village Luczuny. The parents and the village match her marriage act of 1832, but her age there, 19, gives a birth about 1813. Probably her; a younger sister of the same nam
+3 CONC e is possible. The day is hard to read. Old Style.
 1 FAMC @F9000000005@
 1 FAMS @F6000000014526163347@
 1 RFN geni:6000000014526143449
@@ -15240,6 +15247,10 @@
 1 SOUR @S9000000050@
 2 PAGE act No. 23 (father of the bride, "Mateusza")
 1 NOTE Written Mateusz Iwaszkiewicz in the act.
+1 SOUR @S9000000052@
+2 PAGE baptism of Magdalena, Nov 1808 (father)
+1 SOUR @S9000000053@
+2 PAGE marriage of 21 Nov 1805 (groom)
 1 FAMS @F9000000005@
 0 @I9000000011@ INDI
 1 NAME Ieva /Czeplińska/
@@ -15249,6 +15260,10 @@
 1 SOUR @S9000000050@
 2 PAGE act No. 23 (mother of the bride, "Ewy z Czeplińskich")
 1 NOTE Written Ewa in the act. The surname is kept in its Polish form.
+1 SOUR @S9000000052@
+2 PAGE baptism of Magdalena, Nov 1808 (mother, "Czaplińska")
+1 SOUR @S9000000053@
+2 PAGE marriage of 21 Nov 1805 (bride, of the village Luczuny)
 1 FAMS @F9000000005@
 0 @F9000000001@ FAM
 1 HUSB @I9000000001@
@@ -15267,6 +15282,12 @@
 1 CHIL @I6000000014526175430@
 1 NOTE Jurgis is named as their son in his marriage act of 1832. Martynas is placed here as almost certain, see the note on him.
 0 @F9000000005@ FAM
+1 MARR
+2 DATE 21 NOV 1805
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000053@
+3 PAGE marriage of 21 Nov 1805
+2 NOTE He was a bachelor "de Aula Antopol" [?], she a maiden of the village Luczuny. Witnesses: Adam Romanowski and Andrzej Czapliński. Old Style.
 1 HUSB @I9000000010@
 1 WIFE @I9000000011@
 1 CHIL @I6000000014526143449@
@@ -15614,4 +15635,16 @@
 1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/398102
 1 REFN LVIA f. 669, ap. 1, b. 590, scan 69 (leaf 64)
 1 NOTE In Latin. Parents "ex Legitimis et nobillibus Coniugibus: Patre generoso Mathaeo Koreywo, matre Eva Pareygowna [?]". "Omnes de Villa Dakie". The entries are not numbered.
+0 @S9000000052@ SOUR
+1 TITL Čekiškė parish, baptism, 8 or 9 November 1808 (Magdalena Iwaszkiewicz)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/398102
+1 REFN LVIA f. 669, ap. 1, b. 590, scan 52 (left page, facing leaf 49)
+1 NOTE In Latin. Parents: Mathaeus Iwaszkiewicz and Eva Czaplińska, peasants, of the village Luczuny. Godparents: Vincentius Billewicz and Francisca Billewiczowa, of the manor of Čekiškė.
+0 @S9000000053@ SOUR
+1 TITL Čekiškė parish, marriage, 21 November 1805 (Mathaeus Iwaszkiewicz and Eva Czaplińska)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/266608904
+1 REFN LVIA f. 669, ap. 1, 1805, b. 357, scan 33 (left page, facing leaf 25)
+1 NOTE In Latin. The entry does not name the parents of the couple.
 0 TRLR
