@@ -26,7 +26,7 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 **Čekiškė parish** (fonds 669, 1354 and 1671; family in Dokiai village)
 
 - [x] **C1.** Marriage of Martynas Kareiva and Petronėlė Kaluškaitė, 24 October 1833. Found: LVIA f. 669, ap. 1, 1833, b. 724, l. 39v, No. 17. (Lead 2)
-- [ ] **C2.** Baptism of Martynas. It should name Jurgis and Magdalena, or Mateusz and Eva, and settle his father. The book is online (f. 669, ap. 1, b. 590); 21 March 1807 to the end of January 1810 is read, without him. (Lead 2)
+- [ ] **C2.** Baptism of Martynas. It should name Jurgis and Magdalena, or Mateusz and Eva, and settle his father. The book is online (f. 669, ap. 1, b. 590); 18 February 1803 to the end of January 1810 is read (from scan 10), without him. Still to read: 1802 to 17 February 1803, and February 1810 onwards. (Lead 2)
 - [x] **C3.** Baptism of Vincentas, son of Martynas, 1842. Found: LVIA f. 669, ap. 1, 1842, b. 963, l. 155v, No. 130. (Lead 2)
 - [x] **C4.** Baptisms from 1837 to 1840: a Jan, son of **Marcin** Koreywa. None: the yearly indexes list no such child (f. 3002, ap. 5, b. 2, scans 403 to 448). (Lead 7)
 - [ ] **C5.** Other children, or the marriage, of **Maciej** and Petronela Koreywa. If they exist, there were two families. No other child is in the indexes for 1836 to 1847; the marriage, and baptisms before 1836 and after 1847, are not checked. (Lead 7)
@@ -41,7 +41,7 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 - [x] **C14.** Marriage of Jurgis Kareiva and Magdalena Ivaškevičiūtė, 21 February 1832. Found: LVIA f. 669, ap. 1, 1832, b. 701, l. 42, scan 49, No. 23. Names his parents, Mateusz and Eva née Juszyńska. (Lead 2)
 
 - [ ] **C15.** Death of Jurgis Kareiva, after about August 1843, because his daughter was born in May 1844. It may give a patronymic, as the act of Martynas does. Deaths to 1848 are searched by margin names, so start with 1849. (Lead 2)
-- [ ] **C16.** Baptism of Jurgis Kareiva, about 1806 or 1807, because he was 25 in February 1832. (Lead 2)
+- [ ] **C16.** Baptism of Jurgis Kareiva, about 1806 or 1807, because he was 25 in February 1832. (Lead 2) Not found in Čekiškė from February 1803 to January 1810.
 
 **Eleonora's parish, probably Tryškiai** (fond 669, ap. 8)
 
@@ -149,7 +149,7 @@ This agrees with the death act of Eva of 1840, which names Jerzy first among her
 
 **What the 1833 act also says:** the bride is Petronela Kałuszkówna, 19, of "Besmiere" [?], which is Besmiercie, a village in Čekiškė parish; her parents are Adam and **Rozalia** née Bachanowska. The tree has Marijona Bakanauskaitė, without a source; both first names are kept.
 
-**Searched so far.** Čekiškė baptisms from 21 March 1807 to the end of January 1810, the baptism indexes for 1836 to 1847, and Čekiškė deaths from 1835 to 1848 by the names in the margins. No death of Mateusz, Jurgis or Magdalena was found, so Mateusz died before 1835.
+**Searched so far.** Čekiškė baptisms from 18 February 1803 to the end of January 1810 (f. 669, ap. 1, b. 590, from scan 10). Only three entries name a Kareiva: Georgius, son of Josephus (1805), Rosalia, daughter of Mathaeus (1807), and the godmother Eva (1809). Neither Martynas nor Jurgis, son of Mateusz, is there, although their ages at marriage put both births in these years. So the ages are wrong, or they were baptised in another parish. Also searched: the baptism indexes for 1836 to 1847, and Čekiškė deaths from 1835 to 1848 by the names in the margins. No death of Mateusz, Jurgis or Magdalena was found, so Mateusz died before 1835.
 
 **New source.** A photographed Lithuanian State Historical Archives (LVIA) "Kareivių šeimos genealoginė lentelė", stamped 2010-12-09, was checked against the tree and merged in PR #1. It confirms the marriage of Martynas and Petronėlė (24 October 1833) and their children, the marriage of Jonas and Rozalija (3 February 1874), Adomas and Eleonora Staškauskaitė (about 1910), Vincentas and Mikalina (7 November 1931) and the birth of Algirdas (14 August 1938). The chart gives no villages, parishes or sources.
 
