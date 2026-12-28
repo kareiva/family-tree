@@ -3517,6 +3517,7 @@
 1 SOUR @S9000000045@
 2 PAGE act No. 74 (godfather, "Marcin Kareywo", of Piotr, son of Jerzy and Magdalena; probably this man)
 1 NOTE Father, new evidence: Magdalena née Iwaszkiewicz, his mother in the 1833 act, had children in 1836, 1837 and 1844. So Jurgis is more likely his brother and Mateusz his father. The link is not changed. See RESEARCH.md, section 2.
+1 NOTE Jurgis and Magdalena cannot be his parents: they married only on 21 Feb 1832, aged 25 and 19 (S9000000050). The link is kept until it is decided. See RESEARCH.md, section 2.
 1 FAMC @F6000000014526163347@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526175430
@@ -5898,6 +5899,12 @@
 1 SOUR @S9000000047@
 2 PAGE act No. 56 (mother, "z Iwaszkiewiczów")
 1 NOTE She had a child on 9 May 1844, so she is very unlikely to be the mother of Martynas, born about 1809, although the 1833 marriage act names her as such. See RESEARCH.md, section 2.
+1 BIRT
+2 DATE ABT 1813
+2 SOUR @S9000000050@
+3 PAGE act No. 23
+2 NOTE From her age, 19, at her marriage on 21 Feb 1832. So she cannot be the mother of Martynas, born about 1809.
+1 FAMC @F9000000005@
 1 FAMS @F6000000014526163347@
 1 RFN geni:6000000014526143449
 1 CHAN
@@ -5937,6 +5944,14 @@
 3 PAGE act No. 56
 1 NOTE Father of Petras (1836), Ieva (1837) and Petronėlė (1844), with Magdalena née Iwaszkiewicz. A son Antoni (13 Jun 1840, Čekiškė, S9000000048) is probably his too, but the mother's maiden name there is different [?], so he is not added.
 1 NOTE Now doubtful as the father of Martynas and more likely his elder brother: his wife still had a child in 1844, 35 years after Martynas was born. This replaces the note "Now confirmed as the father". See RESEARCH.md, section 2.
+1 BIRT
+2 DATE ABT 1807
+2 SOUR @S9000000050@
+3 PAGE act No. 23
+2 NOTE From his age, 25, at his marriage on 21 Feb 1832.
+1 NOTE Parents settled: his marriage act of 1832 names them as Mateusz and Ewa née Juszyńska, Koreywa, of Dokiai. This replaces the older notes that call them only probable.
+1 NOTE Not the father of Martynas: he was born about 1807 and was a bachelor until 1832, but Martynas was 24 in October 1833. They were most likely brothers. See RESEARCH.md, section 2.
+1 FAMC @F9000000004@
 1 FAMS @F6000000014526163347@
 1 RFN geni:6000000014526163343
 1 CHAN
@@ -14035,6 +14050,12 @@
 1 HUSB @I6000000014526273176@
 1 CHIL @I6000000014526205495@
 0 @F6000000014526163347@ FAM
+1 MARR
+2 DATE 21 FEB 1832
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000050@
+3 PAGE act No. 23
+2 NOTE Married by the vicar, Fr. Antoni Zastarski [?]. Witnesses: Marcin Buczyński [?], Jerzy Jankowski and Adam Węckiewicz [?]. Banns on 2, 7 and 14 February. Date left as written (Old Style).
 1 WIFE @I6000000014526143449@
 1 HUSB @I6000000014526163343@
 1 CHIL @I6000000014526175430@
@@ -15163,6 +15184,55 @@
 2 NOTE Godparents: Wincenty Iwaszkiewicz and Petronela, wife of Marcin Koreywa.
 1 FAMC @F6000000014526163347@
 1 NOTE Written "Petronela" in the act, in Polish.
+0 @I9000000008@ INDI
+1 NAME Motiejus /Kareiva/
+2 GIVN Motiejus
+2 SURN Kareiva
+1 SEX M
+1 SOUR @S9000000050@
+2 PAGE act No. 23 (father of the groom, "Mateusza")
+1 SOUR @S9000000041@
+2 PAGE act No. 2 (late husband of Eva)
+1 NOTE Written Mateusz Koreywa in the acts, and Mathaeus Koreywo in the 1807 baptism of his daughter Rosalia. He died before 2 Jan 1840. See RESEARCH.md, section 2.
+1 FAMS @F9000000004@
+0 @I9000000009@ INDI
+1 NAME Ieva /Juszyńska/
+2 GIVN Ieva
+2 SURN Juszyńska
+1 SEX F
+1 BIRT
+2 DATE ABT 1769
+2 SOUR @S9000000041@
+3 PAGE act No. 2
+2 NOTE From her age, 71, at death.
+1 DEAT
+2 DATE 2 JAN 1840
+2 PLAC Dokiai, Čekiškės parapija
+2 CAUS old age
+2 SOUR @S9000000041@
+3 PAGE act No. 2
+1 SOUR @S9000000050@
+2 PAGE act No. 23 (mother of the groom, "Ewy z Juszyńskich")
+1 NOTE Written Ewa in the acts. The surname is kept in its Polish form.
+1 FAMS @F9000000004@
+0 @I9000000010@ INDI
+1 NAME Motiejus /Ivaškevičius/
+2 GIVN Motiejus
+2 SURN Ivaškevičius
+1 SEX M
+1 SOUR @S9000000050@
+2 PAGE act No. 23 (father of the bride, "Mateusza")
+1 NOTE Written Mateusz Iwaszkiewicz in the act.
+1 FAMS @F9000000005@
+0 @I9000000011@ INDI
+1 NAME Ieva /Czeplińska/
+2 GIVN Ieva
+2 SURN Czeplińska
+1 SEX F
+1 SOUR @S9000000050@
+2 PAGE act No. 23 (mother of the bride, "Ewy z Czeplińskich")
+1 NOTE Written Ewa in the act. The surname is kept in its Polish form.
+1 FAMS @F9000000005@
 0 @F9000000001@ FAM
 1 HUSB @I9000000001@
 1 WIFE @I9000000002@
@@ -15173,6 +15243,14 @@
 0 @F9000000003@ FAM
 1 HUSB @I9000000004@
 1 CHIL @I6000000014526140236@
+0 @F9000000004@ FAM
+1 HUSB @I9000000008@
+1 WIFE @I9000000009@
+1 CHIL @I6000000014526163343@
+0 @F9000000005@ FAM
+1 HUSB @I9000000010@
+1 WIFE @I9000000011@
+1 CHIL @I6000000014526143449@
 0 @S9000000001@ SOUR
 1 TITL Kareivų šeimos genealoginė lentelė (Kareiva family genealogical table)
 1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
@@ -15504,4 +15582,11 @@
 1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/267795656
 1 REFN LVIA f. 3002, ap. 5, b. 2, scans 403 to 448
 1 NOTE In Russian, bound at the back of the baptism book, one index per year, with the father's name as a patronymic. No index for 1835 was found.
+0 @S9000000050@ SOUR
+1 TITL Čekiškė parish, marriage entry No. 23, 21 February 1832 (Jurgis Kareiva and Magdalena Ivaškevičiūtė)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/266695919
+1 REFN LVIA f. 669, ap. 1, 1832, b. 701, l. 42, scan 49 and No. 23
+1 NOTE In Polish. Groom Jerzy Koreywa, bachelor, 25, of the village Dakie; bride Magdalena Iwaszkiewiczówna, maiden, 19, of "Luczun" [?]; both of Čekiškė parish.
+1 NOTE Groom's parents: Mateusz and Ewa z Juszyńskich, Koreywa. Bride's parents: Mateusz and Ewa z Czeplińskich, Iwaszkiewicz. All styled "Pracowici" (peasants). The margin reads "Koreywow" and "Dakie".
 0 TRLR
