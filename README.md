@@ -12,7 +12,7 @@ Last updated: 2026-12-28.
 
 | # | Name | Born | Married | Died |
 |---|---|---|---|---|
-| 1 | **Motiejus** (Mateusz Koreywa) | not known | Eva Juszyńska (about 1769 to 2 Jan 1840), date not known | before 1840 |
+| 1 | **Motiejus** (Mateusz Koreywa) | about 1768 | Eva Juszyńska (about 1769 to 2 Jan 1840), before 1800 | 24 May 1814, Dokiai |
 | 2 | **Martynas Mykolas** | baptised 12 Nov 1810, Čekiškė; about 1809 by his age at marriage | Petronėlė Kaluškaitė, 24 Oct 1833, Čekiškė | 28 Sep 1894, Dokiai |
 | 3 | **Jonas** | 29 Dec 1838 (in doubt), Dokiai | Rozalija Vaičiūnaitė, 3 Feb 1874, Čekiškė | 13 Mar 1892, Dokiai |
 | 4 | **Adomas** | 21 Nov 1888, Dokiai | Eleonora Staškauskaitė, about 1910 | after 1937 |
@@ -21,7 +21,7 @@ Last updated: 2026-12-28.
 | 7 | **Aivaras** | 1960, Kalvarija | Rita Kučinskaitė, date not known | |
 | 8 | **Simonas** and **Grinvydas** | 1983; not recorded | Simonas: Božena Ruselevič, 2016, Vilnius | |
 
-**Motiejus is the father of Martynas by a baptism of 12 November 1810,** which names Mathaeus Koreywo and Eva of Dokiai. Eva's surname there reads Pareygowna [?], not Juszyńska as in the acts of 1807, 1832 and 1840; this is not explained. Eva's death act of 1840 also names a son Marcin, and Martynas's death act of 1894 calls him son of Mateusz [?]. His marriage act of 1833 names Jurgis and Magdalena instead, but they had married just twenty months earlier. See RESEARCH.md, sections 2 and 9.
+**Motiejus is the father of Martynas by a baptism of 12 November 1810,** which names Mathaeus Koreywo and Eva of Dokiai. Eva's surname there reads Pareygowna [?], not Juszyńska as in the acts of 1800, 1807, 1813, 1832 and 1840; this is not explained. Eva's death act of 1840 also names a son Marcin, and Martynas's death act of 1894 calls him son of Mateusz [?]. His marriage act of 1833 names Jurgis and Magdalena instead, but they had married just twenty months earlier. See RESEARCH.md, sections 2 and 9.
 
 ## Everyone born Kareiva, eldest to youngest
 
@@ -31,16 +31,18 @@ A blank means the tree has no information. People are grouped by generation and 
 
 | Name | Born | Died | Married |
 |---|---|---|---|
-| Motiejus (Mateusz) | | before 1840 | Eva Juszyńska (about 1769 to 2 Jan 1840) |
+| Motiejus (Mateusz) | about 1768 | 24 May 1814, Dokiai | Eva Juszyńska (about 1769 to 2 Jan 1840) |
 
 ### Generation 2: children of Motiejus and Eva
 
 | Name | Born | Died | Married |
 |---|---|---|---|
+| Juozas | baptised 16 Jan 1800, Čekiškė | probably before 1840 | |
 | Jurgis | about 1807 | | Magdalena Ivaškevičiūtė (baptised Nov 1808, or born about 1813 by her age at marriage), 21 Feb 1832, Čekiškė |
 | Martynas Mykolas | baptised 12 Nov 1810 | 28 Sep 1894, Dokiai | Petronėlė Kaluškaitė (about 1814 to 20 Dec 1876), 24 Oct 1833, Čekiškė |
+| Baltramiejus | 3 Aug 1813 [?], baptised 8 Aug 1813, Čekiškė | | |
 
-Eva's death act of 1840 also names Bartłomiej, Maryanna and Rozalia. They are not in the tree yet; see the last table.
+Eva's death act of 1840 also names Maryanna and Rozalia. They are not in the tree yet; see the last table.
 
 ### Generation 3: children of Jurgis and Magdalena
 
@@ -112,7 +114,7 @@ These people are in the Čekiškė registers. The first three rows are children 
 
 | Name | Record |
 |---|---|
-| Children of Mateusz and Eva in 1840 | Jerzy, Marcin, Bartłomiej, Maryanna, Rozalia (LVIA f. 3002, ap. 5, b. 11, scan 80, No. 2). Jerzy is Jurgis, and Marcin is almost certainly Martynas; both are in the tree |
+| Children of Mateusz and Eva in 1840 | Jerzy, Marcin, Bartłomiej, Maryanna, Rozalia (LVIA f. 3002, ap. 5, b. 11, scan 80, No. 2). Jerzy is Jurgis, Marcin is almost certainly Martynas, and Bartłomiej is Baltramiejus; all three are in the tree |
 | Rosalia, their daughter | Baptised 14 Sep 1807, Dokiai (f. 669, ap. 1, b. 590, scan 46) |
 | Bartłomiej Kareywa | Witness at the wedding of Martynas, 24 Oct 1833 (f. 669, ap. 1, b. 724, l. 39v, No. 17); probably the son of Mateusz and Eva. Children: Kazimierz (2 Feb 1843), Mateusz (17 Sep 1844) and Maryanna (15 Aug 1846), f. 3002, ap. 5, b. 2, scans 246, 299 and 356 |
 | Antoni Koreywa | Son of Jerzy and Magdalena née Jurksz… [?], born 13 Jun 1840, Čekiškė (f. 3002, ap. 5, b. 2, scan 166, No. 48). Probably a son of Jurgis |
