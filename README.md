@@ -12,7 +12,7 @@ Last updated: 2026-12-28.
 
 | # | Name | Born | Married | Died |
 |---|---|---|---|---|
-| 1 | **Jurgis** (shown as father in the tree, but almost certainly a brother of Martynas) | about 1807 | Magdalena Ivaškevičiūtė, 21 Feb 1832, Čekiškė | not known |
+| 1 | **Motiejus** (Mateusz Koreywa) | not known | Eva Juszyńska (about 1769 to 2 Jan 1840), date not known | before 1840 |
 | 2 | **Martynas Mykolas** | about 1809 | Petronėlė Kaluškaitė, 24 Oct 1833, Čekiškė | 28 Sep 1894, Dokiai |
 | 3 | **Jonas** | 29 Dec 1838 (in doubt), Dokiai | Rozalija Vaičiūnaitė, 3 Feb 1874, Čekiškė | 13 Mar 1892, Dokiai |
 | 4 | **Adomas** | 21 Nov 1888, Dokiai | Eleonora Staškauskaitė, about 1910 | after 1937 |
@@ -21,7 +21,7 @@ Last updated: 2026-12-28.
 | 7 | **Aivaras** | 1960, Kalvarija | Rita Kučinskaitė, date not known | |
 | 8 | **Simonas** and **Grinvydas** | 1983; not recorded | Simonas: Božena Ruselevič, 2016, Vilnius | |
 
-**One step further back:** Mateusz (Motiejus) Koreywa and Eva née Juszyńska (about 1769 to 2 Jan 1840) of Dokiai. They are the parents of Jurgis, by his marriage act of 1832, and almost certainly of Martynas too. See RESEARCH.md, section 2.
+**Motiejus to Martynas is almost certain, not proven.** Motiejus and Eva are the parents of Jurgis by his marriage act of 1832. Martynas was his brother: Eva's death act of 1840 names a son Marcin, and Martynas's own death act of 1894 calls him son of Mateusz [?]. Only his marriage act of 1833 names Jurgis and Magdalena as his parents, and they had married just twenty months earlier. See RESEARCH.md, sections 2 and 9.
 
 ## Everyone born Kareiva, eldest to youngest
 
@@ -31,15 +31,21 @@ A blank means the tree has no information. People are grouped by generation and 
 
 | Name | Born | Died | Married |
 |---|---|---|---|
-| Jurgis | about 1807 | | Magdalena Ivaškevičiūtė (born about 1813), 21 Feb 1832, Čekiškė |
+| Motiejus (Mateusz) | | before 1840 | Eva Juszyńska (about 1769 to 2 Jan 1840) |
 
-### Generation 2: children of Jurgis and Magdalena
-
-Martynas is listed here because the 1833 marriage act says so, but that act is wrong: Jurgis and Magdalena married only in 1832, aged 25 and 19. He was almost certainly a brother of Jurgis.
+### Generation 2: children of Motiejus and Eva
 
 | Name | Born | Died | Married |
 |---|---|---|---|
+| Jurgis | about 1807 | | Magdalena Ivaškevičiūtė (born about 1813), 21 Feb 1832, Čekiškė |
 | Martynas Mykolas | about 1809 | 28 Sep 1894, Dokiai | Petronėlė Kaluškaitė (about 1814 to 20 Dec 1876), 24 Oct 1833, Čekiškė |
+
+Eva's death act of 1840 also names Bartłomiej, Maryanna and Rozalia. They are not in the tree yet; see the last table.
+
+### Generation 3: children of Jurgis and Magdalena
+
+| Name | Born | Died | Married |
+|---|---|---|---|
 | Petras | 29 Jun 1836, Dokiai | | |
 | Ieva | 22 Dec 1837, Čekiškė | | |
 | Petronėlė | 9 May 1844, Dokiai | | |
@@ -100,9 +106,9 @@ Martynas is listed here because the 1833 marriage act says so, but that act is w
 | Martynas | Artūras | | |
 | Olivija Vasara | Simonas and Božena | 2018, Vilnius | |
 
-## Other Kareivas in Dokiai, not linked
+## Other Kareivas in the parish, not in the tree
 
-These people are in the Čekiškė registers for the same village. No record yet says how they are related to the line above, so they are not in the tree.
+These people are in the Čekiškė registers. The first three rows are children of Motiejus and Eva, or probably so. For the others, no record yet says how they are related to the line above.
 
 | Name | Record |
 |---|---|

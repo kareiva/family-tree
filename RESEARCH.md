@@ -9,7 +9,7 @@ Last updated: 2026-12-28.
 | # | Lead | Status | Best next step |
 |---|---|---|---|
 | 1 | Is "Koreiva" the same name as modern "Kareiva"? | **Settled: yes.** The same parents are Карейва in 1877 and Корейва in 1879 to 1888 | None needed |
-| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | **Settled for Jurgis:** he is the son of Mateusz Koreywa and Eva née Juszyńska. Jurgis cannot be the father of Martynas; they were almost certainly brothers | Find the baptism of Martynas, 1802 to 1810 (C2) |
+| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | **Mateusz (Motiejus) Koreywa and Eva née Juszyńska.** Proven as parents of Jurgis, almost certain as parents of Martynas; the tree now shows both | Find the baptism of Martynas, 1802 to 1810 (C2) |
 | 3 | Parish and village for Trumpaliai/Trompole (Aivaras Kareiva, born 1960) | Parish unconfirmed, Puńsk likeliest | Check a gazetteer and the Puńsk registers |
 | 4 | Is Vincentas Lisauskas (born about 1872) from the Lisowski family of Chorążyce? | **Not proven.** The archive's own chart of 2010 does not connect them | A record naming Tomasz Lisowski; see requests U1 to U7 |
 | 5 | Tree data problems (merged generations, one conflicting birth, duplicates) | Listed, not fixed | Review one by one with sources |
@@ -97,7 +97,7 @@ Adomas, baptised as Корейва in 1888, is Kareiva in every Lithuanian act f
 
 ## 2. The end of the Kareiva line
 
-**What the tree has.** The line stops at Martynas Mykolas Kareiva (about 1809 to 1894), whose parents are Jurgis Kareiva and Magdalena Ivaškevičiūtė. No dates are known for them.
+**What the tree has.** The line stops at Mateusz (Motiejus) Koreywa and Eva née Juszyńska (about 1769 to 1840) of Dokiai, the parents of Jurgis and Martynas. Until 28 December 2026 the tree had Martynas as the son of Jurgis and Magdalena Ivaškevičiūtė. The reasons for the change are below.
 
 **Open again: who was Martynas's father?** Four records matter. Earlier versions of this file called the question settled for Jurgis; the 1840 act reopened it.
 
@@ -124,7 +124,7 @@ Adomas, baptised as Корейва in 1888, is Kareiva in every Lithuanian act f
 - Magdalena had a child in 1844. If she were the mother of Martynas, born about 1809, she would have been about 50 or more. So she is very unlikely to be his mother, and Jurgis is more likely his elder brother.
 - An earlier wife of Jurgis was considered. The marriage act of 1832 below rules it out.
 - Petras, Ieva and Petronėlė are added to the tree. Antoni is not, because his mother's maiden name is different.
-- The tree still shows Martynas as the son of Jurgis. That link is now known to be wrong, see below, and should be moved to Mateusz and Eva.
+- The tree showed Martynas as the son of Jurgis. That link was wrong, see below, and is moved to Mateusz and Eva.
 
 **The father of Jurgis is settled: Mateusz Koreywa of Dokiai.** The marriage act of Jurgis is found (f. 669, ap. 1, 1832, b. 701, l. 42, scan 49, No. 23), and the names are clear:
 - 21 February 1832, Čekiškė church. Groom: Jerzy Koreywa, **bachelor, 25**, of Dakie. Bride: Magdalena Iwaszkiewicz, **maiden, 19**, of "Luczun" [?].
