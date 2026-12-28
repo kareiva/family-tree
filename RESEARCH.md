@@ -15,7 +15,7 @@ Last updated: 2026-12-28.
 | 5 | Tree data problems (merged generations, one conflicting birth, duplicates) | Listed, not fixed | Review one by one with sources |
 | 6 | Where was the Staškauskas family of Eleonora (born 1885) from? | One act, probably Tryškiai parish; village not identified | See requests T1 to T3 |
 | 7 | Is the Jan baptised on 29 December 1838 really Jonas, son of Martynas? | His parents are confirmed by three acts; the 1838 act looks like a clerk's mistake, not proven | See request C5 |
-| 8 | Was the family noble? | Open. An official correction of 1858 calls Martynas "Urodzony" (noble-born); all other acts say peasant | See request C13 |
+| 8 | Was the family noble? | Open. The baptisms of 1807, 1810 and 1813 say noble, and so does a correction of 1858; the other acts say peasant. The Koreywo nobility proof of 1837 is for a Trakai family and does not name Dokiai | See request C13 |
 
 ## To do: archive requests
 
@@ -33,17 +33,17 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 - [x] **C6.** Baptism of Adomas, 21 November 1888. Found: LVIA f. 1354, ap. 1, 1888, b. 8, l. 62v, No. 164. Names Jonas and Rozalija Корейва. (Lead 1)
 - [ ] **C7.** Any act naming Ieva Kareivienė, godmother in Dokiai in 1932. (Lead 2)
 - [ ] **C8.** Marriage of Adomas Kareiva and Eleonora Staškauskaitė, about 1910; the parish is not known. (Lead 6)
-- [ ] **C9.** Baptism of Ieva, daughter of Jonas and Rozalija, birth date unknown; alive in 1892 and listed last among the children, so perhaps born about 1890. Kazimieras (1875) and Rozalija (1887) are found: f. 1354, ap. 1, 1875, b. 3, l. 191, No. 17, and f. 669, ap. 9, 1887, b. 65, l. 400, No. 161. (Lead 2)
+- [ ] **C9.** Baptism of Ieva, daughter of Jonas and Rozalija, birth date unknown; alive in 1892 and listed last among the children, so perhaps born about 1890. She is 13 in the parish list of 1904, so born in 1890 or 1891; the baptism itself is still wanted. Kazimieras (1875) and Rozalija (1887) are found: f. 1354, ap. 1, 1875, b. 3, l. 191, No. 17, and f. 669, ap. 9, 1887, b. 65, l. 400, No. 161. (Lead 2)
 - [ ] **C10.** Deaths of Vincentas (born 1879) and Ona (born 1885) before March 1892. Juozas (1841) and Marijona (1846) are found: f. 3002, ap. 5, b. 11, scans 96 and 176. (Lead 2)
 - [x] **C11.** Death of Martynas Koreiva, 28 September 1894. Found: LVIA f. 1354, ap. 1, 1894, b. 9, l. 4, No. 92. Gives a patronymic, not both parents. (Lead 2)
 - [x] **C12.** The source for Jurgis Kareiva and Magdalena Ivaškevičiūtė as parents of Martynas. It is the 1833 marriage act, see C1. (Lead 2)
-- [ ] **C13.** The decree of the Telšiai Consistory of 28 February 1858, No. 1674, and any nobility file for Koreiva/Kareiva of Dokiai or Vilkija volost, about 1830 to 1860. A nobility file may hold a family tree going back to the 1700s. (Lead 8)
+- [ ] **C13.** The decree of the Telšiai Consistory of 28 February 1858, No. 1674, and any nobility file for Koreiva/Kareiva of Dokiai or Vilkija volost, about 1830 to 1860. A nobility file may hold a family tree going back to the 1700s. The Koreywo proof of 1837 (f. 391, ap. 1, b. 1058) is read and does not name this family, see section 8. Still to read: the Koreywo entries in f. 391, ap. 1, [b. 991](https://eais.archyvai.lt/repo-ext/view/335889431) and [b. 1690](https://eais.archyvai.lt/repo-ext/view/848843). (Lead 8)
 - [x] **C14.** Marriage of Jurgis Kareiva and Magdalena Ivaškevičiūtė, 21 February 1832. Found: LVIA f. 669, ap. 1, 1832, b. 701, l. 42, scan 49, No. 23. Names his parents, Mateusz and Eva née Juszyńska. (Lead 2)
 
 - [ ] **C15.** Death of Jurgis Kareiva, after about August 1843, because his daughter was born in May 1844. It may give a patronymic, as the act of Martynas does. Deaths to 1848 are searched by margin names, so start with 1849. (Lead 2)
 - [ ] **C16.** Baptism of Jurgis Kareiva, about 1806 or 1807, because he was 25 in February 1832. (Lead 2) Not found in Čekiškė from February 1803 to January 1810.
 - [ ] **C17.** Marriage of Mateusz Koreywa and Eva Juszyńska, before January 1800, when their son Josephus was baptised. Not found in Čekiškė, 1796 to 1807; not checked: 1801 and May to August 1800. The Latin entries of that time do not name parents, but they give the groom's home parish. (Lead 2)
-- [ ] **C18.** Revision lists (census) of the owner of Dokiai, for 1795, 1811, 1816, 1834, 1850 and 1858. They list men with their fathers, so they are the best chance to name the father of Mateusz. FamilySearch has Kaunas province lists from 1843 on, [catalog 3246183](https://www.familysearch.org/search/catalog/3246183), but needs a login. (Lead 2)
+- [ ] **C18.** Revision lists (census) of the owner of Dokiai, for 1795, 1811, 1816, 1834, 1850 and 1858. They list men with their fathers, so they are the best chance to name the father of Mateusz. FamilySearch has Kaunas province lists from 1843 on, [catalog 3246183](https://www.familysearch.org/search/catalog/3246183), but needs a login. Dokiai was in **Raseiniai** district in the 1810s, and part of it belonged to a **Niemczewski** in 1819, so look under those names. See the search log in section 2. (Lead 2)
 - [ ] **C19.** Baptism of Mateusz, about 1768, because he was 46 in May 1814. Čekiškė has no baptism book on EAIS before 1782. The neighbouring parishes are the next place to look. (Lead 2)
 
 **Eleonora's parish, probably Tryškiai** (fond 669, ap. 8)
@@ -199,6 +199,35 @@ All three acts are in section 9.
 - Archive requests C7, C15 to C19 and G1 in [To do: archive requests](#to-do-archive-requests).
 - Find out who Ieva Kareivienė was, godmother in Dokiai in 1932. No one in the tree has that married name with that first name; she may belong to another branch in the village.
 
+**The Dokiai household of 1904.** The parish list of households (LVIA f. 3002, ap. 5, b. 13, scan 17, [book](https://eais.archyvai.lt/repo-ext/view/267796184), "Дер. Даки"; the year is from the archive's catalogue) has the family living together:
+
+| As written | Age | Who |
+|---|---|---|
+| Казимиръ Ивановичъ Корейво | 29 | Kazimieras, born 1875 |
+| его жена Марцеля | 29 | His wife, Marcijona Paskalskaitė in the tree |
+| Адамъ Корейво | 15 | Adomas, born 1888 |
+| Антонина Корейво | 17 or 19 [?] | Antanina, born 1883, so 20 or 21 by her baptism |
+| Ева | 13 | Ieva, so born in 1890 or 1891 |
+
+- "Их дѣти" (their children) is written before Адамъ and struck out. The three are the brother and sisters of Kazimieras, whose parents both died in 1892.
+- Vincentas (born 1879) and Ona (born 1885) are not in the household. That does not show whether they were dead or had left; see C10.
+
+**Who owned Dokiai.** A list of Čekiškė parish of 10 June 1819, on workers for a road, has "Dakie Niemczewskiego" with 3 souls (f. 3002, ap. 5, b. 22, scan 34, [book](https://eais.archyvai.lt/repo-ext/view/267796616)). So at least part of the village belonged to a Niemczewski. The papers in this book, 1810 to 1824, place the parish in Raseiniai district.
+
+**Search log, 28 December 2026.** Books read for Mateusz's parents, his marriage, or the family in Dokiai. Most were read in reduced page views, so a faint or odd spelling could have been missed.
+
+| What | Where | Result |
+|---|---|---|
+| Šiluva baptisms, 1767 to November 1774 | f. 1575, ap. 1, b. 7; pages missing June 1772 to October 1773 | No Mateusz Koreywo |
+| Čekiškė marriages, September to November 1795 | f. 669, ap. 1, b. 72, scans 35 to 37; no other months survive there | Not found |
+| Čekiškė pre-marriage interviews, January 1840 to October 1842 | f. 3002, ap. 5, b. 7, scans 3 to 39 of 280, [book](https://eais.archyvai.lt/repo-ext/view/267795896) | No Koreywo; Bartłomiej's marriage not found. The rest, to 1865, is not read |
+| Census of 1795 | FamilySearch [catalog 3498960](https://www.familysearch.org/search/catalog/3498960), covers of about 20 of some 170 volumes | Districts on the Vilnius side only; no Raseiniai volume found yet |
+| Nobles of Raseiniai district, 1811 | FamilySearch films [103044822](https://www.familysearch.org/search/film/103044822) and [103044823](https://www.familysearch.org/search/film/103044823) | Čekiškė is not in the list of parishes of either. The first covers Vilkija, Veliuona and Ariogala |
+| Nobles, 1816 | FamilySearch films 106558539, 106481969 and 106481971 (Kaunas district) and 106587126 (Raseiniai district, letter K); one Raseiniai volume, 480a, read only in part | Other Koreywos (Florian, Józef and Tadeusz sons of Adam, Michał son of Józef, Wincenty son of Jakub), none in Dokiai. Mateusz had died in 1814 |
+| Mathias Koreywo, baptised 5 February 1792 | Šiluva, f. 1575, ap. 1, b. 10, frame 392, [gimin.es 1327159](https://gimin.es/lt/irasas/1327159), an AI reading | Not ours: son of Andreas and Agatha, and our Mateusz had a son in January 1800 |
+| Mateusz, son of Aleksander | A Geni profile citing f. 391, ap. 1, b. 1058, p. 120 | Not ours: he is in a will of 1710, see section 8 |
+| Koreywo nobility proof, 1837 | f. 391, ap. 1, b. 1058, scans 196 to 202 | Does not name Dokiai, Mateusz of about 1768, or his sons, see section 8 |
+
 ## 3. Trumpaliai/Trompole and the parish
 
 **Context.** Aivaras Kareiva was born in 1960 in Trumpaliai (Trumpoly), postal code 69270, Kalvarija Municipality.
@@ -350,7 +379,28 @@ A real couple Maciej and Petronela would be expected to have other children, and
 
 **Noble families of the same name nearby.** The index gimin.es has Корейва/Корейво families in "okolicas" (villages of petty nobles) of the neighbouring Vilkija parish, for example a baptism of 19 June 1865 at Užubaliai [?] with noble godparents (LVIA f. 1348, ap. 1, b. 2, act 131, [page image](https://gimin.es/lt/kadras/1348_1_2/0200)). A Bartłomiej Koreiva also appears there in 1871, a peasant of "Валмонтышки" (f. 1348, ap. 1, b. 4, act 19, [page image](https://gimin.es/lt/kadras/1348_1_4/0101)); a Bartłomiej Kareywa was a witness at Martynas's wedding in 1833. No link to our family is shown. These are AI readings that I have not checked against the pages.
 
-**An older sign.** The 1807 baptism of Rosalia calls Mateusz Koreywo and Eva "nobiles", 51 years before the correction. The 1840 act calls Eva and Mateusz "pracowici", peasants. So the family may have lost, or stopped using, noble rank in between.
+**An older sign.** The 1807 baptism of Rosalia calls Mateusz Koreywo and Eva "nobiles", 51 years before the correction. The baptisms of 1810 and 1813 say "nobiles" too. The death act of Mateusz in 1814 calls him "laboriosus", a peasant, and the 1840 act calls Eva and Mateusz "pracowici", peasants. So the family may have lost, or stopped using, noble rank in between.
+
+**The Koreywo nobility proof of 1837.** The Vilnius nobility assembly recorded a "Wywód Familii Urodzonych Koreywów", arms Dębno, on 28 September 1837 (LVIA f. 391, ap. 1, b. 1058, leaves 116 to 120, scans 196 to 202, [book](https://eais.archyvai.lt/repo-ext/view/335889578)). It has six pages of text and a family tree of eight generations.
+
+- **The family:** it starts with Wacław, son of Jerzy, who held Korejwowicze in Trakai district by a deed of 1602. Later branches are in the parishes of Daugai, Pivašiūnai, Nemunaitis and Valkininkai, and in Ashmyany and Braslaw districts. An earlier decree is of 8 December 1798.
+- **The Mateusz in it is not ours.** Mateusz, son of Aleksander, was left money in the will of Samuel Kazimierz Koreywa of 1710. That is more than fifty years before our Mateusz was born. The chart shows no children for him or for his brothers Kazimierz and Aleksander.
+- **Our family is not in it,** in a reading for names and places, not word by word: no Dokiai, no Čekiškė, and no Mateusz, Jurgis, Martynas or Baltramiejus who fits.
+- **What it does not prove.** The chart is not complete: the text names men recognised in 1798, such as Tadeusz, son of Karol, and Onufry, son of Stefan, who are not on it. So a link to this family is neither shown nor ruled out.
+
+The scans below are copies of the EAIS images at reduced size; a mouse pointer is visible on three of them, and the originals are on EAIS:
+
+| Scan | Page |
+|---|---|
+| [196](assets/documents/lvia-391-1-1058-scan-196.jpg) | Leaf 116: title, arms, the applicant |
+| [197](assets/documents/lvia-391-1-1058-scan-197.jpg) | Leaf 116v: deeds of 1640 to 1699 |
+| [198](assets/documents/lvia-391-1-1058-scan-198.jpg) | Leaf 117: the brothers Jan and Krzysztof, and the line of Franciszek |
+| [199](assets/documents/lvia-391-1-1058-scan-199.jpg) | Leaf 117v: Franciszek's sons, Marcjan's line, and Antoni |
+| [200](assets/documents/lvia-391-1-1058-scan-200.jpg) | Leaf 118: Antoni's grandsons, and the Daugai branch |
+| [201](assets/documents/lvia-391-1-1058-scan-201.jpg) | Leaf 118v: the decision and signatures |
+| [202](assets/documents/lvia-391-1-1058-scan-202.jpg) | Leaf 120: the family tree |
+
+![Family tree in the Koreywo nobility proof, 1837](assets/documents/lvia-391-1-1058-scan-202.jpg)
 
 **What speaks against it.** The 1833 marriage act calls the family "Pracowici", and the acts from 1874 on call them peasants of Vilkija volost. So the claim may have failed, may have been dropped, or may concern only one branch.
 
