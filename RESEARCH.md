@@ -9,13 +9,13 @@ Last updated: 2026-12-28.
 | # | Lead | Status | Best next step |
 |---|---|---|---|
 | 1 | Is "Koreiva" the same name as modern "Kareiva"? | **Settled: yes.** The same parents are Карейва in 1877 and Корейва in 1879 to 1888 | None needed |
-| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | **Settled for Jurgis:** he is the son of Mateusz Koreywa and Eva née Juszyńska. Jurgis cannot be the father of Martynas; they were almost certainly brothers | Find the baptism of Martynas, 1802 to 1810 (C2) |
+| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | **Settled for Jurgis:** he is the son of Mateusz Koreywa and Eva née Juszyńska. Jurgis cannot be the father of Martynas; they were almost certainly brothers. A baptism of 12 November 1810 is very probably that of Martynas. See section 10 | Nobility file f. 391, ap. 1, b. 720 (C13), for the generation before Mateusz |
 | 3 | Parish and village for Trumpaliai/Trompole (Aivaras Kareiva, born 1960) | Parish unconfirmed, Puńsk likeliest | Check a gazetteer and the Puńsk registers |
 | 4 | Is Vincentas Lisauskas (born about 1872) from the Lisowski family of Chorążyce? | **Not proven.** The archive's own chart of 2010 does not connect them | A record naming Tomasz Lisowski; see requests U1 to U7 |
 | 5 | Tree data problems (merged generations, one conflicting birth, duplicates) | Listed, not fixed | Review one by one with sources |
 | 6 | Where was the Staškauskas family of Eleonora (born 1885) from? | One act, probably Tryškiai parish; village not identified | See requests T1 to T3 |
 | 7 | Is the Jan baptised on 29 December 1838 really Jonas, son of Martynas? | His parents are confirmed by three acts; the 1838 act looks like a clerk's mistake, not proven | See request C5 |
-| 8 | Was the family noble? | Open. An official correction of 1858 calls Martynas "Urodzony" (noble-born); all other acts say peasant | See request C13 |
+| 8 | Was the family noble? | **Not proven.** Four acts say noble (1807, 1810, 1813, and 1842 as corrected in 1858); the others say peasant, and the family was not found on the noble lists of 1816 and after 1831. See [NOBILITY.md](NOBILITY.md) | See request C13 |
 
 ## To do: archive requests
 
@@ -26,7 +26,7 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 **Čekiškė parish** (fonds 669, 1354 and 1671; family in Dokiai village)
 
 - [x] **C1.** Marriage of Martynas Kareiva and Petronėlė Kaluškaitė, 24 October 1833. Found: LVIA f. 669, ap. 1, 1833, b. 724, l. 39v, No. 17. (Lead 2)
-- [ ] **C2.** Baptism of Martynas. It should name Jurgis and Magdalena, or Mateusz and Eva, and settle his father. The book is online (f. 669, ap. 1, b. 590); 21 March 1807 to the end of January 1810 is read, without him. (Lead 2)
+- [x] **C2.** Baptism of Martynas. Very probably found: Martinus, 12 November 1810, son of Mathaeus Koreywo and Eva, LVIA f. 669, ap. 1, b. 590, scan 69. The mother's surname is written Pareygowna, not Juszyńska; see section 10. (Lead 2)
 - [x] **C3.** Baptism of Vincentas, son of Martynas, 1842. Found: LVIA f. 669, ap. 1, 1842, b. 963, l. 155v, No. 130. (Lead 2)
 - [x] **C4.** Baptisms from 1837 to 1840: a Jan, son of **Marcin** Koreywa. None: the yearly indexes list no such child (f. 3002, ap. 5, b. 2, scans 403 to 448). (Lead 7)
 - [ ] **C5.** Other children, or the marriage, of **Maciej** and Petronela Koreywa. If they exist, there were two families. No other child is in the indexes for 1836 to 1847; the marriage, and baptisms before 1836 and after 1847, are not checked. (Lead 7)
@@ -37,11 +37,11 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 - [ ] **C10.** Deaths of Vincentas (born 1879) and Ona (born 1885) before March 1892. Juozas (1841) and Marijona (1846) are found: f. 3002, ap. 5, b. 11, scans 96 and 176. (Lead 2)
 - [x] **C11.** Death of Martynas Koreiva, 28 September 1894. Found: LVIA f. 1354, ap. 1, 1894, b. 9, l. 4, No. 92. Gives a patronymic, not both parents. (Lead 2)
 - [x] **C12.** The source for Jurgis Kareiva and Magdalena Ivaškevičiūtė as parents of Martynas. It is the 1833 marriage act, see C1. (Lead 2)
-- [ ] **C13.** The decree of the Telšiai Consistory of 28 February 1858, No. 1674, and any nobility file for Koreiva/Kareiva of Dokiai or Vilkija volost, about 1830 to 1860. A nobility file may hold a family tree going back to the 1700s. (Lead 8)
+- [ ] **C13.** The decree of the Telšiai Consistory of 28 February 1858, No. 1674, and any nobility file for Koreiva/Kareiva of Dokiai or Vilkija volost, about 1830 to 1860. A nobility file may hold a family tree going back to the 1700s. Ask first for **f. 391, ap. 1, b. 720** (Корейвы, 1802 to 1869), then b. 303 (1880); neither is scanned. The decree is not in the parish book of orders, f. 3002, ap. 5, b. 26, so ask for the consistory's own case. More requests, N1 to N8, are in [NOBILITY.md](NOBILITY.md). (Lead 8)
 - [x] **C14.** Marriage of Jurgis Kareiva and Magdalena Ivaškevičiūtė, 21 February 1832. Found: LVIA f. 669, ap. 1, 1832, b. 701, l. 42, scan 49, No. 23. Names his parents, Mateusz and Eva née Juszyńska. (Lead 2)
 
 - [ ] **C15.** Death of Jurgis Kareiva, after about August 1843, because his daughter was born in May 1844. It may give a patronymic, as the act of Martynas does. Deaths to 1848 are searched by margin names, so start with 1849. (Lead 2)
-- [ ] **C16.** Baptism of Jurgis Kareiva, about 1806 or 1807, because he was 25 in February 1832. (Lead 2)
+- [ ] **C16.** Baptism of Jurgis Kareiva, about 1806 or 1807, because he was 25 in February 1832. Not in the Čekiškė book for 1802 to July 1815 (b. 590). Try the missing parts listed in section 10, or another parish. (Lead 2)
 
 **Eleonora's parish, probably Tryškiai** (fond 669, ap. 8)
 
@@ -149,7 +149,7 @@ This agrees with the death act of Eva of 1840, which names Jerzy first among her
 
 **What the 1833 act also says:** the bride is Petronela Kałuszkówna, 19, of "Besmiere" [?], which is Besmiercie, a village in Čekiškė parish; her parents are Adam and **Rozalia** née Bachanowska. The tree has Marijona Bakanauskaitė, without a source; both first names are kept.
 
-**Searched so far.** Čekiškė baptisms from 21 March 1807 to the end of January 1810, the baptism indexes for 1836 to 1847, and Čekiškė deaths from 1835 to 1848 by the names in the margins. No death of Mateusz, Jurgis or Magdalena was found, so Mateusz died before 1835.
+**Searched so far.** Čekiškė baptisms from 21 March 1807 to the end of January 1810, the baptism indexes for 1836 to 1847, and Čekiškė deaths from 1835 to 1848 by the names in the margins. No death of Jurgis or Magdalena was found. Mateusz died on 24 May 1814, and more books are now read; see section 10.
 
 **New source.** A photographed Lithuanian State Historical Archives (LVIA) "Kareivių šeimos genealoginė lentelė", stamped 2010-12-09, was checked against the tree and merged in PR #1. It confirms the marriage of Martynas and Petronėlė (24 October 1833) and their children, the marriage of Jonas and Rozalija (3 February 1874), Adomas and Eleonora Staškauskaitė (about 1910), Vincentas and Mikalina (7 November 1931) and the birth of Algirdas (14 August 1938). The chart gives no villages, parishes or sources.
 
@@ -314,19 +314,22 @@ A real couple Maciej and Petronela would be expected to have other children, and
 
 ## 8. Was the family noble?
 
+The full research is in [NOBILITY.md](NOBILITY.md). In short: claimed in several church acts, never proven, and no link to a noble Koreywa family is known.
+
 **What was found.** The 1842 baptism act of Vincentas, son of Martynas (LVIA f. 669, ap. 1, 1842, b. 963, l. 155v, No. 130), was changed years later:
 - "Pracowitych", the usual word for peasants, is struck out.
 - "Urodzonych", a style used for nobles, is written above it.
 - "Michała" is added before "Marcina", so the father becomes Michał Marcin. This explains the name Martynas **Mykolas** in the tree.
 - A Russian note in the margin gives the authority: a decree of the Telšiai Consistory of 28 February 1858, No. 1674.
+- The parish's own copy has "Urodzon[ych]" written above "Pracowitych" too (f. 3002, ap. 5, b. 2, scan 241, No. 130). The acts of his siblings Marijona (1836) and Juozas (1841) were not changed.
 
 **What it may mean.** Someone applied to have the family's status changed in the church books. A likely reason is a claim to noble rank, but no such file has been seen.
 
 **Noble families of the same name nearby.** The index gimin.es has Корейва/Корейво families in "okolicas" (villages of petty nobles) of the neighbouring Vilkija parish, for example a baptism of 19 June 1865 at Užubaliai [?] with noble godparents (LVIA f. 1348, ap. 1, b. 2, act 131, [page image](https://gimin.es/lt/kadras/1348_1_2/0200)). A Bartłomiej Koreiva also appears there in 1871, a peasant of "Валмонтышки" (f. 1348, ap. 1, b. 4, act 19, [page image](https://gimin.es/lt/kadras/1348_1_4/0101)); a Bartłomiej Kareywa was a witness at Martynas's wedding in 1833. No link to our family is shown. These are AI readings that I have not checked against the pages.
 
-**An older sign.** The 1807 baptism of Rosalia calls Mateusz Koreywo and Eva "nobiles", 51 years before the correction. The 1840 act calls Eva and Mateusz "pracowici", peasants. So the family may have lost, or stopped using, noble rank in between.
+**An older sign.** The baptisms of Rosalia (1807), Martinus (1810) and Bartholomaeus (1813) call Mateusz Koreywo and Eva "nobiles", decades before the correction. The same priest called the other Koreywo couple of Dokiai "laboriosi", peasants, in 1805. But the death act of Mateusz (1814) calls him "laboriosus", and the marriage act of Jurgis (1832) and the death act of Eva (1840) call Mateusz and Eva "pracowici", peasants. So the family may have lost, or stopped using, noble rank in between.
 
-**What speaks against it.** The 1833 marriage act calls the family "Pracowici", and the acts from 1874 on call them peasants of Vilkija volost. So the claim may have failed, may have been dropped, or may concern only one branch.
+**What speaks against it.** No Koreywa of Dokiai was found in the noble census of 1816 (Kaunas and Raseiniai counties) or in the list of free people of Kaunas county made after 1831. The 1833 marriage act calls the family "Pracowici", and the acts from 1874 on call them peasants of Vilkija volost. So the claim may have failed, may have been dropped, or may concern only one branch.
 
 **Next steps.**
 - Archive request C13 in [To do: archive requests](#to-do-archive-requests).
@@ -344,7 +347,7 @@ The records behind section 2, oldest first. `[?]` marks a doubtful word, and a s
 
 > Anno Domini 1805. die 16. mensis Martij. Ego Bonaventura Michniewicz Parochus Czekiscensis baptisavi infantem nomine Georgium hodie natum ex Legitimis et Laboriosis Coniugibus Patre Josepho Koreywo, matre Magdalena Rosynkiewiczowna. Cuius Patrini fuere Andreas Towtko [?] et Magdalena Rakiewiczowna. Omnes de Villa Dakie Parochiae Czekiscensis.
 
-**In English:** Jurgis, born the same day, son of the peasant couple Juozas Koreywo and Magdalena Rosynkiewicz, all of Dokiai. This is a **second Kareiva family in the village**. The boy is not the Jurgis who married in 1832, whose parents were Mateusz and Eva.
+**In English:** Jurgis, born the same day, son of the peasant couple Juozas Koreywo and Magdalena Rosynkiewicz, all of Dokiai. This is a **second Kareiva family in the village**. The boy is almost certainly not the Jurgis who married in 1832, whose parents were Mateusz and Eva.
 
 ### 14 September 1807: baptism of Rosalia, daughter of Mathaeus Koreywo
 
@@ -430,3 +433,81 @@ The records behind section 2, oldest first. `[?]` marks a doubtful word, and a s
 | Father of Martynas | Jurgis | Mateusz, if her son Marcin is Martynas | Mateusz [?] |
 
 Jurgis was 25 and a bachelor in February 1832, and Martynas was 24 in October 1833. So Jurgis was his brother, not his father, and Mateusz and Eva are almost certainly his parents. No record yet names Martynas with both parents correctly; his baptism would.
+
+## 10. Mateusz Koreywa and Eva Juszyńska, and earlier generations
+
+**Question.** Who were the parents of Mateusz Koreywa and Eva née Juszyńska of Dokiai, and where did the family come from?
+
+**Answer so far.** Their parents are not found. Four new acts were found: the death of Mateusz and the baptisms of three sons, one of them a Martinus of 1810 who is very probably Martynas. The earliest Koreywo found in Dokiai is Mateusz himself, in January 1800; a noble Koreywa woman lived elsewhere in the parish in 1788.
+
+| Date | Act | What it says | Reference |
+|---|---|---|---|
+| 16 Jan 1800 | Baptism of **Josephus** | Son of "Mathaeo Koreywo" and "Heva Juczynska", of Dakie. Godparents Simon Korsak and Heva Tautkaycie | LVIA f. 669, ap. 1, b. 103, l. 34, scan 40 ([page](https://eais.archyvai.lt/iiif/2/102%2F274151%2F332628%2F266597389%2F272943540%2FPREVIEW_COPY%2F1%2FLVIA_669_1_103_00040.jp2/full/2400,/0/default.jpg)) |
+| 12 Nov 1810 | Baptism of **Martinus** | Son of the "nobillibus" couple, "generoso Mathaeo Koreywo" and "Eva **Pareygowna**", of Dakie. Godparents Carolus Jurewicz and Theressa Woyciulewiczowa [?] | f. 669, ap. 1, b. 590, scan 69, right page ([page](https://eais.archyvai.lt/iiif/2/102%2F274151%2F332628%2F398102%2F273344157%2FPREVIEW_COPY%2F1%2FLVIA_669_1_590_00069.jp2/full/2400,/0/default.jpg)) |
+| 8 Aug 1813 | Baptism of **Bartholomaeus**, born 3 August | Son of the "nobillibus" couple, G. Mathaeus Koreywo and Eva Juszyńska, of Dakie. Godparents G. Martinus Bogdanowicz and Anna Rosynkiewiczowa | f. 669, ap. 1, b. 590, scan 87, left page ([page](https://eais.archyvai.lt/iiif/2/102%2F274151%2F332628%2F398102%2F273344157%2FPREVIEW_COPY%2F1%2FLVIA_669_1_590_00087.jp2/full/2400,/0/default.jpg)) |
+| 24 May 1814 | Death of **Mateusz** | "Laboriosus Mathaeus Koreywo Maritus Evae", aged 46, of Dakie, "morte inopinata" (a sudden death). Buried in the parish cemetery | f. 669, ap. 1, 1814, b. 433, l. 33, scan 43 ([page](https://eais.archyvai.lt/iiif/2/102%2F274151%2F332628%2F266685765%2F273236684%2FPREVIEW_COPY%2F1%2FLVIA_669_1_433_00043.jp2/full/2400,/0/default.jpg)) |
+
+These acts have no numbers. Mateusz was born about 1768 by his age at death, and Eva about 1769 by hers.
+
+**Is the Martinus of 1810 our Martynas?** Very probably.
+- *For it:* the father, the village and the wife's first name fit. Eva's act of 1840 names a son Marcin. He is the only Martinus Koreywo in the baptisms read from 1802 to July 1815.
+- *Against it:* the mother is "Pareygowna", and that word is clear. He would be 22 in October 1833, not 24, and 83 in 1894, not 90.
+- *The likely explanation:* a slip by the priest. The mother is Juszyńska before it (1800, 1807) and after it (1813, 1832, 1840), so this was not a second wife. Pareyga was a real surname in Dokiai: an Eva Pareygaycie was godmother there in November 1784 (f. 3002, ap. 5, b. 1, l. 22, scan 20). This is an inference; no act corrects the name.
+
+**Children of Mateusz and Eva.** Josephus (1800), Rosalia (1807), Martinus (1810) and Bartholomaeus (1813) are baptised in the books. Josephus is not among the children of 1840, so he had probably died; his death was not found. The baptisms of **Jerzy** and **Maryanna** were not found.
+
+**The baptism of Jerzy is a real gap.** He was 25 in February 1832, so born about 1806 or 1807. All of 1802 to July 1815 is now read, and the only Georgius Koreywo is the son of Josephus and Magdalena (16 March 1805, section 9). Either Jerzy was older than he said and born in a missing part, or he was baptised elsewhere, or his act was missed. A wrong father's name in 1805 is possible too, but nothing supports it, and the mother is different as well.
+
+**Józef Koreywo, the other family in Dokiai.** He was probably a close relative of Mateusz, perhaps a brother. No act says so. The signs:
+- Same rare surname, same small village, and neither man is found in Dokiai before 1800.
+- Both are tied to the Rosynkiewicz family. Józef's wife was née Rosynkiewicz. Josephus Rosynkiewicz was godfather to Mateusz's daughter in 1807, Anna Rosynkiewiczowa was godmother to his son in 1813, and Eva Koreywowa was godmother to a Rosynkiewicz child in 1809.
+- Mateusz named his son of 1800 Josephus.
+- The marriage of Józef and Magdalena was not found in Čekiškė, although the marriages of 1802 to 1806 are read.
+
+**Mateusz as godfather.** On 25 July 1802 "Mathias Koyrewo" of Dakie was godfather to Adam Mazalewski (b. 590, scan 7). This is probably Mateusz.
+
+**Where did the Koreywas come from?** Not known. No Koreywo is found in Dokiai before 1800, so Mateusz may have come to the village in the 1790s, perhaps when he married. This is an inference from silence. But the name was in the parish, among nobles:
+- **26 February 1788, Kruwondy (Krūvandai):** baptism of Mathias Benedictus, son of the noble Antonius Rybydzki and Catharina **Koreywowna** (f. 3002, ap. 5, b. 1, l. 49, scan 47). Her age is not given. She could be a relative of Mateusz, but nothing links them.
+- **4 April 1783, Kruwondy:** death of Antonius "Boreywo" or "Koreywo" [?], about 20 (f. 3002, ap. 5, b. 10, scan 39). The first letter is not clear and looks more like a B.
+- **9 September 1806, Laterwiszki:** the "generosa" Francisca Koreywowa is a godmother (f. 669, ap. 1, b. 590, scan 38).
+
+Eva was buried by the chapel at Kruwondy in 1840, but so were many people from other villages, so that is not a link.
+
+**The Juszyński family of Dokiai.** Eva's surname was already in the village in 1778. Three couples are old enough to look at. None is named as her parents:
+
+| Couple | Seen | Could they be Eva's parents? |
+|---|---|---|
+| Mathaeus and Anna Towkiewiczowna [?] | Son Andreas died 1778; daughter Agata baptised 23 Oct 1785 (b. 1, scan 30) | The best fit. An Anna Juszyńska, widow, of Dakie, died on 21 May 1813 aged 69 (f. 669, ap. 1, b. 421, l. 44v, scan 54), so she was born about 1744. That she is this Anna is not proven |
+| Joannes and Barbara | Children 1783 and 1786; a Barbara Juszyńska died 21 Dec 1794 aged 44 (f. 3002, ap. 5, b. 10, scan 84) | Unlikely: she would have been about 19 |
+| Georgius and Elisabeth Goyzewska | Children 1786 to 1795; a Georgius died 7 Jul 1795 aged 60 (b. 10, scan 85) | Possible by his age, but their known children are much younger |
+
+**A namesake to avoid.** An Eva Juszyńska of Dakie, 35, died on 19 January 1800 (f. 3002, ap. 5, b. 10, l. 90, scan 90), three days after the baptism of Josephus. She was probably the wife of Michael Juszyński: his wife in 1795 was Heva, and he married again as a widower on 13 February 1800 (f. 669, ap. 1, b. 92, l. 256, scan 318). Our Eva lived until 1840.
+
+**Noble or peasant?** The acts disagree. The baptisms of 1807, 1810 and 1813 call the couple noble. The death act of Mateusz in 1814, only nine months after the last of them, calls him "laboriosus", a peasant. The act of 1800 gives no rank. So "nobiles" is not one clerk's single slip, but it is not proof of rank either. Józef is "laboriosus" in 1805. See section 8.
+
+**The parents of Magdalena Iwaszkiewicz,** wife of Jurgis, are also found. Mathaeus Iwaszkiewicz, bachelor, of Antopol manor, married Eva Czaplińska, maiden, of the village **Luczuny**, on 21 November 1805 in Čekiškė; witnesses Adam Romanowski and Andreas Czapliński (f. 669, ap. 1, b. 357, l. 24v, scan 33, [page](https://eais.archyvai.lt/iiif/2/102%2F274151%2F332628%2F266608904%2F273182214%2FPREVIEW_COPY%2F1%2FLVIA_669_1_357_00033.jp2/full/2400,/0/default.jpg)). The names match the act of 1832, and "Luczun" [?] there is this village. An Eva, daughter of Casimirus Czepliński and Marciana Peczulowna [?], was baptised in Luczuny on 27 March 1786 (f. 3002, ap. 5, b. 1, scan 34). She may be the bride; not proven.
+
+**What was searched.** Only Čekiškė parish. The pages were read once by eye, so an entry may have been missed.
+
+| Books | Read | Koreywo found |
+|---|---|---|
+| Baptisms, f. 3002, ap. 5, b. 1 | July 1782 to February 1788, whole book | Catharina, 1788, as a mother |
+| Baptisms, f. 669, ap. 1, b. 69, 70, 77, 79, 80, 103, 104 | 1795 to April 1798; September 1798 to April 1799; January 1800 to April 1801 | Josephus 1800 |
+| Baptisms, f. 669, ap. 1, b. 590 | January 1802 to July 1815, with the part already read before | See above |
+| Marriages, f. 669, ap. 1, b. 72, 78, 92 | September 1795 to April 1798; September to November 1798; September 1799 to February 1801 | None |
+| Marriages, f. 669, ap. 1, b. 259, 1463, 355, 357, 369, 370 | 1802 to 16 July 1807 | None |
+| Deaths, f. 3002, ap. 5, b. 10 | November 1774 to December 1802; some pages are faded | None certain; see 1783 above |
+| Deaths, f. 669, ap. 1, b. 421, 433 | 1813 to 23 December, and all of 1814 | Mateusz 1814 |
+
+**Gaps.** The marriage of Mateusz and Eva was not found. It was before 1800. These parts are missing or not found on EAIS:
+- Čekiškė marriages before September 1795, from May to August 1798, and from January to August 1799. The lists of parishes in the books for 1794 and 1799 do not have Čekiškė.
+- Čekiškė marriages from March to December 1801.
+- Čekiškė baptisms before July 1782, from March 1788 to the end of 1794, from May to August 1798, from May to December 1799, and from May to December 1801.
+
+Mateusz and Eva were born about 1768 and 1769, before the oldest baptism book. So their own baptisms cannot be found in Čekiškė on EAIS, and there is no hard lead further back.
+
+**Next steps.**
+- Ask LVIA if any Čekiškė marriages of 1788 to 1795 and 1799, or baptisms before 1782, survive. The marriage acts of the 1790s name no parents, so they would help only with the place and date.
+- Look for the marriage of Antonius Rybydzki and Catharina Koreywowna, before 1788, and for Koreywo in the neighbouring parishes, first Vilkija, before 1800.
+- The nobility file f. 391, ap. 1, b. 720 (request C13) is the best hope for the generation before Mateusz.
+- Search the Čekiškė deaths of 1803 to 1812 and 1815 to 1834 for Josephus, for Józef Koreywo and for older relatives.
