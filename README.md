@@ -74,7 +74,7 @@ Eva's death act of 1840 also names Maryanna and Rozalia. They are not in the tre
 | Ona | 13 Nov 1885, Dokiai | | |
 | Rozalija | 1 Nov 1887, Dokiai | 8 Dec 1887, Dokiai | |
 | Adomas | 21 Nov 1888, Dokiai | after Sep 1937 | Eleonora Staškauskaitė (14 Oct 1885 to 29 Sep 1937), about 1910 |
-| Ieva | not known, before Feb 1892 | | |
+| Ieva | 1890 or 1891, by her age of 13 in 1904 | after 1904 | |
 
 ### Generation 5: children of Adomas and Eleonora
 

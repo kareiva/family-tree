@@ -1341,6 +1341,12 @@
 2 SURN Kareiva
 2 _MARNM Kareiva
 1 SEX M
+1 RESI
+2 DATE 1904
+2 PLAC Dokiai, Čekiškės parapija
+2 NOTE In the parish list of households, as Адамъ Корейво, aged 15.
+2 SOUR @S9000000057@
+3 PAGE scan 17, village of Даки
 1 BIRT
 2 DATE 21 NOV 1888
 2 PLAC Dokiai, Čekiškės parapija
@@ -2280,6 +2286,12 @@
 2 SURN Kareiva
 2 _MARNM Kareiva
 1 SEX M
+1 RESI
+2 DATE 1904
+2 PLAC Dokiai, Čekiškės parapija
+2 NOTE In the parish list of households, as Казимиръ Ивановичъ Корейво, aged 29.
+2 SOUR @S9000000057@
+3 PAGE scan 17, village of Даки
 1 BIRT
 2 DATE 1 FEB 1875
 2 PLAC Dokiai, Čekiškės parapija
@@ -2371,6 +2383,12 @@
 2 SURN Kareivaitė
 2 _MARNM Pocienė
 1 SEX F
+1 RESI
+2 DATE 1904
+2 PLAC Dokiai, Čekiškės parapija
+2 NOTE In the parish list of households, as Антонина Корейво, aged 17 or 19 [?].
+2 SOUR @S9000000057@
+3 PAGE scan 17, village of Даки
 1 BIRT
 2 DATE 14 JUN 1883
 2 PLAC Dokiai, Čekiškės parapija
@@ -2530,6 +2548,18 @@
 2 GIVN Ieva
 2 SURN Kareivaitė
 1 SEX F
+1 BIRT
+2 DATE BET 1890 AND 1891
+2 PLAC Dokiai, Čekiškės parapija
+2 NOTE Estimated from her age of 13 in the parish list of 1904. The place is taken from the family's home; no baptism has been found.
+2 SOUR @S9000000057@
+3 PAGE scan 17, village of Даки
+1 RESI
+2 DATE 1904
+2 PLAC Dokiai, Čekiškės parapija
+2 NOTE In the parish list of households, as Ева, aged 13.
+2 SOUR @S9000000057@
+3 PAGE scan 17, village of Даки
 1 SOUR @S9000000030@
 2 PAGE act No. 29 (child, alive at the mother's death)
 1 SOUR @S9000000031@
@@ -15134,6 +15164,12 @@
 2 SURN Paskalskaitė
 2 _MARNM Kareivienė
 1 SEX F
+1 RESI
+2 DATE 1904
+2 PLAC Dokiai, Čekiškės parapija
+2 NOTE In the parish list of households, as Марцеля, wife of Казимиръ, aged 29.
+2 SOUR @S9000000057@
+3 PAGE scan 17, village of Даки
 1 FAMS @F9000000002@
 1 SOUR @S9000000019@
 2 PAGE act No. 72 (surviving wife, "Марціанну изъ Паскальскихъ")
@@ -15727,4 +15763,11 @@
 1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/266685765
 1 REFN LVIA f. 669, ap. 1, 1814, b. 433, l. 33, scan 43
 1 NOTE In Latin. "Laboriosus Mathaeus Koreywo Maritus Evae, aetatis suae 46 annorum, morte inopinata, de Villa Dakie". The entries are not numbered.
+0 @S9000000057@ SOUR
+1 TITL Čekiškė parish, list of parishioners by household, 1904 (village of Dokiai)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/267796184
+1 REFN LVIA f. 3002, ap. 5, b. 13, scan 17
+1 NOTE In Russian, "Дер. Даки". The year is from the archive's catalogue. Household: Казимиръ Ивановичъ Корейво 29, his wife Марцеля 29, Адамъ Корейво 15, Антонина Корейво 17 or 19 [?], Ева 13.
+1 NOTE "Their children" is written before Адамъ and struck out: he, Антонина and Ева are the brother and sisters of Казимиръ.
 0 TRLR
