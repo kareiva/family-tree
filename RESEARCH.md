@@ -9,7 +9,7 @@ Last updated: 2026-12-28.
 | # | Lead | Status | Best next step |
 |---|---|---|---|
 | 1 | Is "Koreiva" the same name as modern "Kareiva"? | **Settled: yes.** The same parents are Карейва in 1877 and Корейва in 1879 to 1888 | None needed |
-| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | **Mateusz (Motiejus) Koreywa and Eva née Juszyńska.** Proven as parents of Jurgis, almost certain as parents of Martynas; the tree now shows both | Find the baptism of Martynas, 1802 to 1810 (C2) |
+| 2 | Where was the Kareiva line before Martynas Mykolas Kareiva (about 1809 to 1894)? | **Mateusz (Motiejus) Koreywa and Eva née Juszyńska of Dokiai.** His baptism of 12 November 1810 names Mateusz as the father. Only the mother's surname differs there | Find anything earlier on Mateusz and Eva (C17) |
 | 3 | Parish and village for Trumpaliai/Trompole (Aivaras Kareiva, born 1960) | Parish unconfirmed, Puńsk likeliest | Check a gazetteer and the Puńsk registers |
 | 4 | Is Vincentas Lisauskas (born about 1872) from the Lisowski family of Chorążyce? | **Not proven.** The archive's own chart of 2010 does not connect them | A record naming Tomasz Lisowski; see requests U1 to U7 |
 | 5 | Tree data problems (merged generations, one conflicting birth, duplicates) | Listed, not fixed | Review one by one with sources |
@@ -26,7 +26,7 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 **Čekiškė parish** (fonds 669, 1354 and 1671; family in Dokiai village)
 
 - [x] **C1.** Marriage of Martynas Kareiva and Petronėlė Kaluškaitė, 24 October 1833. Found: LVIA f. 669, ap. 1, 1833, b. 724, l. 39v, No. 17. (Lead 2)
-- [ ] **C2.** Baptism of Martynas. It should name Jurgis and Magdalena, or Mateusz and Eva, and settle his father. The book is online (f. 669, ap. 1, b. 590); 18 February 1803 to the end of January 1810 is read (from scan 10), without him. Still to read: 1802 to 17 February 1803, and February 1810 onwards. (Lead 2)
+- [x] **C2.** Baptism of Martynas. Found: 12 November 1810, LVIA f. 669, ap. 1, b. 590, scan 69 (leaf 64). Father Mathaeus Koreywo, mother Eva Pareygowna [?], of Dakie. (Lead 2)
 - [x] **C3.** Baptism of Vincentas, son of Martynas, 1842. Found: LVIA f. 669, ap. 1, 1842, b. 963, l. 155v, No. 130. (Lead 2)
 - [x] **C4.** Baptisms from 1837 to 1840: a Jan, son of **Marcin** Koreywa. None: the yearly indexes list no such child (f. 3002, ap. 5, b. 2, scans 403 to 448). (Lead 7)
 - [ ] **C5.** Other children, or the marriage, of **Maciej** and Petronela Koreywa. If they exist, there were two families. No other child is in the indexes for 1836 to 1847; the marriage, and baptisms before 1836 and after 1847, are not checked. (Lead 7)
@@ -42,6 +42,7 @@ Everything to ask the Lithuanian State Historical Archives (LVIA) for, in one pl
 
 - [ ] **C15.** Death of Jurgis Kareiva, after about August 1843, because his daughter was born in May 1844. It may give a patronymic, as the act of Martynas does. Deaths to 1848 are searched by margin names, so start with 1849. (Lead 2)
 - [ ] **C16.** Baptism of Jurgis Kareiva, about 1806 or 1807, because he was 25 in February 1832. (Lead 2) Not found in Čekiškė from February 1803 to January 1810.
+- [ ] **C17.** Marriage of Mateusz Koreywa and Eva Juszyńska, before about 1807, and the revision lists (census) of the owner of Dokiai for 1811, 1816, 1834, 1850 and 1858, which list men with their fathers. FamilySearch has Kaunas province lists from 1843 on, [catalog 3246183](https://www.familysearch.org/search/catalog/3246183), but needs a login. (Lead 2)
 
 **Eleonora's parish, probably Tryškiai** (fond 669, ap. 8)
 
@@ -126,6 +127,12 @@ Adomas, baptised as Корейва in 1888, is Kareiva in every Lithuanian act f
 - Petras, Ieva and Petronėlė are added to the tree. Antoni is not, because his mother's maiden name is different.
 - The tree showed Martynas as the son of Jurgis. That link was wrong, see below, and is moved to Mateusz and Eva.
 
+**The baptism of Martynas is found, and his father is Mateusz.** 12 November 1810, Čekiškė (f. 669, ap. 1, b. 590, scan 69; transcribed in section 9): Martinus, son of the noble couple "generoso Mathaeo Koreywo" and Eva, all of Dakie.
+- **What fits:** the first name, the father, the mother's first name, the village, and the patronymic in the 1894 act. From February 1803 to the end of 1810 it is the only Kareiva baptism of a Martynas in the parish.
+- **What does not fit, 1: the mother's surname.** It reads "Pareygowna" [?]. In 1807, 1832 and 1840 the wife of Mateusz is Eva née Juszyńska. Since she was his wife in 1807 and his widow in 1840, a slip by the priest is the simplest explanation, but it is not proven.
+- **What does not fit, 2: his age.** He would have been 22, not 24, when he married in October 1833, and 83, not 90, when he died.
+- **Result:** Mateusz as the father of Martynas now rests on a baptism, not only on inference.
+
 **The father of Jurgis is settled: Mateusz Koreywa of Dokiai.** The marriage act of Jurgis is found (f. 669, ap. 1, 1832, b. 701, l. 42, scan 49, No. 23), and the names are clear:
 - 21 February 1832, Čekiškė church. Groom: Jerzy Koreywa, **bachelor, 25**, of Dakie. Bride: Magdalena Iwaszkiewicz, **maiden, 19**, of "Luczun" [?].
 - His parents: "Pracowitych **Mateusza i Ewy z Juszyńskich Koreywów**".
@@ -136,7 +143,7 @@ This agrees with the death act of Eva of 1840, which names Jerzy first among her
 **What this means for Martynas.** Jurgis was born about 1807 and Magdalena about 1813. Martynas was 24 in October 1833. So neither can be his parent, and the marriage act of 1833 is wrong about his parents: it names a couple married only twenty months before. An earlier wife of Jurgis is ruled out too, because he was a bachelor in 1832.
 - **Mateusz and Eva are almost certainly the parents of Martynas:** the 1840 act names a son Marcin, and the 1894 act calls Martynas son of Mateusz.
 - It is not known why the 1833 act names Jurgis and Magdalena. Perhaps they stood in for the parents, or the clerk copied the wrong names.
-- Still missing: an act that names Martynas and both his parents correctly, best of all his baptism (C2).
+- His baptism is now found, see above.
 - By the ages in the acts Jurgis (25 in February 1832) was about two years older than Martynas (24 in October 1833). The age of 90 in 1894 would make Martynas older, but ages at death are rough.
 
 **Marriage books on EAIS.** The parish archive (f. 3002, ap. 5) has no marriage book before 1917, and f. 1354 begins in 1849. The marriages before that are in the yearly books of the Telšiai diocese, f. 669, ap. 1, one book a year from 1794, sorted by parish, with a list of parishes at the front.
@@ -149,7 +156,7 @@ This agrees with the death act of Eva of 1840, which names Jerzy first among her
 
 **What the 1833 act also says:** the bride is Petronela Kałuszkówna, 19, of "Besmiere" [?], which is Besmiercie, a village in Čekiškė parish; her parents are Adam and **Rozalia** née Bachanowska. The tree has Marijona Bakanauskaitė, without a source; both first names are kept.
 
-**Searched so far.** Čekiškė baptisms from 18 February 1803 to the end of January 1810 (f. 669, ap. 1, b. 590, from scan 10). Only three entries name a Kareiva: Georgius, son of Josephus (1805), Rosalia, daughter of Mathaeus (1807), and the godmother Eva (1809). Neither Martynas nor Jurgis, son of Mateusz, is there, although their ages at marriage put both births in these years. So the ages are wrong, or they were baptised in another parish. Also searched: the baptism indexes for 1836 to 1847, and Čekiškė deaths from 1835 to 1848 by the names in the margins. No death of Mateusz, Jurgis or Magdalena was found, so Mateusz died before 1835.
+**Searched so far.** Čekiškė baptisms from 18 February 1803 to the end of 1810 (f. 669, ap. 1, b. 590, scans 10 to 70). Four entries name a Kareiva: Georgius, son of Josephus (1805), Rosalia, daughter of Mathaeus (1807), the godmother Eva (1809) and Martinus, son of Mathaeus (1810). Jurgis, son of Mateusz, is not there, so his age at marriage is wrong or he was baptised elsewhere. Also searched: the baptism indexes for 1836 to 1847, and Čekiškė deaths from 1835 to 1848 by the names in the margins. No death of Mateusz, Jurgis or Magdalena was found, so Mateusz died before 1835.
 
 **New source.** A photographed Lithuanian State Historical Archives (LVIA) "Kareivių šeimos genealoginė lentelė", stamped 2010-12-09, was checked against the tree and merged in PR #1. It confirms the marriage of Martynas and Petronėlė (24 October 1833) and their children, the marriage of Jonas and Rozalija (3 February 1874), Adomas and Eleonora Staškauskaitė (about 1910), Vincentas and Mikalina (7 November 1931) and the birth of Algirdas (14 August 1938). The chart gives no villages, parishes or sources.
 
@@ -368,6 +375,17 @@ The records behind section 2, oldest first. `[?]` marks a doubtful word, and a s
 
 **In English:** Eva Koreywowa of Dokiai is godmother to Simonas Rosynkiewicz. She is probably the wife of Mateusz.
 
+### 12 November 1810: baptism of Martynas, son of Mathaeus Koreywo
+
+- **Source:** LVIA f. 669, ap. 1, b. 590, scan 69, right page (leaf 64)
+- **See it:** [page](https://eais.archyvai.lt/iiif/2/102%2F274151%2F332628%2F398102%2F273344157%2FPREVIEW_COPY%2F1%2FLVIA_669_1_590_00069.jp2/full/2400,/0/default.jpg), [book](https://eais.archyvai.lt/repo-ext/view/398102)
+
+**Latin:**
+
+> Anno Domini 1810 die 12. mensis Novembris. Ego Bonaventura Michniewicz Parochus Czekiscensis baptisavi infantem nomine Martinum ex Legitimis et nobillibus Coniugibus: Patre generoso Mathaeo Koreywo, matre Eva Pareygowna [?]. Cuius Patrini fuere Carolus Jurewicz, et Theressa Woy[?]wiczowa. Omnes de Villa Dakie Parochiae Czekiscensis.
+
+**In English:** Martynas, son of the **noble** couple **Mateusz Koreywo** and Eva Pareygowna [?], all of Dokiai. Eva's surname differs from Juszyńska in the other acts.
+
 ### 21 February 1832: marriage of Jurgis and Magdalena
 
 - **Source:** LVIA f. 669, ap. 1, 1832, b. 701, l. 42, scan 49, No. 23
@@ -425,8 +443,8 @@ The records behind section 2, oldest first. `[?]` marks a doubtful word, and a s
 
 ### What they show together
 
-| | 1833 marriage | 1840 death of Eva | 1894 death |
-|---|---|---|---|
-| Father of Martynas | Jurgis | Mateusz, if her son Marcin is Martynas | Mateusz [?] |
+| | 1810 baptism | 1833 marriage | 1840 death of Eva | 1894 death |
+|---|---|---|---|---|
+| Father of Martynas | **Mateusz** | Jurgis | Mateusz, if her son Marcin is Martynas | Mateusz [?] |
 
-Jurgis was 25 and a bachelor in February 1832, and Martynas was 24 in October 1833. So Jurgis was his brother, not his father, and Mateusz and Eva are almost certainly his parents. No record yet names Martynas with both parents correctly; his baptism would.
+Jurgis was 25 and a bachelor in February 1832, and Martynas was 24 in October 1833. So Jurgis was his brother, not his father, and three of the four records point to Mateusz. The baptism names him directly. Only the surname of the mother there, Pareygowna [?] instead of Juszyńska, is unexplained.

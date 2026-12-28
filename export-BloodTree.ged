@@ -3474,6 +3474,13 @@
 1 SEX M
 1 BIRT
 2 DATE ABT 1809
+2 NOTE From his age, 24, at his marriage in October 1833. If the baptism of 12 Nov 1810 is his, he was born in November 1810 and was 22. The date is left unchanged.
+1 CHR
+2 DATE 12 NOV 1810
+2 PLAC Čekiškės bažnyčia
+2 SOUR @S9000000051@
+3 PAGE baptism of 12 Nov 1810
+2 NOTE Martinus, son of "generoso Mathaeo Koreywo" and Eva, all of Dokiai. Baptised by the parish priest, Fr. Bonaventura Michniewicz. Godparents: Carolus Jurewicz and Theresa Woy[?]wiczowa. The date is Old Style.
 1 DEAT
 2 DATE 28 SEP 1894
 2 PLAC Dokiai, Čekiškės parapija
@@ -3520,6 +3527,8 @@
 1 NOTE Jurgis and Magdalena cannot be his parents: they married only on 21 Feb 1832, aged 25 and 19 (S9000000050). The link is kept until it is decided. See RESEARCH.md, section 2.
 1 NOTE Parents changed on 28 Dec 2026 from Jurgis and Magdalena to Mateusz (Motiejus) and Eva née Juszyńska. Almost certain, not proven: the 1840 act names a son Marcin, the 1894 act calls him son of Mateusz [?], and Jurgis and Magdalena ma
 2 CONC rried only in 1832. His baptism is not found. This replaces the older notes about his father. See RESEARCH.md, sections 2 and 9.
+1 NOTE Baptism found: 12 Nov 1810 (S9000000051), father Mathaeus Koreywo, mother Eva. It confirms Mateusz as his father. The mother's surname reads Pareygowna [?], not Juszyńska, see RESEARCH.md, section 2. This replaces the words "His bapt
+2 CONC ism is not found" in the note above.
 1 FAMC @F9000000004@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526175430
@@ -15197,6 +15206,8 @@
 1 NOTE Written Mateusz Koreywa in the acts, and Mathaeus Koreywo in the 1807 baptism of his daughter Rosalia. He died before 2 Jan 1840. See RESEARCH.md, section 2.
 1 SOUR @S9000000032@
 2 PAGE act No. 92 (father of the deceased, by patronymic "Матеушевъ" [?])
+1 SOUR @S9000000051@
+2 PAGE baptism of 12 Nov 1810 (father of Martinus, "generoso Mathaeo Koreywo")
 1 FAMS @F9000000004@
 0 @I9000000009@ INDI
 1 NAME Ieva /Juszyńska/
@@ -15217,6 +15228,9 @@
 1 SOUR @S9000000050@
 2 PAGE act No. 23 (mother of the groom, "Ewy z Juszyńskich")
 1 NOTE Written Ewa in the acts. The surname is kept in its Polish form.
+1 SOUR @S9000000051@
+2 PAGE baptism of 12 Nov 1810 (mother of Martinus, "Eva Pareygowna" [?])
+1 NOTE Her surname is Juszyńska in the acts of 1807, 1832 and 1840, but reads Pareygowna [?] in the 1810 baptism of Martynas. Not explained.
 1 FAMS @F9000000004@
 0 @I9000000010@ INDI
 1 NAME Motiejus /Ivaškevičius/
@@ -15594,4 +15608,10 @@
 1 REFN LVIA f. 669, ap. 1, 1832, b. 701, l. 42, scan 49 and No. 23
 1 NOTE In Polish. Groom Jerzy Koreywa, bachelor, 25, of the village Dakie; bride Magdalena Iwaszkiewiczówna, maiden, 19, of "Luczun" [?]; both of Čekiškė parish.
 1 NOTE Groom's parents: Mateusz and Ewa z Juszyńskich, Koreywa. Bride's parents: Mateusz and Ewa z Czeplińskich, Iwaszkiewicz. All styled "Pracowici" (peasants). The margin reads "Koreywow" and "Dakie".
+0 @S9000000051@ SOUR
+1 TITL Čekiškė parish, baptism, 12 November 1810 (Martinus Koreywo)
+1 AUTH Lietuvos valstybės istorijos archyvas (Lithuanian State Historical Archives)
+1 PUBL Digital copy on EAIS, https://eais.archyvai.lt/repo-ext/view/398102
+1 REFN LVIA f. 669, ap. 1, b. 590, scan 69 (leaf 64)
+1 NOTE In Latin. Parents "ex Legitimis et nobillibus Coniugibus: Patre generoso Mathaeo Koreywo, matre Eva Pareygowna [?]". "Omnes de Villa Dakie". The entries are not numbered.
 0 TRLR
