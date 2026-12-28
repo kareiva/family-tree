@@ -3518,7 +3518,9 @@
 2 PAGE act No. 74 (godfather, "Marcin Kareywo", of Piotr, son of Jerzy and Magdalena; probably this man)
 1 NOTE Father, new evidence: Magdalena née Iwaszkiewicz, his mother in the 1833 act, had children in 1836, 1837 and 1844. So Jurgis is more likely his brother and Mateusz his father. The link is not changed. See RESEARCH.md, section 2.
 1 NOTE Jurgis and Magdalena cannot be his parents: they married only on 21 Feb 1832, aged 25 and 19 (S9000000050). The link is kept until it is decided. See RESEARCH.md, section 2.
-1 FAMC @F6000000014526163347@
+1 NOTE Parents changed on 28 Dec 2026 from Jurgis and Magdalena to Mateusz (Motiejus) and Eva née Juszyńska. Almost certain, not proven: the 1840 act names a son Marcin, the 1894 act calls him son of Mateusz [?], and Jurgis and Magdalena ma
+2 CONC rried only in 1832. His baptism is not found. This replaces the older notes about his father. See RESEARCH.md, sections 2 and 9.
+1 FAMC @F9000000004@
 1 FAMS @F6000000014526205499@
 1 RFN geni:6000000014526175430
 1 CHAN
@@ -14058,7 +14060,6 @@
 2 NOTE Married by the vicar, Fr. Antoni Zastarski [?]. Witnesses: Marcin Buczyński [?], Jerzy Jankowski and Adam Węckiewicz [?]. Banns on 2, 7 and 14 February. Date left as written (Old Style).
 1 WIFE @I6000000014526143449@
 1 HUSB @I6000000014526163343@
-1 CHIL @I6000000014526175430@
 1 CHIL @I9000000005@
 1 CHIL @I9000000006@
 1 CHIL @I9000000007@
@@ -15194,6 +15195,8 @@
 1 SOUR @S9000000041@
 2 PAGE act No. 2 (late husband of Eva)
 1 NOTE Written Mateusz Koreywa in the acts, and Mathaeus Koreywo in the 1807 baptism of his daughter Rosalia. He died before 2 Jan 1840. See RESEARCH.md, section 2.
+1 SOUR @S9000000032@
+2 PAGE act No. 92 (father of the deceased, by patronymic "Матеушевъ" [?])
 1 FAMS @F9000000004@
 0 @I9000000009@ INDI
 1 NAME Ieva /Juszyńska/
@@ -15247,6 +15250,8 @@
 1 HUSB @I9000000008@
 1 WIFE @I9000000009@
 1 CHIL @I6000000014526163343@
+1 CHIL @I6000000014526175430@
+1 NOTE Jurgis is named as their son in his marriage act of 1832. Martynas is placed here as almost certain, see the note on him.
 0 @F9000000005@ FAM
 1 HUSB @I9000000010@
 1 WIFE @I9000000011@
