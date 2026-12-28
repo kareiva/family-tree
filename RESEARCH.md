@@ -330,3 +330,103 @@ A real couple Maciej and Petronela would be expected to have other children, and
 
 **Next steps.**
 - Archive request C13 in [To do: archive requests](#to-do-archive-requests).
+
+## 9. Evidence: the oldest Kareiva records, transcribed
+
+The records behind section 2, oldest first. `[?]` marks a doubtful word, and a stroke `/` marks the next column. The page links open the scan itself; if one does not open, use the book link and go to the scan number.
+
+### 16 March 1805: baptism of Georgius, son of Josephus Koreywo
+
+- **Source:** LVIA f. 669, ap. 1, b. 590, scan 26, right page
+- **See it:** [page](https://eais.archyvai.lt/iiif/2/102%2F274151%2F332628%2F398102%2F273344157%2FPREVIEW_COPY%2F1%2FLVIA_669_1_590_00026.jp2/full/2400,/0/default.jpg), [book](https://eais.archyvai.lt/repo-ext/view/398102)
+
+**Latin:**
+
+> Anno Domini 1805. die 16. mensis Martij. Ego Bonaventura Michniewicz Parochus Czekiscensis baptisavi infantem nomine Georgium hodie natum ex Legitimis et Laboriosis Coniugibus Patre Josepho Koreywo, matre Magdalena Rosynkiewiczowna. Cuius Patrini fuere Andreas Towtko [?] et Magdalena Rakiewiczowna. Omnes de Villa Dakie Parochiae Czekiscensis.
+
+**In English:** Jurgis, born the same day, son of the peasant couple Juozas Koreywo and Magdalena Rosynkiewicz, all of Dokiai. This is a **second Kareiva family in the village**. The boy is not the Jurgis who married in 1832, whose parents were Mateusz and Eva.
+
+### 14 September 1807: baptism of Rosalia, daughter of Mathaeus Koreywo
+
+- **Source:** LVIA f. 669, ap. 1, b. 590, scan 46, left page
+- **See it:** [page](https://eais.archyvai.lt/iiif/2/102%2F274151%2F332628%2F398102%2F273344157%2FPREVIEW_COPY%2F1%2FLVIA_669_1_590_00046.jp2/full/2400,/0/default.jpg), [book](https://eais.archyvai.lt/repo-ext/view/398102)
+
+**Latin:**
+
+> Anno Domini 1807. die 14. mensis Septembris. Ego Bonaventura Michniewicz Parochus Czekiscensis, baptisavi infantem nomine Rosaliam, natam ex Legitimis et Nobillibus Coniugibus: Patre Generoso Mathaeo Koreywo, matre Eva Juszyńska. Cuius Patrini fuere Josephus Rosynkiewicz, et Anna Rakiewiczowna. Omnes de Villa Dakie Parochiae Czekiscensis.
+
+**In English:** Rozalija, daughter of the **noble** couple Mateusz Koreywo and Eva Juszyńska, all of Dokiai.
+
+### 5 October 1809: Eva Koreywowa as godmother
+
+- **Source:** LVIA f. 669, ap. 1, b. 590, baptisms of October 1809
+- **See it:** [book](https://eais.archyvai.lt/repo-ext/view/398102)
+
+**Latin:**
+
+> Anno Domini 1809 die 5. mensis Octobris. Ego Petrus Strawkiewicz [?] Commendarius Czekiscensis, baptisavi infantem nomine Simonem, heri natum ex Legitimis et Laboriosis Coniugibus: Patre Stephano Rosynkiewicz, matre Anna Rakowska. Cuius Patrini fuere Joannes Orzechowski, et Eva Koreywowa. Omnes de Villa Dakie Parochiae Czekiscensis.
+
+**In English:** Eva Koreywowa of Dokiai is godmother to Simonas Rosynkiewicz. She is probably the wife of Mateusz.
+
+### 21 February 1832: marriage of Jurgis and Magdalena
+
+- **Source:** LVIA f. 669, ap. 1, 1832, b. 701, l. 42, scan 49, No. 23
+- **See it:** [book](https://eais.archyvai.lt/repo-ext/view/266695919)
+
+**Polish, groom and bride / parents:**
+
+> Pracowitych Jerzego Koreywa młodziana lat dwudziestu pięciu ze Wsi Dakiow z Magdaleną Iwaszkiewiczowną Panną lat dziewiętnastu z Luczun [?], oboich tego Kościoła Parafian (...) / Pracowitych Mateusza i Ewy z Juszyńskich Koreywow ślubnych małżonków Syna, z Pracowitych Mateusza i Ewy z Czeplińskich Iwaszkiewiczow ślubnych małżonków Córką (...)
+
+**In English:** Jurgis Koreywa, bachelor, 25, of Dokiai, son of **Mateusz and Eva née Juszyńska**, marries Magdalena Iwaszkiewicz, maiden, 19, daughter of Mateusz and Eva née Czeplińska.
+
+### 24 October 1833: marriage of Martynas and Petronėlė
+
+- **Source:** LVIA f. 669, ap. 1, 1833, b. 724, l. 39v, No. 17
+- **See it:** read from a certified photocopy; no scan link yet
+
+**Polish, groom and bride / parents and witnesses:**
+
+> Pracowitych Marcina Kareywy Młodziana lat dwadzieścia cztery ze Wsi Dakow z Panną Petronelą Kałuszkówną ze Wsi Besmiere lat dziewiętnastu, oboich tego Kościoła Parafian (...) / Pracowitych Jerzego i Magdaleny z Iwaszkiewiczów Kareywów ślubnych Małżonków Syna, z Pracowitych Adama i Rozalii z Bachanowskich Kałuszków ślubnych Małżonków Córką (...) przy wiary godnych Świadkach (...) Bartłomieja Kareywy, Kazimierza Stombrewicza, Jana Woyczuna (...)
+
+**In English:** Martynas Kareywa, bachelor, 24, of Dokiai, named as son of **Jurgis and Magdalena née Iwaszkiewicz**, marries Petronėlė Kałuszko, 19, of Besmiere. That couple had married only twenty months earlier, so the parents named here must be wrong.
+
+### 29 December 1838: baptism of Jan, second copy
+
+- **Source:** LVIA f. 3002, ap. 5, b. 2, scan 118, No. 157
+- **See it:** [page](https://eais.archyvai.lt/iiif/2/102%2F267485979%2F267492869%2F267795656%2F272217091%2FPREVIEW_COPY%2F1%2FLVIA_KA_3002_5_2_0118.jp2/full/1600,/0/default.jpg), [book](https://eais.archyvai.lt/repo-ext/view/267795656)
+
+**Polish, child / parents / godparents:**
+
+> Roku Pańskiego Tysiąc Osmset trzydziestego Osmego Miesiąca Grudnia Dwudziestego dziewiątego dnia w Czekiskim Rzymsko Katolickim Parafialnym Kościele z SS. Olejów Ochrzczono Niemowlę Imieniem Jan od X. Męstowicza [?] Wikaryusza Czekiskiego / Pracowitych Macieja y Petroneli z Łosiów Koreywow ślubnych Małżonków Syn, roku Miesiąca y dnia tego we Wsi Dokiach w tey Parafii narodzony / Trzymali do Chrztu Pracowici Mateusz Laudanski z Wiktoryą Jerzego Bachanowicza Małżonką
+
+**In English:** Jonas, born the same day in Dokiai, son of **Maciej and Petronela née Łoś**. See section 7.
+
+### 2 January 1840: death of Eva, widow of Mateusz
+
+- **Source:** LVIA f. 3002, ap. 5, b. 11, scan 80, No. 2
+- **See it:** [page](https://eais.archyvai.lt/iiif/2/102%2F267485979%2F267492869%2F267796088%2F272217082%2FPREVIEW_COPY%2F1%2FLVIA_KA_3002_5_11_0080.jp2/full/1600,/0/default.jpg), [book](https://eais.archyvai.lt/repo-ext/view/267796088)
+
+**Polish, death / family / burial:**
+
+> Roku Pańskiego Tysięcznego osmsetnego Czterdziestego Miesiąca Stycznia dnia drugiego we Wsi Dakiach umarła Pracowita Ewa z Juszyńskich ze starości, SS. Sakramentami opatrzona / Po pracowitym Mateuszu Koreywie pozostała wdowa, lat mająca Siedmdziesiąt i jeden, Parafianka Czekiska, zostawiła dzieci: Jerzego, Marcina, Bartłomieja, Maryannę i Rozalię / Której zwłoki przez Familię roku idącego miesiąca Stycznia dnia Czwartego pogrzebione zostały na mogiłach przy Kaplicy Kruwondy zwaney
+
+**In English:** Eva née Juszyńska, 71, of Dokiai, widow of Mateusz Koreywa, died of old age. She left **Jurgis, Martynas, Baltramiejus, Marijona and Rozalija**. Buried on 4 January by the chapel called Krūvandai.
+
+### 28 September 1894: death of Martynas
+
+- **Source:** LVIA f. 1354, ap. 1, 1894, b. 9, l. 4, No. 92
+- **See it:** [book on epaveldas.lt](https://www.epaveldas.lt/preview?id=1354/1/9), leaf 4; read from a certified photocopy
+
+**Russian, the words that matter:**
+
+> (...) скончался Марцинъ Матеушевъ [?] Корейво отъ старости, пріобщившись Св. Таинъ / (...) Оставилъ дѣтей Винцента и Іозефу
+
+**In English:** Martynas, son of **Mateusz** [?], Koreiva, died of old age. He left Vincentas and Jozefata.
+
+### What they show together
+
+| | 1833 marriage | 1840 death of Eva | 1894 death |
+|---|---|---|---|
+| Father of Martynas | Jurgis | Mateusz, if her son Marcin is Martynas | Mateusz [?] |
+
+Jurgis was 25 and a bachelor in February 1832, and Martynas was 24 in October 1833. So Jurgis was his brother, not his father, and Mateusz and Eva are almost certainly his parents. No record yet names Martynas with both parents correctly; his baptism would.

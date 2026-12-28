@@ -111,6 +111,7 @@ These people are in the Čekiškė registers for the same village. No record yet
 | Bartłomiej Kareywa | Witness at the wedding of Martynas, 24 Oct 1833 (f. 669, ap. 1, b. 724, l. 39v, No. 17); probably the son of Mateusz and Eva. Children: Kazimierz (2 Feb 1843), Mateusz (17 Sep 1844) and Maryanna (15 Aug 1846), f. 3002, ap. 5, b. 2, scans 246, 299 and 356 |
 | Antoni Koreywa | Son of Jerzy and Magdalena née Jurksz… [?], born 13 Jun 1840, Čekiškė (f. 3002, ap. 5, b. 2, scan 166, No. 48). Probably a son of Jurgis |
 | Maciej and Petronela née Łoś [?], Koreywa | Son Jan baptised 29 Dec 1838 (f. 669, ap. 1, b. 878, l. 146v, No. 157; same text in f. 3002, ap. 5, b. 2, scan 118) |
+| Josephus Koreywo and Magdalena née Rosynkiewicz | Peasant couple; son Georgius born and baptised 16 Mar 1805, Dokiai (f. 669, ap. 1, b. 590, scan 26) |
 
 ## Notes on the dates
 
