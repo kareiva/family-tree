@@ -13,7 +13,7 @@ Last updated: 2026-12-28.
 | # | Name | Born | Married | Died |
 |---|---|---|---|---|
 | 1 | **Motiejus** (Mateusz Koreywa) | not known | Eva Juszyńska (about 1769 to 2 Jan 1840), date not known | before 1840 |
-| 2 | **Martynas Mykolas** | about 1809 | Petronėlė Kaluškaitė, 24 Oct 1833, Čekiškė | 28 Sep 1894, Dokiai |
+| 2 | **Martynas Mykolas** | baptised 12 Nov 1810, Čekiškė; about 1809 by his age at marriage | Petronėlė Kaluškaitė, 24 Oct 1833, Čekiškė | 28 Sep 1894, Dokiai |
 | 3 | **Jonas** | 29 Dec 1838 (in doubt), Dokiai | Rozalija Vaičiūnaitė, 3 Feb 1874, Čekiškė | 13 Mar 1892, Dokiai |
 | 4 | **Adomas** | 21 Nov 1888, Dokiai | Eleonora Staškauskaitė, about 1910 | after 1937 |
 | 5 | **Vincentas** | about 1911, place in doubt | Mikalina Bačiūnaitė, 7 Nov 1931, Čekiškė | not known |
@@ -21,7 +21,7 @@ Last updated: 2026-12-28.
 | 7 | **Aivaras** | 1960, Kalvarija | Rita Kučinskaitė, date not known | |
 | 8 | **Simonas** and **Grinvydas** | 1983; not recorded | Simonas: Božena Ruselevič, 2016, Vilnius | |
 
-**Motiejus to Martynas is almost certain, not proven.** Motiejus and Eva are the parents of Jurgis by his marriage act of 1832. Martynas was his brother: Eva's death act of 1840 names a son Marcin, and Martynas's own death act of 1894 calls him son of Mateusz [?]. Only his marriage act of 1833 names Jurgis and Magdalena as his parents, and they had married just twenty months earlier. See RESEARCH.md, sections 2 and 9.
+**Motiejus is the father of Martynas by a baptism of 12 November 1810,** which names Mathaeus Koreywo and Eva of Dokiai. Eva's surname there reads Pareygowna [?], not Juszyńska as in the acts of 1807, 1832 and 1840; this is not explained. Eva's death act of 1840 also names a son Marcin, and Martynas's death act of 1894 calls him son of Mateusz [?]. His marriage act of 1833 names Jurgis and Magdalena instead, but they had married just twenty months earlier. See RESEARCH.md, sections 2 and 9.
 
 ## Everyone born Kareiva, eldest to youngest
 
@@ -38,7 +38,7 @@ A blank means the tree has no information. People are grouped by generation and 
 | Name | Born | Died | Married |
 |---|---|---|---|
 | Jurgis | about 1807 | | Magdalena Ivaškevičiūtė (born about 1813), 21 Feb 1832, Čekiškė |
-| Martynas Mykolas | about 1809 | 28 Sep 1894, Dokiai | Petronėlė Kaluškaitė (about 1814 to 20 Dec 1876), 24 Oct 1833, Čekiškė |
+| Martynas Mykolas | baptised 12 Nov 1810 | 28 Sep 1894, Dokiai | Petronėlė Kaluškaitė (about 1814 to 20 Dec 1876), 24 Oct 1833, Čekiškė |
 
 Eva's death act of 1840 also names Bartłomiej, Maryanna and Rozalia. They are not in the tree yet; see the last table.
 
